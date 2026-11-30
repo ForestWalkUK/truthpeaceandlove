@@ -2,6 +2,9 @@
 title: "Did Jesus Lose His Temper with a Fig Tree?"
 sections: [deeper]
 changes:
+  - version: "1.16"
+    date: 2026-11-29
+    note: "Under ‘A solemn warning’, the sentence on the root of sin now says that we live as though we were our own masters, when we belong to God. The details of Dr. Martyn Lloyd-Jones’s sermon, with its links, have moved to a footnote at the end of the article."
   - version: "1.15"
     date: 2026-11-29
     note: "Under ‘A solemn warning’, the sentence on the root of sin now includes what we fail to do, and says plainly that our lives are not our own to run, but belong to God."
@@ -82,7 +85,7 @@ The fig tree was the picture the Old Testament prophets used for the nation of I
 
 But the fig tree speaks to us too. Every one of us is a tree from which God looks for fruit, and not one of us has given Him what is His due. God has told us plainly what He looks for. His law is summed up in the Ten Commandments (Exodus 20:1-17), and “sin is the transgression of the law” (1 John 3:4): every breaking of those commandments, and every failure to keep them, in thought, word or deed.
 
-Yet beneath all our sins lies something deeper still. The Lord Jesus called the command to love God with all our heart “the first and great commandment” (Matthew 22:37-38), and that is where every one of us first goes wrong. At its root, sin is not only what we do, or fail to do: it is turning away from the God who made us, and living as though our lives were our own to run, when they belong to Him. Through the prophet Isaiah, God said of Israel, “I have nourished and brought up children, and they have rebelled against me” (Isaiah 1:2). Preaching on that verse, the Welsh minister Dr. Martyn Lloyd-Jones made the point that someone may live a decent, respectable life that no one could fault, and still be a rebel against God at heart. (You can hear his sermon [on the MLJ Trust website](https://www.mljtrust.org/sermon/as-revealed-by-the-prophets/); see also [my note on quotations]({{ '/quotations/' | relative_url }}).) And because we were made for Him, a life lived without Him goes against the grain of our own being. That is why there is so much restlessness, confusion and misery in the world, and in our own hearts: “*There is* no peace, saith my God, to the wicked” (Isaiah 57:21). The fig tree shows it too. It was planted to bear fruit for its owner, and its fault was not some harm it had done, but that it gave him nothing.
+Yet beneath all our sins lies something deeper still. The Lord Jesus called the command to love God with all our heart “the first and great commandment” (Matthew 22:37-38), and that is where every one of us first goes wrong. At its root, sin is not only what we do, or fail to do: it is turning away from the God who made us, and living as though we were our own masters, when we belong to Him. Through the prophet Isaiah, God said of Israel, “I have nourished and brought up children, and they have rebelled against me” (Isaiah 1:2). Preaching on that verse, the Welsh minister Dr. Martyn Lloyd-Jones made the point that someone may live a decent, respectable life that no one could fault, and still be a rebel against God at heart.[^lloyd-jones] And because we were made for Him, a life lived without Him goes against the grain of our own being. That is why there is so much restlessness, confusion and misery in the world, and in our own hearts: “*There is* no peace, saith my God, to the wicked” (Isaiah 57:21). The fig tree shows it too. It was planted to bear fruit for its owner, and its fault was not some harm it had done, but that it gave him nothing.
 
 We may think our own sins are small beside the terrible crimes in the news. Yet the Lord Jesus traced murder back to anger, and adultery back to a look (Matthew 5:22, 28). And the weight of a wrong is measured by the one it is done against. To strike a stranger is a crime; to strike the king is treason. Every sin, even the ones we call “little”, is done against the infinitely holy God, and “our God *is* a consuming fire” (Hebrews 12:29). That is the terrible side of the fig tree, and we must not look away from it.
 
@@ -132,3 +135,5 @@ The One who cursed the fig tree, and then hung upon a tree, rose from the dead a
 ## How this article was written
 
 Carl H wrote the first draft of this article himself, and planned what it should say. Claude, an AI assistant made by Anthropic, helped him shorten and reorder it, drafted much of the present wording under his direction, and checked every Scripture quotation against the Authorised Version. Carl H then went through it line by line and chose every change.
+
+[^lloyd-jones]: Dr. Martyn Lloyd-Jones, “As Revealed by the Prophets”, a sermon on Isaiah 1:1-2 preached on 3 February 1963. You can hear it [on the MLJ Trust website](https://www.mljtrust.org/sermon/as-revealed-by-the-prophets/); see also [my note on quotations]({{ '/quotations/' | relative_url }}).
