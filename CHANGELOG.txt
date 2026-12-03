@@ -5,6 +5,10 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.11.0 (3rd December, A.D. 2026) - Portrait beside the My Story byline
+-----------------------------------------------------------------------------
+Feature: circular portrait beside the My Story byline; click to view full size.
+
 Version 7.10.0 (27th November, A.D. 2026) - Three-part version numbers; optional label for the Important note
 -------------------------------------------------------------------------------------------------------------
 New: the site version now has three parts, major.minor.fix, from this version on. 7.9

@@ -234,6 +234,24 @@ sup{line-height:0}
 /* Byline (v7.3): "Posted by Carl H" under the title of posts and articles (_includes/byline.html). */
 .byline{color:var(--muted);font-size:.9rem;margin:1rem 0 0}
 .post-head .byline{margin-top:.2rem}
+/* My Story portrait (v7.11.0): a 75 px circle to the left of the byline (a button), and a native <dialog> showing the full portrait. Script: assets/js/portrait.js. */
+.story-byline{display:flex;align-items:center;gap:.75em;margin:0 0 1em}
+.story-byline p{margin:0}
+.portrait-btn{flex:0 0 75px;display:block;width:75px;height:75px;min-width:75px;margin:0;padding:0;border:0;border-radius:50%;background:none;cursor:zoom-in;overflow:hidden}
+.portrait-btn img{display:block;flex-shrink:0;width:75px;height:75px;max-width:none;border-radius:50%;object-fit:cover}
+.portrait-btn:focus:not(:focus-visible){outline:none}
+.portrait-dialog{position:fixed;inset:0;margin:auto;padding:0;border:0;background:transparent;overflow:visible;max-width:none;max-height:none;width:min(90vw,90vh,788px);height:auto;aspect-ratio:1;cursor:zoom-out;opacity:0;transition:opacity .2s ease}
+.portrait-dialog[open]{display:block}
+.portrait-dialog.show{opacity:1}
+.portrait-dialog::backdrop{background:rgba(0,0,0,.65);opacity:0;transition:opacity .2s ease}
+.portrait-dialog.show::backdrop{opacity:1}
+.portrait-dialog img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.portrait-close{position:absolute;top:.5rem;right:.5rem;width:32px;height:32px;padding:0;display:flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;cursor:pointer}
+.portrait-close:focus-visible{outline:3px solid #fff;outline-offset:2px}
+/* Desktop (the site's existing breakpoint, min-width:52.01em): the enlarged portrait is half the size; phones and tablets keep the full size. */
+@media (min-width:52.01em){.portrait-dialog{width:min(45vw,45vh,394px)}}
+@media (prefers-reduced-motion:reduce){.portrait-dialog,.portrait-dialog::backdrop{transition:none}}
+@media print{.portrait-dialog{display:none}}
 details.changelog{margin-top:clamp(2.5rem,5vw,3.5rem)}
 .changelog-h{margin:0;font-family:var(--display);font-style:italic;font-weight:800;font-size:clamp(1.2rem,2vw,1.6rem);line-height:1.1;letter-spacing:-.02em}
 .changelog-list{list-style:none;margin:0;padding:0;font-size:.9em;line-height:1.5}
