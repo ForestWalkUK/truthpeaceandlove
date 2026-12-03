@@ -2,6 +2,9 @@
 title: "Did Jesus Lose His Temper with a Fig Tree?"
 sections: [deeper]
 changes:
+  - version: "1.20"
+    date: 2026-12-03
+    note: "Under ‘A solemn warning’, the picture of striking a stranger and striking the king is now a fuller one, rising step by step from a dog to the King. It no longer calls an attack on the King treason, which in law it is not."
   - version: "1.19"
     date: 2026-12-03
     note: "In the same passage, the Bible’s word “virtue” is now explained in its older sense of power, as in “by virtue of”."
@@ -96,7 +99,7 @@ But the fig tree speaks to us too. Every one of us is a tree from which God look
 
 Yet beneath all our sins lies something deeper still. The Lord Jesus called the command to love God with all our heart “the first and great commandment” (Matthew 22:37-38), and that is where every one of us first goes wrong. At its root, sin is not only what we do, or fail to do: it is turning away from the God who made us, and living as though we were our own masters, when we belong to Him. Through the prophet Isaiah, God said of Israel, “I have nourished and brought up children, and they have rebelled against me” (Isaiah 1:2). Preaching on that verse, the Welsh minister Dr. Martyn Lloyd-Jones made the point that someone may live a decent, respectable life that no one could fault, and still be a rebel against God at heart.[^lloyd-jones] And because we were made for Him, a life lived without Him goes against the grain of our own being. That is why there is so much restlessness, confusion and misery in the world, and in our own hearts: “*There is* no peace, saith my God, to the wicked” (Isaiah 57:21). The fig tree shows it too. When the Lord came looking for fruit, its fault was not some harm it had done, but that it had nothing to give Him.
 
-We may think our own sins are small beside the terrible crimes in the news. Yet the Lord Jesus traced murder back to anger, and adultery back to a look (Matthew 5:22, 28). And the weight of a wrong is measured by the one it is done against. To strike a stranger is a crime; to strike the king is treason. Every sin, even the ones we call “little”, is done against the infinitely holy God, and “our God *is* a consuming fire” (Hebrews 12:29). That is the terrible side of the fig tree, and we must not look away from it.
+We may think our own sins are small beside the terrible crimes in the news. Yet the Lord Jesus traced murder back to anger, and adultery back to a look (Matthew 5:22, 28). And the weight of a wrong is measured by the one it is done against. Kick a dog, and it is cruel; kick a stranger, and it is a crime. Kick a police officer, a Member of Parliament or the Prime Minister, and the outrage grows with each one. Kick the King, and the law deals with it under the Treason Act. The kick never changes; only the one who receives it does. Every sin, even the ones we call “little”, is done against the infinitely holy God, and “our God *is* a consuming fire” (Hebrews 12:29). That is the terrible side of the fig tree, and we must not look away from it.
 
 ## A loving Saviour
 

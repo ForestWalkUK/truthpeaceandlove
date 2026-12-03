@@ -1,6 +1,9 @@
 ---
 title: "Afraid of the Dark? Halloween and the Light of the World"
 changes:
+  - version: "1.10"
+    date: 2026-12-03
+    note: "Under ‘The bad news’, the picture of striking a stranger and striking the king is now a fuller one, rising step by step from a dog to the King, and then to God Himself. It no longer calls an attack on the King treason, which in law it is not."
   - version: "1.9"
     date: 2026-11-08
     note: "In “The bad news”, the sentence on our corrupted nature corrected, with Romans 6:16 and 2 Corinthians 5:17 added. The earlier wording was an error. As it stood, “Our very nature is now corrupted, so that we sin readily and willingly” described believers as though they had not been made new in Christ; hence the revision."
@@ -139,7 +142,7 @@ Many kind and generous people would say, “But I’m a decent person. I help my
 
 How marvellous is God’s patience with sinners! Day after day He bears with their sin, makes His sun rise on the evil and the good (Matthew 5:45), and holds back the judgment that sin deserves. Yet that patience must never be presumed upon: “Or despisest thou the riches of his goodness and forbearance and longsuffering; not knowing that the goodness of God leadeth thee to repentance?” (Romans 2:4). For God is also holy and just. Think of a judge who let a man guilty of a wicked crime walk free, simply because he said he was sorry, or because the judge felt kindly towards him: we would not call him a good judge, but a corrupt one. God is the perfectly good Judge: “Shall not the Judge of all the earth do right?” (Genesis 18:25). And so in the end He must and will punish sin.
 
-Nor is any sin a small thing. A crime is weighed by the one against whom it is committed: to strike a stranger is serious, but to strike the king is treason. Every sin is committed against the infinitely great and holy God, and so even a single sin is infinitely serious. “For whosoever shall keep the whole law, and yet offend in one *point*, he is guilty of all” (James 2:10). That is why the punishment matches the crime, and why His just sentence on all who die in their sins is eternal damnation, for of them the Lord Jesus says, “these shall go away into everlasting punishment: but the righteous into life eternal” (Matthew 25:46).
+Nor is any sin a small thing. A wrong is weighed by the one against whom it is committed. To kick a dog is cruel. To kick a stranger is a crime. To kick a police officer is more serious, and everyone would count it graver still to kick a Member of Parliament, and then the Prime Minister. To kick the King is an attack on the Crown itself, an offence under the Treason Act. The act is the same each time; only the standing of the one who is kicked has risen. Now make the leap from the highest of men to God Himself, infinitely great and holy. Every sin is committed against Him, and so even a single sin is infinitely serious. “For whosoever shall keep the whole law, and yet offend in one *point*, he is guilty of all” (James 2:10). That is why the punishment matches the crime, and why His just sentence on all who die in their sins is eternal damnation, for of them the Lord Jesus says, “these shall go away into everlasting punishment: but the righteous into life eternal” (Matthew 25:46).
 
 ## The good news
 
