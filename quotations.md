@@ -8,7 +8,7 @@ ai_note: none
 
 On this site I sometimes quote, or draw on, the words of other preachers and writers, past and present. I do so because God has given many of His servants great gifts in explaining the Bible, and I have been helped by them, as I hope you will be.
 
-But quoting someone, or pointing you to their sermons, does not mean that I agree with everything they believed, or with the church to which they belonged. I can only recommend what agrees with the Bible, which alone is the Word of God, and with faithful summaries of its teaching such as the Westminster Confession of Faith and its Catechisms (statements of Bible teaching drawn up in the 1640s).
+But quoting someone, or pointing you to their sermons, does not mean that I agree with all their beliefs, or with the church they belong to, or belonged to. I can only recommend what agrees with the Bible, which alone is the Word of God, and with faithful summaries of its teaching such as the Westminster Confession of Faith and its Catechisms (statements of Bible teaching drawn up in the 1640s).
 
 ## Why I say this
 
