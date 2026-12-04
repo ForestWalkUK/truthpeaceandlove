@@ -5,6 +5,11 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.12.0 (4th December, A.D. 2026) - Back-to-top button beside the text column on desktop
+-----------------------------------------------------------------------------------------------------
+Change: on desktop widths (above 52em) the floating up button sits 1.5rem to the right of the text column instead
+  of flush against the right edge of the screen, capped so it never runs off-screen. Mobile unchanged.
+
 Version 7.11.1 (4th December, A.D. 2026) - My Story portrait click-to-enlarge switched off
 -----------------------------------------------------------------------------------------
 Change: My Story portrait click-to-enlarge switched off (portrait_enlarge: false); small circle kept. Code kept for

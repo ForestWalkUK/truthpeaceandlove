@@ -162,6 +162,8 @@ body{overflow-x:clip}
 .float-top[hidden]{display:none}
 @media (hover:hover){.float-top:hover{background:var(--paper);color:var(--ink)}}
 .float-top svg{display:block}
+/* Desktop (v7.12.0): the button sits 1.5rem right of the 34em text column instead of the viewport edge; capped so it never passes the right-edge position above. Font-size inherits so 34em matches the column. */
+@media (min-width:52.01em){.float-top{font-size:inherit;right:auto;left:min(calc(max(0px,(100% - 82rem)/2) + clamp(1.15rem,4vw,3rem) + 34em + 1.5rem),calc(100% - 44px - 1rem - env(safe-area-inset-right,0px)))}}
 /* The AI note at the foot of every page (v2.3): quiet, but readable and kept in print. */
 .ai-note{max-width:34em;margin:clamp(3rem,6vw,4.5rem) 0 0;font-style:italic;font-size:.92em;line-height:1.5;color:var(--muted)}
 .ai-note a{color:var(--ink)}
