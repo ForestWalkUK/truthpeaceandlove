@@ -112,6 +112,8 @@ upd()}catch(e){}})();
 </script>
 {% if page.js %}<script src="{{ page.js | relative_url }}?v={{ site.site_version }}"></script>
 {% endif %}
+{% if page.portrait_enlarge %}<script src="{{ '/assets/js/portrait.js' | relative_url }}?v={{ site.site_version }}"></script>
+{% endif %}
 {% unless page.verseclick == false %}
 {% comment %} v6.3: VerseClick only where there is a mouse (hover); touch screens get plain links from references.js. VerseClick's script and address are unchanged. It starts from window.onload, so it must be added while the page is still loading, as here. {% endcomment %}
 <script type="text/javascript">

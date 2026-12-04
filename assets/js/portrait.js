@@ -1,4 +1,4 @@
-/* My Story portrait (v7.11.0): opens the full-size portrait in a native <dialog>. The full image loads on the first click. */
+/* Used only when portrait_enlarge is true in my-story.md. My Story portrait (v7.11.0): opens the full-size portrait in a native <dialog>. The full image loads on the first click. */
 (function(){var d=document.getElementById("portrait-dialog"),o=document.getElementById("portrait-open"),im=document.getElementById("portrait-full");
 if(!d||!o||!im||typeof d.showModal!=="function")return;
 var r=document.documentElement,sy=null,busy=false;

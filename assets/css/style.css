@@ -234,9 +234,10 @@ sup{line-height:0}
 /* Byline (v7.3): "Posted by Carl H" under the title of posts and articles (_includes/byline.html). */
 .byline{color:var(--muted);font-size:.9rem;margin:1rem 0 0}
 .post-head .byline{margin-top:.2rem}
-/* My Story portrait (v7.11.0): a 75 px circle to the left of the byline (a button), and a native <dialog> showing the full portrait. Script: assets/js/portrait.js. */
+/* My Story portrait (v7.11.0; click-to-enlarge parts used only when portrait_enlarge is true, .portrait-plain when false): a 75 px circle to the left of the byline (a button), and a native <dialog> showing the full portrait. Script: assets/js/portrait.js. */
 .story-byline{display:flex;align-items:center;gap:.75em;margin:0 0 1em}
 .story-byline p{margin:0}
+.portrait-plain{flex:0 0 75px;display:block;width:75px;height:75px;min-width:75px;max-width:none;margin:0;border-radius:50%;object-fit:cover}
 .portrait-btn{flex:0 0 75px;display:block;width:75px;height:75px;min-width:75px;margin:0;padding:0;border:0;border-radius:50%;background:none;cursor:zoom-in;overflow:hidden}
 .portrait-btn img{display:block;flex-shrink:0;width:75px;height:75px;max-width:none;border-radius:50%;object-fit:cover}
 .portrait-btn:focus:not(:focus-visible){outline:none}

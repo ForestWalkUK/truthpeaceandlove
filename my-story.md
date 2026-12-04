@@ -4,14 +4,15 @@ title: My Story
 tag: mystory
 permalink: /my-story/
 ai_note: story
-js: /assets/js/portrait.js
+# true turns the click-to-enlarge portrait back on (also remove CH-2026.jpg from the exclude list in _config.yml).
+portrait_enlarge: false
 ---
 
 <div class="story-byline">
-<button type="button" class="portrait-btn" id="portrait-open" aria-label="Enlarge portrait of Carl Hamblin"><img src="{{ '/assets/images/CH-2026-200px.jpg' | relative_url }}" alt="Carl Hamblin" width="75" height="75"></button>
+{% if page.portrait_enlarge %}<button type="button" class="portrait-btn" id="portrait-open" aria-label="Enlarge portrait of Carl Hamblin"><img src="{{ '/assets/images/CH-2026-200px.jpg' | relative_url }}" alt="Carl Hamblin" width="75" height="75"></button>{% else %}<img class="portrait-plain" src="{{ '/assets/images/CH-2026-200px.jpg' | relative_url }}" alt="Carl Hamblin" width="75" height="75">{% endif %}
 <p>By Carl Hamblin</p>
 </div>
-<dialog class="portrait-dialog" id="portrait-dialog"><img id="portrait-full" data-src="{{ '/assets/images/CH-2026.jpg' | relative_url }}" alt="Carl Hamblin" width="788" height="788"><button type="button" class="portrait-close" id="portrait-close" aria-label="Close portrait"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg></button></dialog>
+{% if page.portrait_enlarge %}<dialog class="portrait-dialog" id="portrait-dialog"><img id="portrait-full" data-src="{{ '/assets/images/CH-2026.jpg' | relative_url }}" alt="Carl Hamblin" width="788" height="788"><button type="button" class="portrait-close" id="portrait-close" aria-label="Close portrait"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg></button></dialog>{% endif %}
 
 ## The short version
 
