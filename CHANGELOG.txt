@@ -5,6 +5,15 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.15.0 (10th December, A.D. 2026) - Article on forgiving the unrepentant; Westminster link include
+-------------------------------------------------------------------------------------------------------
+New: _includes/wsc-link.html for links to the Westminster Shorter Catechism (external for now; one file to
+  change when the Standards are on the site).
+New: post "Must I Forgive Someone Who Isn't Sorry?" (sections weary, deeper).
+Change: fig tree post 1.33: forgiveness drop-down replaced by a link to the new post; [^forgiveness] footnote
+  moved there; root-and-fruit sentence corrected.
+Fix: distress note on #weary restored to the agreed wording (adds ': a minister, a friend, or a family member').
+
 Version 7.14.0 (10th December, A.D. 2026) - Shared closing lines for the AI notes
 -------------------------------------------------------------------------------------
 New: _includes/ai-signoff.html holds the two closing lines of every AI note: a word of praise to God

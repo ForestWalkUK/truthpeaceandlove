@@ -1,0 +1,80 @@
+---
+title: "Must I Forgive Someone Who Isn’t Sorry?"
+sections: [weary, deeper]
+changes:
+  - version: "1.0"
+    date: 2026-12-10
+    note: "First published."
+---
+
+Someone has wronged you, perhaps badly. Perhaps they have never said sorry, or will not even admit what they did. And you may have heard that the Bible tells you simply to forgive and forget: to carry on as if nothing had happened, and even to trust them again. If that seems impossible, or even wrong, it is worth knowing that the Bible does not ask you to pretend, or to trust them again. It takes the wrong seriously, and it takes you seriously.
+
+<div class="distress-note" markdown="1">
+
+If you are in danger now, or someone else is, please stop reading and call 999.
+
+If you are not in immediate danger but are in despair, do not carry it alone today. Speak, in person, to someone you trust: a minister, a friend, or a family member. A page cannot see your face or answer a second question, and this one does not pretend to.
+
+</div>
+
+## What the Bible means by forgiving
+
+This article is mainly about forgiving one another: what we owe to someone who has wronged us. It is not chiefly about how God forgives, but the Bible will not let the two be kept apart. It teaches that God forgives everyone who turns to Him through Jesus Christ, as we shall see at the end, and that those whom He has forgiven are to forgive others in the same way: “even as Christ forgave you, so also *do* ye” (Colossians 3:13). Yet it also shows that our forgiving can only follow His, never match it. Only God can forgive a wrong done against Himself, only He can see whether a heart has truly turned (1 Samuel 16:7), and paying back a wrong belongs to Him, not to us (Romans 12:19). What we can follow is how ready He is to forgive: “thou, Lord, *art* good, and ready to forgive; and plenteous in mercy unto all them that call upon thee” (Psalm 86:5).
+
+Forgiving does not mean pretending a wrong was never done, or calling it anything but wrong. In the prayer the Lord Jesus taught His followers, He spoke of it as letting go of a debt: “And forgive us our debts, as we forgive our debtors” (Matthew 6:12). Not every wrong needs to be raised at all: love passes over many faults without ever mentioning them, “for charity shall cover the multitude of sins” (1 Peter 4:8). The Bible’s word “charity” means love. But where a wrong must be dealt with, the Bible speaks of forgiving in two ways. The Lord Jesus told His followers that when they pray, they are to forgive “if ye have ought against any” (Mark 11:25), with nothing said about whether the wrongdoer is sorry. Yet He also said, “If thy brother trespass against thee, rebuke him; and if he repent, forgive him.” (Luke 17:3). In plain words: if someone wrongs you, tell them so, and if they own the wrong and turn from it, forgive them. Bible teachers down the centuries have explained how these fit together in different ways,[^forgiveness] but what we are to do is plain.
+
+Even towards someone who will not own their wrong, we must lay aside every grudge and every wish for revenge, and still seek their true good, above all that they would see their wrong and turn from it, and pray for them (Matthew 5:44). For that very reason, we are not to tell them they are forgiven while they proudly cling to their sin. That would not be loving: it would tell them their sin does not matter, and could harden them in it. The Bible says that God “resisteth the proud, but giveth grace unto the humble” (James 4:6), though, as we have seen, He stands ready to forgive all who call upon Him in this present life (Isaiah 55:6).
+
+## What repentance is
+
+It is worth noticing what the Bible looks for in someone who has done wrong. It is not simply the word “sorry”, which in English first meant only “grieved” or “distressed”: a person can be grieved at being found out without owning what they did. Nor is it an “apology”, a word that first meant a speech in one’s own defence. It is repentance: owning the wrong and turning from it. The Bible draws the line itself: “For godly sorrow worketh repentance to salvation not to be repented of: but the sorrow of the world worketh death” (2 Corinthians 7:10). In plain words: sorrow that comes from God leads a person to turn from their wrong, but mere regret leads nowhere good.
+
+The Bible teaches that true repentance turns first to God, because every wrong done to another person is first a wrong against Him, whose law it breaks. The Lord Jesus told a story of a son who wasted his share of his father’s wealth and came home saying, “Father, I have sinned against heaven, and before thee” (Luke 15:18): against God first, and then against his father. Then repentance turns to those who were wronged, owning the wrong to them and, where it can be done, putting it right (Numbers 5:6-7). In the Bible we read of Zacchaeus, a rich tax collector, who, when he came to the Lord Jesus, promised that if he had taken anything from anyone by false accusation, he would pay it back four times over (Luke 19:8).
+
+But what we look for from someone who has wronged us is not a set form of words. Few people today would say “I repent”. What matters is that they own what they did and turn from it, however they put it. Whether their heart has truly turned to God is between them and God, for only He can see the heart (1 Samuel 16:7). And when they do come to us owning the wrong, we are to forgive them and receive them back, even again and again: “if he trespass against thee seven times in a day, and seven times in a day turn again to thee, saying, I repent; thou shalt forgive him.” (Luke 17:4). Someone who goes wrong seven times in one day has hardly proved a changed life, yet we are to forgive. Forgiving is not the same as trusting, as we shall see; but we may not hold back forgiveness until they have proved themselves.
+
+## When they will not own it
+
+Where a wrong is serious enough that it must be named, and the wrongdoer will not own it, we should not carry on as close friends with them, as if nothing had happened: “Can two walk together, except they be agreed?” (Amos 3:3). The Bible shows God Himself acting in this way. He “maketh his sun to rise on the evil and on the good” (Matthew 5:45), yet sin cuts people off from Him (Isaiah 59:2). Of His people Israel, when they would not own their sin, He said, “I will go *and* return to my place, till they acknowledge their offence, and seek my face” (Hosea 5:15). So such distance is not revenge, but an honest witness that the wrong still stands, kept with the door open for them to come back. How far it goes will differ. No one has to put themselves in danger, as the next section explains; but where God has bound us to someone in marriage or in family, the duties He has given us still stand: to honour our father and mother (Exodus 20:12), to provide for our own (1 Timothy 5:8), and to treat marriage as a bond God Himself has made (Matthew 19:6).
+
+## Forgiving is not trusting
+
+Even forgiving a wrong is not the same as trusting the one who did it. Trust has to be earned again, and after a serious wrong that may take many years, or never be fully restored in this life. “A brother offended *is harder to be won* than a strong city” (Proverbs 18:19). No one who has suffered violence or abuse has to put themselves in that person’s power again, even if the offender repents.
+
+In the Bible we read of David, who later became king of Israel. His story shows that we may refuse all revenge and still keep our distance, even after the wrongdoer has confessed. King Saul tried again and again to kill him, but when David had Saul in his power and spared his life, Saul confessed, “I have sinned”, and promised never to harm him again (1 Samuel 26:21). Yet he had confessed once before, weeping, after David spared him the first time: “Thou *art* more righteous than I” (1 Samuel 24:16-17); and afterwards he set out to hunt David again (1 Samuel 26:2). David wished him no harm, yet he did not go back to him (1 Samuel 26:25; 27:1). The Bible does not use the word “forgave” of David and Saul, but it shows David holding no grudge. He left the wrong with God: “The LORD judge between me and thee, and the LORD avenge me of thee: but mine hand shall not be upon thee” (1 Samuel 24:12). In plain words: “Let God judge between us, and let Him deal with what you have done; I will not lift a hand against you.” And when Saul was killed in battle, David wept for him (2 Samuel 1:17). Guarding ourselves and others from harm is part of keeping God’s sixth commandment, “Thou shalt not kill” (Exodus 20:13): “A prudent *man* foreseeth the evil, and hideth himself” (Proverbs 22:3).
+
+The Bible also tells of a young man named Mark, whose story shows that a parting like this need not be the end. When he turned back from a journey with the apostle Paul (one of the men Christ sent out to make Him known), Paul would not take him on his next journey to preach (Acts 15:37-38). Yet years later Paul asked for him, writing that Mark was “profitable to me for the ministry” (2 Timothy 4:11), that is, a real help to him in his work. Where such a break is mended, the Bible would have us see it as God’s gift; but no one may demand it of anyone who has been wronged.
+
+## Reporting a crime
+
+Forgiveness does not mean keeping a crime hidden. As the English preacher Thomas Watson, who lived in the 1600s, put it, “Man may remit a trespass against himself, but not a transgression against God.” In plain words: we can let go of what someone owes us, but not what they owe God. And the Bible teaches that God has appointed the authorities, such as the police and the courts, to punish wrongdoing (Romans 13:4), so reporting a crime and letting justice take its course is not revenge. We may not avenge ourselves (Romans 12:19), but we may bring a wrong to those whom God has appointed to deal with it.
+
+## Among Christians
+
+Within the church, too, Jesus laid down a way of dealing with wrongs between His people (Matthew 18:15-17). The person who was wronged first goes to the wrongdoer privately. If the wrongdoer will not listen, the one who was wronged goes again, taking one or two others as witnesses. If the wrongdoer will not listen to them either, the matter is brought before the church. Its leaders may then bar the wrongdoer for a time from the Lord’s Supper (the bread and wine Christians share in remembrance of Christ’s death), or, in the gravest cases, put them out of the church altogether. This is not spite, but a solemn witness against the sin, meant to bring the wrongdoer to repentance; they are still to be warned as one of the family, not counted as an enemy (2 Thessalonians 3:14-15). Sadly, not every church follows this as faithfully as it should. But it shows that Christian forgiveness was never meant to be weakness, or a way of letting wrongdoers carry on unchallenged. The wrong is named, the wrongdoer is called to account, and refusing to own it has real consequences.
+
+## Forgiven so much
+
+Why should anyone forgive at all? The Bible’s answer is that every one of us has wronged God far more than anyone has ever wronged us, even in the worst of cases. That is not because what was done to us is small, but because of who God is. As a priest in the Bible named Eli warned his own sons, “If one man sin against another, the judge shall judge him: but if a man sin against the LORD, who shall intreat for him?” (1 Samuel 2:25). In plain words: a wrong against God is graver than any wrong between people, because He is God. Nor does this make light of what was done to you: the one who did it owes God for it too. The Lord Jesus told of a servant who was let off a debt of ten thousand talents, more than a working man could earn in many lifetimes, and who then seized a fellow servant who owed him a hundred pence, about a hundred days’ wages (Matthew 18:23-35).
+
+The Bible teaches that God stands ready to forgive all who call upon Him, because the Lord Jesus Christ, when He was put to death on a cross, “his own self bare our sins in his own body on the tree” (1 Peter 2:24), and took the punishment they deserved (Isaiah 53:5). But that offer is made for this life, not after it: “behold, now *is* the accepted time; behold, now *is* the day of salvation” (2 Corinthians 6:2). So Christians are to forgive “even as God for Christ’s sake hath forgiven you” (Ephesians 4:32). A forgiving heart is the fruit of having been forgiven so much.
+
+## A world of love
+
+In this life there is always more to forgive. But the Bible looks forward to a day when forgiving will no longer be needed. It speaks of “new heavens and a new earth, wherein dwelleth righteousness” (2 Peter 3:13), where “God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away” (Revelation 21:4). No one there will ever wrong anyone again, for nothing “that defileth” will enter it (Revelation 21:27). And the Bible teaches that by then every wrong will have been dealt with: either paid for by Christ on the cross, or justly judged by God (Revelation 20:12). What remains is love: “Charity never faileth” (1 Corinthians 13:8). Preaching on that verse, the New England minister Jonathan Edwards, who lived in the 1700s, called heaven “a world of love”.[^edwards] There, all whom God has brought back to Himself through Jesus Christ will love Him, and one another, perfectly and for ever.
+
+If you have never turned to God yourself, that is where it all begins. The Westminster Shorter Catechism, a short summary of the Bible’s teaching in questions and answers, drawn up by ministers meeting in London in the 1640s, puts it like this: “Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, doth, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavour after, new obedience.”[^wsc] In plain words: it is a gift from God that saves. A person sees how wrong their sin is, and sees God’s mercy in Christ; they grieve over their sin and hate it, and turn from it to God, meaning from then on to live as He says, and trying to. The Lord Jesus still says, “Come unto me, all *ye* that labour and are heavy laden, and I will give you rest.” (Matthew 11:28).
+
+---
+
+## How this article was written
+
+I prepared this article with the help of Claude, an AI assistant made by Anthropic. It began as part of my article [“Did Jesus Lose His Temper with a Fig Tree?”]({{ site.baseurl }}{% post_url 2026-11-26-did-jesus-lose-his-temper-with-a-fig-tree %}), where it answered the question “Does forgiving someone mean letting them off?”. I planned what it should say and chose every change through many revisions. Claude drafted much of the wording under my direction, compared it with a modern article drawing on older Protestant teachers (see the footnote) and checked every Scripture quotation against the Authorised Version. I have checked and approved all of the content.
+
+{% include ai-signoff.html %}
+
+[^forgiveness]: For a fuller treatment, drawing on older Protestant teachers such as John Calvin, William Perkins and Thomas Watson, see [“Must We Forgive the Unrepentant?”](https://purelypresbyterian.com/2025/04/21/must-we-forgive-the-unrepentant/) on the Purely Presbyterian website (21 April 2025); see also [my note on quotations]({{ '/quotations/' | relative_url }}).
+
+[^edwards]: Jonathan Edwards, “Heaven: A World of Love”, a sermon on 1 Corinthians 13:8-10, preached in 1738 and first printed in 1852. You can read it [on the Chapel Library website](https://www.chapellibrary.org/read/hawo); see also [my note on quotations]({{ '/quotations/' | relative_url }}).
+
+[^wsc]: The Westminster Shorter Catechism, Question 87. You can read the whole Catechism {% include wsc-link.html q="87" text="on the Reformed Standards website" %}; see also [my note on quotations]({{ '/quotations/' | relative_url }}).
