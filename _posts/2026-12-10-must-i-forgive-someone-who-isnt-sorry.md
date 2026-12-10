@@ -2,6 +2,9 @@
 title: "Must I Forgive Someone Who Isn’t Sorry?"
 sections: [weary, deeper]
 changes:
+  - version: "1.6"
+    date: 2026-12-10
+    note: "Under ‘Forgiven so much’, the Lord Jesus’ story of the two servants now comes straight after the point it illustrates, ending with the master’s question (Matthew 18:33)."
   - version: "1.5"
     date: 2026-12-10
     note: "A sentence near the start now names the two sayings of the Lord Jesus it refers to."
@@ -80,7 +83,9 @@ Within the church, too, Jesus laid down a way of dealing with wrongs between His
 
 ## Forgiven so much
 
-Why should anyone forgive at all? The Bible’s answer is that every one of us has wronged God far more than anyone has ever wronged us, even in the worst of cases. That is not because what was done to us is small, but because of who God is. As a priest in the Bible named Eli warned his own sons, “If one man sin against another, the judge shall judge him: but if a man sin against the LORD, who shall intreat for him?” (1 Samuel 2:25). In plain words: a wrong against God is graver than any wrong between people, because He is God. Nor does this make light of what was done to you: the one who did it owes God for it too. The Lord Jesus told of a servant who was let off a debt of ten thousand talents, more than a working man could earn in many lifetimes, and who then seized a fellow servant who owed him a hundred pence, about a hundred days’ wages (Matthew 18:23-35).
+Why should anyone forgive at all? The Bible’s answer is that every one of us has wronged God far more than anyone has ever wronged us, even in the worst of cases. The Lord Jesus told a story to show it. A servant was let off a debt of ten thousand talents, more than a working man could earn in many lifetimes, and then seized a fellow servant who owed him a hundred pence, about a hundred days’ wages. His master asked him, “Shouldest not thou also have had compassion on thy fellowservant, even as I had pity on thee?” (Matthew 18:23-35).
+
+Our debt to God is so great, not because what was done to us is small, but because of who God is. As a priest in the Bible named Eli warned his own sons, “If one man sin against another, the judge shall judge him: but if a man sin against the LORD, who shall intreat for him?” (1 Samuel 2:25). In plain words: a wrong against God is graver than any wrong between people, because He is God. Nor does this make light of what was done to you: the one who did it owes God for it too.
 
 The Bible teaches that God stands ready to forgive all who call upon Him, because the Lord Jesus Christ, when He was put to death on a cross, “his own self bare our sins in his own body on the tree” (1 Peter 2:24), and took the punishment they deserved (Isaiah 53:5). But that offer is made for this life, not after it: “behold, now *is* the accepted time; behold, now *is* the day of salvation” (2 Corinthians 6:2). So Christians are to forgive “even as God for Christ’s sake hath forgiven you” (Ephesians 4:32). A forgiving heart is the fruit of having been forgiven so much.
 
