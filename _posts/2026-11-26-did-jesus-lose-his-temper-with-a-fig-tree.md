@@ -184,6 +184,8 @@ The One who cursed the fig tree, and then hung upon a tree, rose from the dead a
 
 I wrote the first draft of this article myself, and planned what it should say. Claude, an AI assistant made by Anthropic, helped me shorten and reorder it, drafted much of the present wording under my direction, and checked every Scripture quotation against the Authorised Version. I then went through it line by line and chose every change.
 
+{% include ai-signoff.html %}
+
 [^lloyd-jones]: Dr. Martyn Lloyd-Jones, “As Revealed by the Prophets”, a sermon on Isaiah 1:1-2 preached on 3 February 1963. You can hear it [on the MLJ Trust website](https://www.mljtrust.org/sermon/as-revealed-by-the-prophets/); see also [my note on quotations]({{ '/quotations/' | relative_url }}).
 
 [^forgiveness]: For a fuller treatment, drawing on older Protestant teachers such as John Calvin, William Perkins and Thomas Watson, see [“Must We Forgive the Unrepentant?”](https://purelypresbyterian.com/2025/04/21/must-we-forgive-the-unrepentant/) on the Purely Presbyterian website (21 April 2025); see also [my note on quotations]({{ '/quotations/' | relative_url }}).

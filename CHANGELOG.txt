@@ -5,6 +5,14 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.14.0 (10th December, A.D. 2026) - Shared closing lines for the AI notes
+-------------------------------------------------------------------------------------
+New: _includes/ai-signoff.html holds the two closing lines of every AI note: a word of praise to God
+  (Psalm 115:1) and the sign-off "Carl H". It is used at the end of the closing notes on "Afraid of the
+  Dark", the Sorrow and Joy Confession, the Believing Prayer study, the fig tree article and The Cut, so the
+  wording cannot drift apart. It replaces the two hand-written copies on the first two pages and puts back
+  a sign-off on the others. The Important note (_includes/standing-note.html) does not carry it.
+
 Version 7.13.0 (10th December, A.D. 2026) - AI notes in the first person, with no name
 --------------------------------------------------------------------------------------
 Change: every note saying what Carl did and what Claude did is now written in the first person ("I",

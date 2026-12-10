@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "4.9"
+    date: 2026-12-10
+    note: "The closing note on how this was written now ends with a word of praise to God and a sign-off."
   - version: "4.8"
     date: 2026-12-10
     note: "The closing note on how this was written, and the Important note at the top, are now in the first person and no longer name the author."
@@ -407,3 +410,5 @@ This study is my attempt to explain the verse biblically, letting the events aro
 ---
 
 *A note on how this was written:* The central ideas in this study are my own: reading Mark 11:24 through Philippians 2:13, the phrase-by-phrase paraphrase of the verse, and the terms “presumptive optimism” and “presumptive pessimism”, and the answer to them, “confidence in God”. I chose its direction, scope and much of the Scripture, and have reviewed every answer. The wording of most questions and answers, and many of the Bible references, were drafted by Claude, an AI assistant made by Anthropic, at my request. It has been through many revisions. Q. 16 borrows the phrase “the special rule” from Q. 99 of the Westminster Shorter Catechism. At my request, Claude also compared this study’s teaching with that of Protestant writers of the 1500s to the 1800s (Reformed, Puritan and Lutheran), including John Calvin, Martin Luther, Matthew Poole, John Gill, Thomas Goodwin, Thomas Watson, Thomas Vincent, Thomas Boston and J. C. Ryle, and it agrees with them on its main points. Q. 27 draws on their distinction between what God has expressly promised and what He has not, and its illustration of the parcel draws on John Gill’s comment on Mark 11:24. As with anything you read, please test what is taught here by the Word of God (Isaiah 8:20; 1 Thessalonians 5:21).
+
+{% include ai-signoff.html %}
