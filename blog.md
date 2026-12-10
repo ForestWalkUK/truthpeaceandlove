@@ -5,6 +5,8 @@ tag: blog
 permalink: /blog/
 ---
 
+Here you’ll find articles on questions people ask about the Bible, alongside shorter, more personal pieces: things I’ve seen or been through, and what God’s word has had to say to them.
+
 {% if site.posts.size == 0 %}
 Nothing has been posted yet.
 {% else %}
