@@ -2,6 +2,9 @@
 title: "Must I Forgive Someone Who Isn’t Sorry?"
 sections: [weary, deeper]
 changes:
+  - version: "1.1"
+    date: 2026-12-10
+    note: "Near the start, the passage on how our forgiving differs from God’s is now in plainer words, in two paragraphs. It makes clear that God forgives every sin of those who turn from their whole course of sin to Him, trusting in Jesus Christ; that no one has to remember every sin first; and that those who have turned to Him go on confessing sins as children to their Father. The note for anyone in danger now gives emergency numbers for other countries as well as the UK."
   - version: "1.0"
     date: 2026-12-10
     note: "First published."
@@ -11,7 +14,7 @@ Someone has wronged you, perhaps badly. Perhaps they have never said sorry, or w
 
 <div class="distress-note" markdown="1">
 
-If you are in danger now, or someone else is, please stop reading and call 999.
+If you are in danger now, or someone else is, please stop reading and call the emergency services: 999 in the UK, 911 in the US and Canada, 112 across Europe, or your own country’s emergency number.
 
 If you are not in immediate danger but are in despair, do not carry it alone today. Speak, in person, to someone you trust: a minister, a friend, or a family member. A page cannot see your face or answer a second question, and this one does not pretend to.
 
@@ -19,7 +22,9 @@ If you are not in immediate danger but are in despair, do not carry it alone tod
 
 ## What the Bible means by forgiving
 
-This article is mainly about forgiving one another: what we owe to someone who has wronged us. It is not chiefly about how God forgives, but the Bible will not let the two be kept apart. It teaches that God forgives everyone who turns to Him through Jesus Christ, as we shall see at the end, and that those whom He has forgiven are to forgive others in the same way: “even as Christ forgave you, so also *do* ye” (Colossians 3:13). Yet it also shows that our forgiving can only follow His, never match it. Only God can forgive a wrong done against Himself, only He can see whether a heart has truly turned (1 Samuel 16:7), and paying back a wrong belongs to Him, not to us (Romans 12:19). What we can follow is how ready He is to forgive: “thou, Lord, *art* good, and ready to forgive; and plenteous in mercy unto all them that call upon thee” (Psalm 86:5).
+This article is mainly about forgiving one another: what we owe to someone who has wronged us. It is not chiefly about how God forgives, but the Bible will not let the two be kept apart. It teaches that God forgives everyone who turns to Him through Jesus Christ, as we shall see at the end, and that those whom He has forgiven are to forgive others in the same way: “even as Christ forgave you, so also *do* ye” (Colossians 3:13). Yet the Bible also shows that our forgiving is not the same as God’s. When someone turns from their lifelong course of sin to God, trusting in Jesus Christ, He forgives them every one (Colossians 2:13), and their guilt before Him is taken away for good: “As far as the east is from the west, *so* far hath he removed our transgressions from us” (Psalm 103:12). But no one can have that forgiveness while holding on to their sin: “Let the wicked forsake his way, and the unrighteous man his thoughts: and let him return unto the LORD, and he will have mercy upon him; and to our God, for he will abundantly pardon” (Isaiah 55:7). That does not mean anyone must first remember and confess every sin of their life, which no one could do: “Who can understand *his* errors? cleanse thou me from secret *faults*” (Psalm 19:12). It means turning from a life lived against God, and owning the particular sins they know of. Those who have turned to God go on confessing sins as they come to mind. They are not forgiven all over again, for all their sins were forgiven when they first turned to Him; but they come back to God as children to their Father: “If we confess our sins, he is faithful and just to forgive us *our* sins, and to cleanse us from all unrighteousness” (1 John 1:9).
+
+When we forgive, we let go only of what someone owes us for the wrong they have done us; what they owe God is still between them and God. God can see whether a heart has truly turned (1 Samuel 16:7); we cannot, and must go by what people say and do. And God is the Judge, to whom paying back every wrong belongs (Romans 12:19); we are not, so we lay down our own claim and leave it with Him. What we *can* copy is how ready He is to forgive: “thou, Lord, *art* good, and ready to forgive; and plenteous in mercy unto all them that call upon thee” (Psalm 86:5).
 
 Forgiving does not mean pretending a wrong was never done, or calling it anything but wrong. In the prayer the Lord Jesus taught His followers, He spoke of it as letting go of a debt: “And forgive us our debts, as we forgive our debtors” (Matthew 6:12). Not every wrong needs to be raised at all: love passes over many faults without ever mentioning them, “for charity shall cover the multitude of sins” (1 Peter 4:8). The Bible’s word “charity” means love. But where a wrong must be dealt with, the Bible speaks of forgiving in two ways. The Lord Jesus told His followers that when they pray, they are to forgive “if ye have ought against any” (Mark 11:25), with nothing said about whether the wrongdoer is sorry. Yet He also said, “If thy brother trespass against thee, rebuke him; and if he repent, forgive him.” (Luke 17:3). In plain words: if someone wrongs you, tell them so, and if they own the wrong and turn from it, forgive them. Bible teachers down the centuries have explained how these fit together in different ways,[^forgiveness] but what we are to do is plain.
 
