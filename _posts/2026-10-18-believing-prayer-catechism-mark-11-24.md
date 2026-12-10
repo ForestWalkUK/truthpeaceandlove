@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "4.7"
+    date: 2026-12-10
+    note: "The author is now called simply “Carl” in the text, since the byline at the top already gives his name."
   - version: "4.6"
     date: 2026-11-27
     note: "In the Important note, ‘This catechism’ now reads ‘This study’."
@@ -400,4 +403,4 @@ This study is my attempt to explain the verse biblically, letting the events aro
 
 ---
 
-*A note on how this was written:* The central ideas in this study are my own: reading Mark 11:24 through Philippians 2:13, the phrase-by-phrase paraphrase of the verse, and the terms “presumptive optimism” and “presumptive pessimism”, and the answer to them, “confidence in God”. I chose its direction, scope and much of the Scripture, and have reviewed every answer. The wording of most questions and answers, and many of the Bible references, were drafted by Claude, an AI assistant made by Anthropic, at my request. It has been through many revisions. Q. 16 borrows the phrase “the special rule” from Q. 99 of the Westminster Shorter Catechism. At my request, Claude also compared this study’s teaching with that of Protestant writers of the 1500s to the 1800s (Reformed, Puritan and Lutheran), including John Calvin, Martin Luther, Matthew Poole, John Gill, Thomas Goodwin, Thomas Watson, Thomas Vincent, Thomas Boston and J. C. Ryle, and it agrees with them on its main points. Q. 27 draws on their distinction between what God has expressly promised and what He has not, and its illustration of the parcel draws on John Gill’s comment on Mark 11:24. As with anything you read, please test what is taught here by the Word of God (Isaiah 8:20; 1 Thessalonians 5:21). — Carl H
+*A note on how this was written:* The central ideas in this study are my own: reading Mark 11:24 through Philippians 2:13, the phrase-by-phrase paraphrase of the verse, and the terms “presumptive optimism” and “presumptive pessimism”, and the answer to them, “confidence in God”. I chose its direction, scope and much of the Scripture, and have reviewed every answer. The wording of most questions and answers, and many of the Bible references, were drafted by Claude, an AI assistant made by Anthropic, at my request. It has been through many revisions. Q. 16 borrows the phrase “the special rule” from Q. 99 of the Westminster Shorter Catechism. At my request, Claude also compared this study’s teaching with that of Protestant writers of the 1500s to the 1800s (Reformed, Puritan and Lutheran), including John Calvin, Martin Luther, Matthew Poole, John Gill, Thomas Goodwin, Thomas Watson, Thomas Vincent, Thomas Boston and J. C. Ryle, and it agrees with them on its main points. Q. 27 draws on their distinction between what God has expressly promised and what He has not, and its illustration of the parcel draws on John Gill’s comment on Mark 11:24. As with anything you read, please test what is taught here by the Word of God (Isaiah 8:20; 1 Thessalonians 5:21). — Carl
