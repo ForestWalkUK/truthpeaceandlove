@@ -5,6 +5,13 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.13.0 (10th December, A.D. 2026) - AI notes in the first person, with no name
+--------------------------------------------------------------------------------------
+Change: every note saying what Carl did and what Claude did is now written in the first person ("I",
+  "me", "my") and names no one but Claude: the closing notes on "Afraid of the Dark", the Sorrow and Joy
+  Confession, the Believing Prayer study and the fig tree article, the Important note
+  (_includes/standing-note.html), and the note at the foot of The Cut. The rule is in CLAUDE.md.
+
 Version 7.12.0 (4th December, A.D. 2026) - Back-to-top button beside the text column on desktop
 -----------------------------------------------------------------------------------------------------
 Change: on desktop widths (above 52em) the floating up button sits 1.5rem to the right of the text column instead

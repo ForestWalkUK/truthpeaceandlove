@@ -1,6 +1,9 @@
 ---
 title: "Afraid of the Dark? Halloween and the Light of the World"
 changes:
+  - version: "1.12"
+    date: 2026-12-10
+    note: "The closing note on how this was written is now in the first person."
   - version: "1.11"
     date: 2026-12-10
     note: "The author is now called simply “Carl” in the text, since the byline at the top already gives his name."
@@ -173,7 +176,7 @@ Halloween gives people a reason to gather, a few hours of thrills, and a pumpkin
 
 ## How this article was written
 
-This article was written by Carl with the help of Claude, an AI assistant made by Anthropic. It took shape over many working sessions and rounds of revision. Along the way I brought my own handwritten material to it, and added further material prayerfully as the work went on. Claude helped with historical research, with drafting and refining the wording, and with checking every Scripture quotation against the Authorised (King James) Version. All of the content has been checked and approved by me, and the final editorial decisions are mine.
+I prepared this article with the help of Claude, an AI assistant made by Anthropic. It took shape over many working sessions and rounds of revision. I brought my own handwritten material to it, and added further material prayerfully as the work went on. Claude helped with historical research, with drafting and refining the wording, and with checking every Scripture quotation against the Authorised (King James) Version. I have checked and approved all of the content, and the final editorial decisions are mine.
 
 For all that is in accordance with His truth, the glory belongs to God alone, through our Lord Jesus Christ. “Not unto us, O LORD, not unto us, but unto thy name give glory, for thy mercy, *and* for thy truth’s sake” (Psalm 115:1).
 

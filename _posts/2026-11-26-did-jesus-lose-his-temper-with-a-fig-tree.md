@@ -182,7 +182,7 @@ The One who cursed the fig tree, and then hung upon a tree, rose from the dead a
 
 ## How this article was written
 
-Carl wrote the first draft of this article himself, and planned what it should say. Claude, an AI assistant made by Anthropic, helped him shorten and reorder it, drafted much of the present wording under his direction, and checked every Scripture quotation against the Authorised Version. Carl then went through it line by line and chose every change.
+I wrote the first draft of this article myself, and planned what it should say. Claude, an AI assistant made by Anthropic, helped me shorten and reorder it, drafted much of the present wording under my direction, and checked every Scripture quotation against the Authorised Version. I then went through it line by line and chose every change.
 
 [^lloyd-jones]: Dr. Martyn Lloyd-Jones, “As Revealed by the Prophets”, a sermon on Isaiah 1:1-2 preached on 3 February 1963. You can hear it [on the MLJ Trust website](https://www.mljtrust.org/sermon/as-revealed-by-the-prophets/); see also [my note on quotations]({{ '/quotations/' | relative_url }}).
 
