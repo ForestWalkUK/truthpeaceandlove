@@ -8,9 +8,11 @@ _config.yml).
 Version 7.17.0 (11th December, A.D. 2026) - The Bible section
 -------------------------------------------------------------
 New: Added the Bible section at /bible/: an opening page, "Has God spoken?" and "What the Bible says about
-  itself". #bible added to the menu before #creation; the #isittrue door now leads to /bible/; the Creation
+  itself". #whythebible added to the menu before #creation; the #isittrue door now leads to /bible/; the Creation
   opening page now points to the Bible section. Two site rules recorded in CLAUDE.md ("God" always with a
   capital G; the site in Carl's own voice). Photographs for these pages will follow in a later version.
+Fixed: All subtitles (decks), including /thecut/, no longer break onto two lines when they would fit on one:
+  the narrow width limit and line-balancing on .deck in style.css are removed, so they use the full width.
 
 Version 7.16.0 (11th December, A.D. 2026) - Quotations and links
 ----------------------------------------------------------------

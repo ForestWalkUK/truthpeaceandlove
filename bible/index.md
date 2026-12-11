@@ -1,7 +1,7 @@
 ---
 layout: section
 title: The Bible
-tag: bible
+tag: whythebible
 deck: Why this old book claims to be God’s own word to you.
 permalink: /bible/
 ---
@@ -16,13 +16,13 @@ Most people have a Bible somewhere, or have seen one, but few have read much of 
 
 This section is for anyone who has wondered whether the Bible is worth taking seriously.
 
-## whatitis
+## What the Bible is
 
 The Bible is not one book but sixty-six, gathered into one volume, and the men who wrote them could hardly have been more different. Among them were Moses, brought up in the palace of Egypt’s king and then a shepherd for forty years; David, a shepherd boy who became a soldier, a poet and a king; Daniel, a captive who rose to high office in Babylon (in modern Iraq); Amos, a herdsman; and Nehemiah, a servant at the court of Persia (modern Iran). Among the later writers were a tax collector, Matthew; two fishermen, Peter and John; a doctor, Luke; and Paul, a scholar who made tents for a living.
 
 They wrote in palaces and in prisons, in the wilderness and far from home as captives, in times of war and of peace. They wrote in lands as far apart as Babylon and Rome, in three languages (Hebrew; Aramaic, a language close to Hebrew; and Greek), and up to fifteen centuries apart, and most of them never met one another. What they wrote takes many forms: history and law, songs and wise sayings, messages from God about their own day and about what was still to come, the accounts of the life of Jesus, and letters.
 
-Yet the Bible claims that behind all these writers stands one Author, God Himself, who breathed out His word through them (2 Timothy 3:16; 2 Peter 1:21).
+Yet the Bible claims that behind all these writers stands one Author, God Himself, who breathed out His word through them (2 Timothy 3:16; 2 Peter 1:21). This is what is meant when the Bible is said to be “inspired”.
 
 <details class="explainer" id="inspired"><summary>What does “inspired” mean? <em>(tap or click to read)</em></summary><p>In everyday English, “inspired” usually means full of fresh ideas, as when we call a painting or a speech inspired, but when the Bible speaks of inspiration it means something quite different. The word comes from the Latin <em>spirare</em>, “to breathe”, which also gives us “respiratory”. Where the Authorised Version says “All scripture <em>is</em> given by inspiration of God” (2 Timothy 3:16), Paul, one of the first followers of Jesus Christ, used a single Greek word, <em>theopneustos</em>. It joins <em>theos</em>, “God”, to a word meaning “to breathe”, so it means “God-breathed”, or breathed out by God.</p><p>In both languages the word for “spirit” is also the word for “breath”: the Latin <em>spiritus</em>, and the Greek <em>pneuma</em>, which the New Testament uses for the Holy Spirit. The Bible’s claim is that its words came from God as surely as our words come out with our breath.</p></details>
 
@@ -42,13 +42,13 @@ File: assets/images/bible/bible-1611.webp (WebP, about 1600 px wide, under 200 K
 Notes: If the chosen photograph shows a particular page, name it in the caption (for example “the first page of Genesis”).
 Rules: a real photograph, not AI-generated; no people from Bible history and no representation of God; credit line kept. {% endcomment %}
 
-## onestory
+## One story from beginning to end
 
 For all its many writers, the Bible tells one story. It begins with God making the world and everything in it, and the first man and woman, Adam and Eve. It tells how they disobeyed God, drawn in by the lie of the devil, and how every one of us since has been born with the same nature, turned away from God; and it tells of the trouble that has followed in every generation. Yet from its first pages it carries a promise: that God would send Someone to put things right (Genesis 3:15).
 
-The Bible says that this promise was kept in Jesus Christ. The Lord Jesus Himself said of the Old Testament, which was the Bible of His day, “they are they which testify of me” (John 5:39). That is, the whole of it points to Him.
+The Bible says that this promise was kept in Jesus Christ. The Lord Jesus Himself said of the Old Testament, the Scriptures He read and taught from, “they are they which testify of me” (John 5:39). That is, the whole of it points to Him.
 
-## whatitclaims
+## What the Bible claims
 
 The Bible does not present itself as the best thoughts of good men about God. Again and again it claims to be God’s own words: in the Authorised Version alone, the words “saith the LORD” come hundreds of times.
 
@@ -58,7 +58,7 @@ The pages in this section look, or will look, at that claim: why a Maker would s
 
 None of this is offered as a proof that leaves no room for doubt. The reasons are real, and they show that the Bible deserves a hearing. But the Bible itself says that a person comes to know it is God’s word when God, by His Holy Spirit, opens their eyes as they read it (Psalm 119:18; Luke 24:45). That is why each page here closes with an invitation to read it for yourself.
 
-## whereitbegins
+## Where to begin
 
 The Bible’s account of where the world came from is in its first book, Genesis. If the Bible is God’s word, then its opening chapters are true history, not myth. The [Creation](/creation/) section looks at them.
 

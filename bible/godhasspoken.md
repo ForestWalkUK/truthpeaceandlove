@@ -3,7 +3,7 @@ layout: article
 title: Has God spoken?
 tag: Godhasspoken
 deck: If there is a Maker, why would He not tell us who He is?
-section: bible
+section: whythebible
 order: 1
 permalink: /bible/godhasspoken/
 changes:
@@ -16,7 +16,7 @@ Every one of us woke up one day to find ourselves alive, in a world we did not m
 
 This page asks a question that comes before all the others in this section: if there is a God who made the world, has He ever told us any of this?
 
-## whattheworldshows
+## What the world shows
 
 Look around and some things are plain to anyone. The world is ordered: the sun rises, the seasons turn, a seed becomes a tree. It is full of beauty that we did not put there. And inside ourselves we find a sense of right and wrong that we did not invent and cannot shake off.
 
@@ -39,7 +39,7 @@ Paul, one of the first followers of Jesus Christ, wrote that God’s “eternal 
 
 You may have been taught that the world came about by itself, with no Maker at all. If so, the [Creation](/creation/) section looks at that question. This page carries on from the Bible’s starting point: “In the beginning God created the heaven and the earth” (Genesis 1:1).
 
-## whatitcannottell
+## What it cannot tell us
 
 You can tell a good deal about a craftsman from his work: that he is skilled, that he is careful, that he is strong. But you cannot know his mind until he speaks. His work will not tell you his name, why he made it, or what he wants you to do with it.
 
@@ -56,7 +56,7 @@ So it is with the world. The sky can tell us that God is great. It cannot tell u
 
 People have searched for these answers sincerely and in many ways, and have come to very different conclusions. They cannot all be right. If the answers are to be known for certain, they must come from the One who knows them, and who was there at the beginning when no one else was.
 
-## whyhewouldspeak
+## Why He would speak
 
 The Bible says that God does not leave us to guess. It tells how Paul and his companion Barnabas once came to a town called Lystra, in what is now Turkey, where most of the people worshipped other gods. Paul told them that God had always shown His kindness to them:
 
@@ -64,7 +64,7 @@ The Bible says that God does not leave us to guess. It tells how Paul and his co
 
 A Maker who keeps us alive every day, and fills our lives with good things we did not earn, is not a Maker who does not care. It is what we would expect of such a God that He would speak to the people He has made.
 
-## atathens
+## Paul at Athens
 
 On another journey Paul came to Athens, the great city of the Greek world, full of temples and thinkers. He found there an altar with the words “TO THE UNKNOWN GOD” written on it (Acts 17:23). The people of Athens sensed that there was a God they did not know.
 
@@ -78,7 +78,7 @@ He went on to say that God made every nation of mankind, and set us here for a p
 
 “If haply they might feel after him” means “in the hope that they might reach out for Him”, like someone feeling their way in the dark. But Paul did not leave them in the dark. He told them that the God they were reaching out for had now made Himself known, and had raised Jesus Christ from the dead (Acts 17:18, 31).
 
-## hehasspoken
+## God has spoken
 
 This is the Bible’s answer to the question at the top of this page. It says that God speaks to every one of us in what He has made and in what He does. The heavens declare His glory, as David said, and “Day unto day uttereth speech” (Psalm 19:2): every day that passes tells of Him. His care for us, in the rain, the harvest and every good thing we did not earn, bears witness to His kindness, as Paul told the people of Lystra.
 
