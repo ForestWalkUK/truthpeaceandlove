@@ -18,6 +18,9 @@ menu:
   - tag: gospels
     name: The Gospels
     url: /gospels/
+  - tag: bible
+    name: The Bible
+    url: /bible/
   - tag: creation
     name: Creation
     url: /creation/
@@ -48,7 +51,7 @@ doors:
     url: /weary/
   - tag: isittrue
     line: Is any of this actually true?
-    url: /creation/
+    url: /bible/
   - tag: otherbeliefs
     line: I hold other beliefs about God and the world.
     url: /other-beliefs/
