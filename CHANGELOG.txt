@@ -13,6 +13,7 @@ New: Added the Bible section at /bible/: an opening page, "Has God spoken?" and 
   capital G; the site in Carl's own voice). Photographs for these pages will follow in a later version.
 Fixed: All subtitles (decks), including /thecut/, no longer break onto two lines when they would fit on one:
   the narrow width limit and line-balancing on .deck in style.css are removed, so they use the full width.
+Changed: article pages can now have plain subheads (hash_heads: false in the front matter); the Bible articles use it.
 
 Version 7.16.0 (11th December, A.D. 2026) - Quotations and links
 ----------------------------------------------------------------

@@ -3,7 +3,7 @@ layout: default
 ---
 {% comment %} An article inside a section. In the text, "## words" becomes a hashtag sub-heading (#words). {% endcomment %}
 {% include page-head.html byline=true %}
-<div class="prose hash-heads{% unless page.dropcap == false %} drop{% endunless %}">
+<div class="prose{% unless page.hash_heads == false %} hash-heads{% endunless %}{% unless page.dropcap == false %} drop{% endunless %}">
 {% include standing-note.html %}
 {{ content }}
 {% include changelog.html %}

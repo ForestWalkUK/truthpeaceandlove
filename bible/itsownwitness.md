@@ -6,6 +6,7 @@ deck: The Bible’s own claim, and what the Lord Jesus said about it.
 section: whythebible
 order: 2
 permalink: /bible/itsownwitness/
+hash_heads: false
 changes:
   - version: "1.0"
     date: 2026-12-11
@@ -75,7 +76,7 @@ But there is more to weigh than the Bible’s word about itself. The Lord Jesus 
 
 Those who had seen Him staked their lives on it. They were beaten and threatened for saying that He had risen, and went on saying it (Acts 5:40-42); James, one of the twelve, was put to death for it (Acts 12:2); early Christian writers record that Peter and Paul were put to death in Rome; and old Christian tradition holds that most of the others died for the same testimony. People will sometimes die for a lie they believe to be true. But these men were in a position to know whether they had seen Him alive, and men do not suffer and die for what they know to be a lie.
 
-These are claims, and large ones. Christians down the centuries have examined them carefully and found them true, and so have I. If they are true, the question is settled: the One who rose from the dead is the Son of God (Romans 1:4), and when He says that the Scriptures are God’s word and “cannot be broken”, He is not mistaken.
+These are claims, and large ones. Christians down the centuries have examined them carefully and found them true. If they are true, the question is settled: the One who rose from the dead is the Son of God (Romans 1:4), and when He says that the Scriptures are God’s word and “cannot be broken”, He is not mistaken.
 
 If it is God’s word, then it is not only for scholars or churchgoers. It is God speaking to you. Paul told Timothy that the Bible is able to make a person “wise unto salvation through faith which is in Christ Jesus” (2 Timothy 3:15): able, that is, to show you how to be rescued by God, through trusting in Christ.
 
