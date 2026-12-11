@@ -8,6 +8,9 @@ order: 1
 permalink: /bible/godhasspoken/
 hash_heads: false
 changes:
+  - version: "1.1"
+    date: 2026-12-11
+    note: "Made clearer that the Bible speaks of Jesus Christ from beginning to end (Luke 24:27), with His coming, life, death, resurrection and return to heaven at its centre."
   - version: "1.0"
     date: 2026-12-11
     note: "First published."
@@ -95,7 +98,7 @@ The Bible says that God spoke these words first through the prophets, the men th
 
 “At sundry times and in divers manners” means at many different times and in many different ways.
 
-The Bible claims to be the written record of what God has said. It begins at the beginning, with the account of the One who was there. It tells us where we came from, why we are here, what has gone wrong, and what is still to come. And at its centre it tells us of Jesus Christ, through whom God has spoken most clearly of all.
+The Bible claims to be the written record of what God has said. It begins at the beginning, with the account of the One who was there. It tells us where we came from, why we are here, what has gone wrong, and what is still to come. And from beginning to end it tells us of Jesus Christ (Luke 24:27). At the very centre of the Bible stand His coming into the world as a man, His life, His death, His rising from the dead and His return to heaven; and through Him God has spoken most clearly of all.
 
 That claim does not prove itself, and none of the pages in this section pretend that it does. But if there is a God who made us, the question of whether He has spoken is the most important question we could ask. The next page, [What the Bible says about itself](/bible/itsownwitness/), looks at what the Bible claims in its own words.
 
