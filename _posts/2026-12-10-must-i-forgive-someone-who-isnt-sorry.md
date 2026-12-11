@@ -2,6 +2,9 @@
 title: "Must I Forgive Someone Who Isn’t Sorry?"
 sections: [weary, deeper]
 changes:
+  - version: "2.2"
+    date: 2026-12-11
+    note: "The link to Jonathan Edwards’ sermon now goes to Chapel Library’s page for it, where you can choose to read it online or download it as a PDF or ePub."
   - version: "2.1"
     date: 2026-12-11
     note: "The links to my note on quotations now read “my note on quotations and links”, matching that page’s new title."
@@ -120,6 +123,6 @@ I prepared this article with the help of Claude, an AI assistant made by Anthrop
 
 [^forgiveness]: For a fuller treatment, drawing on older Protestant teachers such as John Calvin, William Perkins and Thomas Watson, see [“Must We Forgive the Unrepentant?”](https://purelypresbyterian.com/2025/04/21/must-we-forgive-the-unrepentant/) on the Purely Presbyterian website (21 April 2025); see also [my note on quotations and links]({{ '/quotations/' | relative_url }}).
 
-[^edwards]: Jonathan Edwards, “Heaven: A World of Love”, a sermon on 1 Corinthians 13:8-10, preached in 1738 and first printed in 1852. You can read it [on the Chapel Library website](https://www.chapellibrary.org/read/hawo); see also [my note on quotations and links]({{ '/quotations/' | relative_url }}).
+[^edwards]: Jonathan Edwards, “Heaven: A World of Love”, a sermon on 1 Corinthians 13:8-10, preached in 1738 and first printed in 1852. You can read it [on the Chapel Library website](https://www.chapellibrary.org/book/hawo/heaven-a-world-of-love-edwardsjonathan); see also [my note on quotations and links]({{ '/quotations/' | relative_url }}).
 
 [^wsc]: The Westminster Shorter Catechism, Question 87. You can read the whole Catechism {% include wsc-link.html q="87" text="on the Reformed Standards website" %}; see also [my note on quotations and links]({{ '/quotations/' | relative_url }}).
