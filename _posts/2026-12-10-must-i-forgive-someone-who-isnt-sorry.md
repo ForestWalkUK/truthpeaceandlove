@@ -2,6 +2,9 @@
 title: "Must I Forgive Someone Who Isn’t Sorry?"
 sections: [weary, deeper]
 changes:
+  - version: "2.0"
+    date: 2026-12-11
+    note: "The link to Jonathan Edwards’ sermon “Heaven: A World of Love” now goes to the Chapel Library website again."
   - version: "1.9"
     date: 2026-12-11
     note: "Older wording is now explained in more varied ways, rather than with the same phrase each time; one explanation that repeated the sentence before it has been removed."
@@ -100,7 +103,7 @@ The Bible teaches that God stands ready to forgive all who call upon Him, becaus
 
 ## A world of love
 
-In this life there is always more to forgive. But the Bible looks forward to a day when forgiving will no longer be needed. It speaks of “new heavens and a new earth, wherein dwelleth righteousness” (2 Peter 3:13), where “God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away” (Revelation 21:4). No one there will ever wrong anyone again, for nothing “that defileth” will enter it (Revelation 21:27). And the Bible teaches that by then every wrong will have been dealt with: either paid for by Christ on the cross, or justly judged by God (Revelation 20:12). What remains is love: “Charity never faileth” (1 Corinthians 13:8). In [a sermon on that verse]({{ '/deeper/heaven/' | relative_url }}), the New England minister Jonathan Edwards, who lived in the 1700s, called heaven “a world of love”.[^edwards] There, all whom God has brought back to Himself through Jesus Christ will love Him, and one another, perfectly and for ever.
+In this life there is always more to forgive. But the Bible looks forward to a day when forgiving will no longer be needed. It speaks of “new heavens and a new earth, wherein dwelleth righteousness” (2 Peter 3:13), where “God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away” (Revelation 21:4). No one there will ever wrong anyone again, for nothing “that defileth” will enter it (Revelation 21:27). And the Bible teaches that by then every wrong will have been dealt with: either paid for by Christ on the cross, or justly judged by God (Revelation 20:12). What remains is love: “Charity never faileth” (1 Corinthians 13:8). Preaching on that verse, the New England minister Jonathan Edwards, who lived in the 1700s, called heaven “a world of love”.[^edwards] There, all whom God has brought back to Himself through Jesus Christ will love Him, and one another, perfectly and for ever.
 
 If you have never turned to God yourself, that is where it all begins. The Westminster Shorter Catechism, a short summary of the Bible’s teaching in questions and answers, drawn up by ministers meeting in London in the 1640s, puts it like this: “Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, doth, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavour after, new obedience.”[^wsc] In plain words: it is a gift from God that saves. A person sees how wrong their sin is, and sees God’s mercy in Christ; they grieve over their sin and hate it, and turn from it to God, meaning from then on to live as He says, and trying to. The Lord Jesus still says, “Come unto me, all *ye* that labour and are heavy laden, and I will give you rest.” (Matthew 11:28).
 
@@ -114,6 +117,6 @@ I prepared this article with the help of Claude, an AI assistant made by Anthrop
 
 [^forgiveness]: For a fuller treatment, drawing on older Protestant teachers such as John Calvin, William Perkins and Thomas Watson, see [“Must We Forgive the Unrepentant?”](https://purelypresbyterian.com/2025/04/21/must-we-forgive-the-unrepentant/) on the Purely Presbyterian website (21 April 2025); see also [my note on quotations]({{ '/quotations/' | relative_url }}).
 
-[^edwards]: Jonathan Edwards, “Heaven: A World of Love”, a sermon on 1 Corinthians 13:8-10, preached in 1738 and first printed in 1852. You can read the whole sermon [on this site]({{ '/deeper/heaven/' | relative_url }}), in the edition published by Chapel Library, by their kind permission; see also [my note on quotations]({{ '/quotations/' | relative_url }}).
+[^edwards]: Jonathan Edwards, “Heaven: A World of Love”, a sermon on 1 Corinthians 13:8-10, preached in 1738 and first printed in 1852. You can read it [on the Chapel Library website](https://www.chapellibrary.org/read/hawo); see also [my note on quotations]({{ '/quotations/' | relative_url }}).
 
 [^wsc]: The Westminster Shorter Catechism, Question 87. You can read the whole Catechism {% include wsc-link.html q="87" text="on the Reformed Standards website" %}; see also [my note on quotations]({{ '/quotations/' | relative_url }}).
