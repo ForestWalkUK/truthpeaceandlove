@@ -19,7 +19,7 @@ menu:
     name: The Gospels
     url: /gospels/
   - tag: whythebible
-    name: The Bible
+    name: Why the Bible?
     url: /bible/
   - tag: creation
     name: Creation

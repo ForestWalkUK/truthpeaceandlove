@@ -5,6 +5,7 @@ tag: itsownwitness
 deck: The Bible’s own claim, and what the Lord Jesus said about it.
 section: whythebible
 order: 2
+date: 2026-12-11
 permalink: /bible/itsownwitness/
 hash_heads: false
 changes:

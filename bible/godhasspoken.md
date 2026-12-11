@@ -5,6 +5,7 @@ tag: Godhasspoken
 deck: If there is a Maker, why would He not tell us who He is?
 section: whythebible
 order: 1
+date: 2026-12-11
 permalink: /bible/godhasspoken/
 hash_heads: false
 changes:

@@ -1,8 +1,9 @@
 ---
 layout: section
-title: The Bible
+title: Why the Bible?
 tag: whythebible
 deck: Why this old book claims to be God’s own word to you.
+date: 2026-12-11
 permalink: /bible/
 ---
 
