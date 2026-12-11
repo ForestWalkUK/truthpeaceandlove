@@ -2,6 +2,9 @@
 title: "Did Jesus Lose His Temper with a Fig Tree?"
 sections: [deeper]
 changes:
+  - version: "1.34"
+    date: 2026-12-11
+    note: "The link to my note on quotations now reads “my note on quotations and links”, matching that page’s new title."
   - version: "1.33"
     date: 2026-12-10
     note: "The section you could open on forgiving others (“Does forgiving someone mean letting them off?”) has become a separate article, “Must I Forgive Someone Who Isn’t Sorry?”, now linked under ‘Have faith in God’. The footnote on further reading has moved to that article. The sentence before the link now says that faith in God is the root and a forgiving heart its fruit: the Bible teaches that God’s forgiveness is received through faith, not that faith comes from being forgiven."
@@ -179,4 +182,4 @@ I wrote the first draft of this article myself, and planned what it should say. 
 
 {% include ai-signoff.html %}
 
-[^lloyd-jones]: Dr. Martyn Lloyd-Jones, “As Revealed by the Prophets”, a sermon on Isaiah 1:1-2 preached on 3 February 1963. You can hear it [on the MLJ Trust website](https://www.mljtrust.org/sermon/as-revealed-by-the-prophets/); see also [my note on quotations]({{ '/quotations/' | relative_url }}).
+[^lloyd-jones]: Dr. Martyn Lloyd-Jones, “As Revealed by the Prophets”, a sermon on Isaiah 1:1-2 preached on 3 February 1963. You can hear it [on the MLJ Trust website](https://www.mljtrust.org/sermon/as-revealed-by-the-prophets/); see also [my note on quotations and links]({{ '/quotations/' | relative_url }}).
