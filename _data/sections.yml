@@ -78,6 +78,6 @@ footer:
   - tag: howitiswritten
     name: How this site is written
     url: /how-this-site-is-written/
-  - tag: quotations
-    name: Quotations
+  - tag: quotesandlinks
+    name: Quotations and links
     url: /quotations/

@@ -1,14 +1,16 @@
 ---
 layout: page
-title: Quotations
-tag: quotations
+title: Quotations and links
+tag: quotesandlinks
 permalink: /quotations/
 ai_note: none
 ---
 
-On this site I sometimes quote, or draw on, the words of other preachers and writers, past and present. I do so because God has given many of His servants great gifts in explaining the Bible, and I have been helped by them, as I hope you will be.
+On this site I sometimes quote, or draw on, the words of other preachers and writers, past and present. I also link to things on other websites: sermons, recordings, articles and books; the pages of churches, publishers and other organisations; and news reports, facts and figures that I mention. I do so because God has given many of His servants great gifts in explaining the Bible, and I have been helped by them, as I hope you will be; and because you should be able to see where things come from and check them for yourself.
 
-But quoting someone, or pointing you to their sermons, does not mean that I agree with all their beliefs, or with the church they belong to, or belonged to. I can only recommend what agrees with the Bible, which alone is the Word of God, and with faithful summaries of its teaching such as the Westminster Confession of Faith and its Catechisms (statements of Bible teaching drawn up in the 1640s).
+But quoting someone, or linking to something, does not mean that I agree with everything they believe or say, or with the church or organisation they belong to, or belonged to. I can only recommend what agrees with the Bible, which alone is the Word of God, and with faithful summaries of its teaching such as the Westminster Confession of Faith and its Catechisms (statements of Bible teaching drawn up in the 1640s). Other websites are run by other people, and what is on them may change after I have linked to them.
+
+Now and then I quote someone whose teaching I believe is wrong, so that you can see exactly what is being said. I give enough detail for you to find the source, but I do not recommend their teaching, and I do not usually link to it.
 
 ## Why I say this
 

@@ -5,6 +5,12 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.16.0 (11th December, A.D. 2026) - Quotations and links
+----------------------------------------------------------------
+Change: The quotations page is now "Quotations and links" (#quotesandlinks), covering links to other websites
+  as well as quotations; its address stays /quotations/. Footer link renamed to match; CLAUDE.md rule on
+  outside links updated.
+
 Version 7.15.0 (10th December, A.D. 2026) - Article on forgiving the unrepentant; Westminster link include
 -------------------------------------------------------------------------------------------------------
 New: _includes/wsc-link.html for links to the Westminster Shorter Catechism (external for now; one file to
