@@ -95,12 +95,7 @@ main > .thecut{max-width:none}
 .thecut .card .side b{font-weight:800}
 .thecut .card .dnote{font:italic 400 calc(20px*var(--s))/1.45 "Source Sans 3",sans-serif;margin:0 0 4px}
 .thecut .card blockquote{margin:.4em 0 .6em}
-/* sections the reader can open, on this page only: a bordered label with a + / - box, so it looks tappable */
-.thecut details.explainer>summary{list-style:none;display:flex;align-items:center;gap:12px;width:fit-content;max-width:100%;min-height:44px;box-sizing:border-box;padding:6px 16px 6px 6px;border:2px solid var(--ink);cursor:pointer;font:italic 700 calc(20px*var(--s))/1.25 "Source Sans 3",sans-serif}
-.thecut details.explainer>summary::-webkit-details-marker{display:none}
-.thecut details.explainer>summary::before{content:"+";flex:0 0 28px;height:28px;display:grid;place-items:center;background:var(--ink);color:var(--paper);font:normal 800 22px/1 "Source Sans 3",sans-serif}
-.thecut details.explainer[open]>summary::before{content:"\2212"}
-.thecut details.explainer[open]>summary{margin-bottom:12px}
+/* the labels of the sections the reader can open (bordered, with a + / - box) are now the site-wide TPL Explainer label in style.css (v7.22.0) */
 .thecut .card details.explainer{margin:0 0 14px}
 .thecut .card details.explainer>:not(summary){margin-left:1em;padding-left:.6em}
 .thecut .card details.explainer.whole>blockquote{margin:0 0 .4em;padding:.1em 0 .1em 1.15em;border-left:4px solid var(--rubric)}
@@ -108,7 +103,10 @@ main > .thecut{max-width:none}
 .thecut .card blockquote .gv{margin:0 0 .35em}
 /* v7.21.0: inside the sections the reader can open, the paragraphs have no top or bottom margin here (the site rule's padding spaces them), so the thin rule down
    their left runs unbroken; the closing line (style.css) follows the narrower indent in the cards, and sits at the margin under a whole passage */
-.thecut .later details.explainer>:not(summary){margin-block:0}.thecut .card dl.wl dt:first-child{margin-top:0}
+.thecut .later details.explainer>:not(summary){margin-block:0}
+/* v7.22.0: boxes in the page's text (repentance, faith) keep the site's indent; the page's own paragraph margins had cancelled it */
+.thecut .later .prose details.explainer>:not(summary){margin-left:2.5em}
+@media(max-width:40em){.thecut .later .prose details.explainer>:not(summary){margin-left:1em}}.thecut .card dl.wl dt:first-child{margin-top:0}
 .thecut .card details.explainer[open]::after{margin-left:1.333em;padding-left:.8em}
 .thecut .card details.explainer.whole[open]::after{margin-left:0;padding-left:0;border-left:0}
 .thecut .card .wl-head{margin:.6em 0 .2em}
@@ -119,7 +117,7 @@ main > .thecut{max-width:none}
 .thecut .deck-narrow{display:none}
 
 @media(max-width:820px){.thecut .stage{grid-template-columns:minmax(0,1fr)}.thecut .panel{display:flex;flex-direction:column}.thecut .panel .btns{order:-1;margin:0 0 16px}.thecut .deck-wide{display:none}.thecut .deck-narrow{display:block}.thecut .panel .intro{display:none}}
-@media(max-width:40em){.thecut .card h4{font-size:calc(23px*var(--s))}.thecut .card .rank{font-size:calc(19px*var(--s))}.thecut .card .side,.thecut .card .dnote,.thecut .dest,.thecut details.explainer>summary{font-size:calc(18px*var(--s))}}
+@media(max-width:40em){.thecut .card h4{font-size:calc(23px*var(--s))}.thecut .card .rank{font-size:calc(19px*var(--s))}.thecut .card .side,.thecut .card .dnote,.thecut .dest{font-size:calc(18px*var(--s))}}
 /* phones: the torn halves keep their words 20px clear of the tear, with smaller descriptions, and the two stamps match in height (v7.19.0) */
 @media(max-width:520px){.thecut .half.left .L{padding:8px 20px 8px 6px}.thecut .half.right .R{padding:8px 6px 8px 20px}.thecut .half .lab span{font-size:calc(16px*var(--s))}.thecut .stamps>div{display:flex;flex-direction:column}.thecut .stamp:not(.small){flex:1;display:flex;align-items:center;justify-content:center;text-wrap:balance}}
 @media(max-width:520px){.thecut .lab{padding:8px 8px}.thecut .lab b{font-size:calc(21.25px*var(--s))}.thecut .lab span{font-size:calc(17.5px*var(--s))}.thecut .stamp{font-size:calc(15px*var(--s));padding:6px}.thecut .stamp.small{font-size:calc(13.5px*var(--s));padding:3px 9px}.thecut .foot{font-size:.8em}.thecut .panel{padding-left:14px}}

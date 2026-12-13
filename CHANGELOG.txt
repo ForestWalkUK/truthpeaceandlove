@@ -5,6 +5,17 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.22.0 (13th December, A.D. 2026) - Explainer labels with a + box, site-wide
+------------------------------------------------------------------------------------
+Changed (site-wide, TPL Explainer): the question line of every explainer box is a bordered label with a black + box
+  (- when open), in Source Sans 3 bold italic, in place of the browser's triangle; "(tap or click to read)" is in
+  regular weight. First used on /thecut/ in 7.19.0; the rule moved from thecut.css to style.css ("TPL Explainer
+  label"). The box is drawn with ::before in the label's padding, so summaries keep their words and <em> as before.
+Fixed: on /thecut/ the repentance and faith boxes in the page's text are indented like other explainers again
+  (thecut.css's paragraph margins had cancelled the site's indent).
+Changed: on /thecut/ the introduction to the six people names them, as they are now set out in pairs. CLAUDE.md
+  updated.
+
 Version 7.21.0 (13th December, A.D. 2026) - Explainers close with a tap anywhere
 --------------------------------------------------------------------------------
 New (site-wide, TPL Explainer): a click or tap anywhere in the text of an open explainer box closes it, except on a
