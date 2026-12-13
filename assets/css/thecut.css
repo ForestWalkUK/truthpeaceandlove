@@ -86,8 +86,6 @@ main > .thecut{max-width:none}
 .thecut .card .dnote{font:italic 400 calc(17px*var(--s))/1.4 "Source Sans 3",sans-serif;margin:0 0 10px}
 .thecut .card details.explainer{margin:0 0 .8em}
 .thecut .card details.explainer>:not(summary){margin-left:1em;padding-left:.6em}
-.thecut .card details.explainer blockquote{margin-top:.2em;margin-bottom:.4em}
-.thecut .card details.explainer cite{font-size:.8em}
 .thecut .card .wl-head{margin:.6em 0 .2em}
 .thecut .card dl.wl{margin:0}.thecut .card dl.wl dt{font-weight:700;margin-top:.4em}.thecut .card dl.wl dd{margin:0}
 .thecut .dest{display:inline-block;margin:0 0 10px!important;padding:3px 12px;background:var(--ink);color:var(--paper);font:700 italic calc(16px*var(--s))/1.3 "Source Sans 3",sans-serif}

@@ -5,6 +5,12 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.18.3 (13th December, A.D. 2026) - #thecut explainer simplified
+------------------------------------------------------------------------
+Changed: the rich young ruler's "had he really kept the commandments?" explainer on /thecut/ now keeps only its plain
+  summary; the William Burkitt and Matthew Henry quotations, their credits, the introducing sentence and the old word
+  list are removed. Its word list now has one entry (Kingdom of God). CSS used only by the quotations is removed.
+
 Version 7.18.2 (13th December, A.D. 2026) - #thecut verdict notes
 -----------------------------------------------------------------
 New: plain-words notes under the publican's "Justified" (Luke 18:14) and the dying thief's "With Christ in
