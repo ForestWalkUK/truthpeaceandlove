@@ -9,7 +9,9 @@ main > .thecut{max-width:none}
 
 /* Sections */
 .thecut .band{padding:clamp(28px,4vw,56px) 0}
-.thecut .band.later{padding-block:clamp(14px,2vw,28px)}
+/* v7.19.1: no padding between the later sections, so the gap above each subhead is the site's own heading margin (about half what it was); the last keeps space below it */
+.thecut .band.later{padding-block:0}
+.thecut .band.later:last-of-type{padding-bottom:clamp(14px,2vw,28px)}
 .thecut .sec{position:relative;padding-top:0}
 .thecut .later{display:none}
 .thecut.revealed .later{display:block}

@@ -5,6 +5,15 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.19.1 (13th December, A.D. 2026) - #thecut: whole accounts, heading space
+---------------------------------------------------------------------------------
+Fixed: on /thecut/ the space above the section subheads (The truth, There is no difference, Two sides of the line,
+  Which side?) is about half what it was: the later sections no longer add their own padding on top of the site's
+  heading margin (the last section keeps its space below). thecut.css only.
+Changed: each person's "Read the whole passage" section now gives the whole account (Luke 18:9-14 for both the
+  Pharisee and the publican; Mark 10:17-22; Acts 8:14-25; Luke 23:32-43; Acts 26:9-11). Saul of Tarsus now has a
+  key verse (Acts 26:10) and a section to open like the other five. thecut.js only.
+
 Version 7.19.0 (13th December, A.D. 2026) - #thecut people in pairs
 --------------------------------------------------------------------
 Changed: on /thecut/ the six people under "Two sides of the line" are set out in pairs across God's line (Pharisee and
