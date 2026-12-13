@@ -9,6 +9,9 @@ date: 2026-11-23
 css: /assets/css/thecut.css
 js: /assets/js/thecut.js
 changes:
+  - version: "1.11"
+    date: 2026-12-13
+    note: "Each of the six people now has one key verse shown, with the whole passage in a section you can open. On wide screens the six are set out in pairs, either side of a line, as on the chart; on phones the pairs follow one another, each marked left or right of God’s line. The names, boxes and notes are larger, and on phones the torn chart no longer runs into the words."
   - version: "1.10"
     date: 2026-12-13
     note: "The section on the rich young ruler that asks whether he had really kept the commandments is shorter: it now gives only the plain explanation, with one word explained."
@@ -86,11 +89,12 @@ changes:
 <h2>Two sides of the line</h2>
 <p>Your line was drawn across the levels. God’s line runs straight down through them. Here are six people from the Bible: the Pharisee and the publican come from a story Jesus told, and the other four from real life. Most of us would put the first three near the top and the last three near the bottom. Now see which side of God’s line each one is on.</p>
 </div>
-<!-- Two groups of cards, filled in by thecut.js: left of God's line (#cardsL), then right (#cardsR) -->
-<h3 class="group"><span class="glabel">Left of God’s line</span>Those most people would put near the top, yet unrepentant, not trusting in Christ</h3>
-<div class="cards" id="cardsL"></div>
-<h3 class="group"><span class="glabel">Right of God’s line</span>Those most people would put near the bottom, yet repentant, trusting in God’s mercy in Christ</h3>
-<div class="cards" id="cardsR"></div>
+<!-- The six people in pairs across God's line; thecut.js adds the cards after the two headings -->
+<div class="pairs" id="pairs">
+<div class="gline" aria-hidden="true"></div>
+<h3 class="group gl"><span class="glabel">Left of God’s line</span>Those most people would put near the top, yet unrepentant, not trusting in Christ</h3>
+<h3 class="group gr"><span class="glabel">Right of God’s line</span>Those most people would put near the bottom, yet repentant, trusting in God’s mercy in Christ</h3>
+</div>
 <p class="prose">What made the difference was never how good they were, but whether they turned from their sin and trusted in Christ alone.</p>
 </section>
 

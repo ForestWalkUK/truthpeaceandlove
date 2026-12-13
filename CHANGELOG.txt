@@ -5,6 +5,18 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.19.0 (13th December, A.D. 2026) - #thecut people in pairs
+--------------------------------------------------------------------
+Changed: on /thecut/ the six people under "Two sides of the line" are set out in pairs across God's line (Pharisee and
+  publican, rich young ruler and dying thief, Simon of Samaria and Saul of Tarsus): two columns with a vertical line
+  between them from 84em up; one column, no wider than the text, below that, each card marked left or right and the
+  two group headings hidden. Each card shows one key verse, with the whole passage in a section the reader can open
+  (Saul's single verse is shown whole). Names, the "To many" and "God's eyes" lines, verdict boxes and plain notes are
+  larger. Sections the reader can open on this page have a bordered label with a +/- box (this page only).
+Changed: from 84em up, the floating up button sits at the screen edge on /thecut/ only, clear of the right-hand column.
+Fixed: on phones the torn chart's tear zigzags less (about 6px instead of 11px), the words in each half keep 20px clear
+  of the tear with smaller descriptions, and the two stamps above the chart match in height.
+
 Version 7.18.3 (13th December, A.D. 2026) - #thecut explainer simplified
 ------------------------------------------------------------------------
 Changed: the rich young ruler's "had he really kept the commandments?" explainer on /thecut/ now keeps only its plain
