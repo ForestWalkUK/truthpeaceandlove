@@ -5,6 +5,17 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.20.0 (13th December, A.D. 2026) - #thecut: verse lines, repentance, the young ruler
+--------------------------------------------------------------------------------------------
+Changed: on /thecut/ each "Read the whole passage" section sets one verse to a line with its red verse number, as in
+  the Gospels (p.gv and span.vn from style.css); thecut.js now keeps each passage as a list of verses.
+New: a section the reader can open at the end of "The truth", "what does it mean to repent?", using the wording
+  from "Must I Forgive Someone Who Isn't Sorry?" (Westminster Shorter Catechism Q. 87, with a plain line), linked
+  through wsc-link.html with the quotations note beside it.
+Changed: the rich young ruler's "had he really kept the commandments?" section now gives William Burkitt's and
+  Matthew Henry's points in plain words, with credit (no quotations), and its word list has Pharisees, Covet and
+  Kingdom of God.
+
 Version 7.19.1 (13th December, A.D. 2026) - #thecut: whole accounts, heading space
 ---------------------------------------------------------------------------------
 Fixed: on /thecut/ the space above the section subheads (The truth, There is no difference, Two sides of the line,
