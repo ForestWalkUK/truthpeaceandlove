@@ -5,6 +5,13 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.18.2 (13th December, A.D. 2026) - #thecut verdict notes
+-----------------------------------------------------------------
+New: plain-words notes under the publican's "Justified" (Luke 18:14) and the dying thief's "With Christ in
+  paradise" (Luke 23:43) boxes on /thecut/.
+Changed: Saul's verdict box now reads "Chief of sinners, yet saved (1 Timothy 1:15)" (was "Saved (2 Timothy 4:8)"),
+  with a plain-words note.
+
 Version 7.18.1 (13th December, A.D. 2026) - #thecut fixes
 ---------------------------------------------------------
 Fixed: on /thecut/ the rich young ruler's two explainers now sit inside his own column, after his description and
