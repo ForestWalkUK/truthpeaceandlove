@@ -5,6 +5,15 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.18.1 (13th December, A.D. 2026) - #thecut fixes
+---------------------------------------------------------
+Fixed: on /thecut/ the rich young ruler's two explainers now sit inside his own column, after his description and
+  before his Scripture passage (they had been set across the full width under the first column). The four section
+  subheads now use the site's standard article subhead style instead of a page-only style.
+Changed: the "Left/Right of God's line" labels are white on black, like the verdict boxes.
+New: a short plain-words note under Simon's "gall of bitterness" box (Acts 8:23) and the Pharisee's "Not justified"
+  box (Luke 18:14).
+
 Version 7.18.0 (13th December, A.D. 2026) - #thecut headings, descriptors and explainers
 --------------------------------------------------------------------------------------
 Changed: /thecut/ section subheads are now plain sentence case in a stronger serif style (The truth; There is no

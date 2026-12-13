@@ -13,7 +13,6 @@ main > .thecut{max-width:none}
 .thecut .sec{position:relative;padding-top:0}
 .thecut .later{display:none}
 .thecut.revealed .later{display:block}
-.thecut .later h2{margin:0 0 .5em}
 .thecut .later p,.thecut .later blockquote{margin:.5em 0}
 .thecut .later blockquote{margin:1.5em 0}
 .thecut .prose{max-width:34em}
@@ -73,12 +72,9 @@ main > .thecut{max-width:none}
 
 /* #twosides: the six people in two groups, left of God's line (#cardsL) and right (#cardsR) */
 .thecut .later h3.group{margin:40px 0 0;font:italic 800 clamp(22px,3vw,28px)/1.2 "Source Sans 3",sans-serif}
-.thecut .later h3.group .glabel{display:block;margin:0 0 4px;font:normal 700 14px/1.2 "Source Sans 3",sans-serif;text-transform:uppercase;letter-spacing:.14em}
+.thecut .later h3.group .glabel{display:block;width:fit-content;max-width:100%;box-sizing:border-box;margin:0 0 4px;padding:3px 12px;background:var(--ink);color:var(--paper);font:normal 700 14px/1.2 "Source Sans 3",sans-serif;text-transform:uppercase;letter-spacing:.14em}
 .thecut .later h3.group+.cards{margin-top:26px}
-/* section subheads: plain words in a stronger serif */
-.thecut .later h2.cut-subhead{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(30px,4.2vw,42px);line-height:1.15;letter-spacing:normal;text-transform:none}
-.thecut .later h2.cut-subhead::before{content:none}
-.thecut .cards{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(auto-fit,minmax(min(100%,max(280px,calc((100% - 44px)/3))),1fr));gap:22px;margin-top:16px}
+.thecut .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,max(280px,calc((100% - 44px)/3))),1fr));gap:22px;margin-top:16px}
 .thecut .card{border-top:2px solid var(--ink);padding-top:12px;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;align-content:start}
 .thecut .card>*{align-self:start}
 /* name, the two label lines and the note line up across a row; the quotation and its tag (.qt) follow their own length */
@@ -87,13 +83,13 @@ main > .thecut{max-width:none}
 .thecut .card .rank{font:normal 800 calc(20px*var(--s))/1.3 "Source Sans 3",sans-serif;margin:0 0 8px}
 .thecut .card .side{font:italic 400 calc(17px*var(--s))/1.4 "Source Sans 3",sans-serif;margin:0 0 10px}
 .thecut .card .side b{font-weight:800}
-.thecut .exs{grid-column:1/-1}
-.thecut .exs details.explainer{margin:0 0 .8em}
-.thecut .exs details.explainer>:not(summary){max-width:40em}
-.thecut .exs details.explainer blockquote{margin-top:.2em;margin-bottom:.4em}
-.thecut .exs details.explainer cite{font-size:.8em}
-.thecut .exs .wl-head{margin:.6em 0 .2em}
-.thecut .exs dl.wl{margin:0}.thecut .exs dl.wl dt{font-weight:700;margin-top:.4em}.thecut .exs dl.wl dd{margin:0}
+.thecut .card .dnote{font:italic 400 calc(17px*var(--s))/1.4 "Source Sans 3",sans-serif;margin:0 0 10px}
+.thecut .card details.explainer{margin:0 0 .8em}
+.thecut .card details.explainer>:not(summary){margin-left:1em;padding-left:.6em}
+.thecut .card details.explainer blockquote{margin-top:.2em;margin-bottom:.4em}
+.thecut .card details.explainer cite{font-size:.8em}
+.thecut .card .wl-head{margin:.6em 0 .2em}
+.thecut .card dl.wl{margin:0}.thecut .card dl.wl dt{font-weight:700;margin-top:.4em}.thecut .card dl.wl dd{margin:0}
 .thecut .dest{display:inline-block;margin:0 0 10px!important;padding:3px 12px;background:var(--ink);color:var(--paper);font:700 italic calc(16px*var(--s))/1.3 "Source Sans 3",sans-serif}
 .thecut .dest em{font-style:normal}
 .thecut .dest a,.thecut .stamp a{color:inherit!important}
