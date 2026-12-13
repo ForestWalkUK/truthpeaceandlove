@@ -5,6 +5,18 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.18.0 (13th December, A.D. 2026) - #thecut headings, descriptors and explainers
+--------------------------------------------------------------------------------------
+Changed: /thecut/ section subheads are now plain sentence case in a stronger serif style (The truth; There is no
+  difference; Two sides of the line; Which side?). Group headings carry a "Left/Right of God's line" label and say
+  "most people would put". Each person now has two lines: "To many: [rank]." and "But in God's eyes: [verdict]."
+  "Simon the sorcerer" is now "Simon of Samaria"; the rich young ruler's line says he thought he had kept the
+  commandments.
+New: two TPL Explainers under the rich young ruler's description ("had he really kept the
+  commandments?" and "is it wrong to be rich?"), each with a list of words that may be new to the reader; on wider
+  screens they span the full width of the grid under the row.
+Fonts: added Source Sans 3 (version 3.046) upright 700 and 800 and Italic 800 (WOFF2, Latin subset, in assets/fonts/).
+
 Version 7.17.0 (11th December, A.D. 2026) - The Bible section
 -------------------------------------------------------------
 New: Added the Bible section at /bible/: an opening page, "Has God spoken?" and "What the Bible says about
