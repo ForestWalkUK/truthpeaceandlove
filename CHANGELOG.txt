@@ -5,6 +5,19 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.21.0 (13th December, A.D. 2026) - Explainers close with a tap anywhere
+--------------------------------------------------------------------------------
+New (site-wide, TPL Explainer): a click or tap anywhere in the text of an open explainer box closes it, except on a
+  link, button or form control, or while text is selected; if the question line has gone off the top of the screen,
+  the page scrolls back to it. A muted line at the foot of each open box says so ("Tap or click anywhere in this
+  section to close it."; CSS ::after in style.css, not printed). Script in _layouts/default.html, listening on the
+  document, so boxes added by a page's own script (#thecut) work too.
+Fixed: the print script now finds explainer boxes when printing starts, so #thecut's boxes, which its own script adds
+  after the page loads, also open for printing.
+Fixed: on /thecut/ the thin grey rule down the left of an open box's text no longer breaks between paragraphs
+  (thecut.css gave those paragraphs their own margins).
+Changed: on /thecut/ "covet" in the rich young ruler's word list is explained more fully. CLAUDE.md updated.
+
 Version 7.20.0 (13th December, A.D. 2026) - #thecut: verse lines, repentance, the young ruler
 --------------------------------------------------------------------------------------------
 Changed: on /thecut/ each "Read the whole passage" section sets one verse to a line with its red verse number, as in

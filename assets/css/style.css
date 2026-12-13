@@ -303,6 +303,11 @@ details.explainer>:not(summary){margin:0 0 0 2.5em;padding:0 0 1em 0.9em;border-
 @media (max-width:40em){details.explainer>:not(summary){margin:0 0 0 1em;padding:0 0 1em 0.4em;border-left:1px solid var(--muted)}}
 details.explainer>:not(summary):last-child{padding-bottom:0}
 details.explainer[open]{margin-bottom:1em}
+/* TPL Explainer close (v7.21.0): a click or tap anywhere in an open box's text closes it (script in default.html). This muted line at the foot of the open box says so,
+   continuing the thin rule. Its font is .75em, so its indents are the box's indents divided by .75. Not printed. */
+details.explainer[open]::after{content:"Tap or click anywhere in this section to close it.";display:block;margin:0 0 0 3.333em;padding:.8em 0 0 1.2em;border-left:1px solid var(--muted);font-style:italic;font-size:.75em;line-height:1.4;color:var(--muted)}
+@media (max-width:40em){details.explainer[open]::after{margin-left:1.333em;padding-left:.533em}}
+@media print{details.explainer[open]::after{display:none}}
 .accordion-controls{display:flex;flex-wrap:wrap;gap:.4rem}
 
 /* Footer */
