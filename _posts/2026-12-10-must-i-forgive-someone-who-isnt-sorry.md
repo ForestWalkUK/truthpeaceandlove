@@ -2,6 +2,9 @@
 title: "Must I Forgive Someone Who Isn’t Sorry?"
 sections: [weary, deeper]
 changes:
+  - version: "2.4"
+    date: 2026-12-14
+    note: "Repentance explainer: the opening sentence now reads ‘this is the turning He calls you to’ instead of ‘that is where it all begins’."
   - version: "2.3"
     date: 2026-12-11
     note: "Near the start, the description of what turning to God means now fits every reader, whether they have ignored God or sought Him in ways of our own (Isaiah 53:6)."
@@ -114,7 +117,7 @@ The Bible teaches that God stands ready to forgive all who call upon Him, becaus
 
 In this life there is always more to forgive. But the Bible looks forward to a day when forgiving will no longer be needed. It speaks of “new heavens and a new earth, wherein dwelleth righteousness” (2 Peter 3:13), where “God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away” (Revelation 21:4). No one there will ever wrong anyone again, for nothing “that defileth” will enter it (Revelation 21:27). And the Bible teaches that by then every wrong will have been dealt with: either paid for by Christ on the cross, or justly judged by God (Revelation 20:12). What remains is love: “Charity never faileth” (1 Corinthians 13:8). Preaching on that verse, the New England minister Jonathan Edwards, who lived in the 1700s, called heaven “a world of love”.[^edwards] There, all whom God has brought back to Himself through Jesus Christ will love Him, and one another, perfectly and for ever.
 
-If you have never turned to God yourself, that is where it all begins. The Westminster Shorter Catechism, a short summary of the Bible’s teaching in questions and answers, drawn up by ministers meeting in London in the 1640s, puts it like this: “Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, doth, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavour after, new obedience.”[^wsc] In plain words: it is a gift from God that saves. A person sees how wrong their sin is, and sees God’s mercy in Christ; they grieve over their sin and hate it, and turn from it to God, meaning from then on to live as He says, and trying to. The Lord Jesus still says, “Come unto me, all *ye* that labour and are heavy laden, and I will give you rest.” (Matthew 11:28).
+If you have never turned to God yourself, this is the turning He calls you to. The Westminster Shorter Catechism, a short summary of the Bible’s teaching in questions and answers, drawn up by ministers meeting in London in the 1640s, puts it like this: “Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, doth, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavour after, new obedience.”[^wsc] In plain words: it is a gift from God that saves. A person sees how wrong their sin is, and sees God’s mercy in Christ; they grieve over their sin and hate it, and turn from it to God, meaning from then on to live as He says, and trying to. The Lord Jesus still says, “Come unto me, all *ye* that labour and are heavy laden, and I will give you rest.” (Matthew 11:28).
 
 ---
 
