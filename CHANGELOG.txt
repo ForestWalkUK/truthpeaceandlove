@@ -5,6 +5,13 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.24.0 (17th December, A.D. 2026) - Shared explainer: confessing sins to God
+------------------------------------------------------------------------------------
+New: _includes/confess-to-god.html, a shared TPL Explainer box answering "Must I confess my sins to a priest to be
+  forgiven?", so its wording lives in one place. Use {% include confess-to-god.html %} on its own line; a page may
+  pass summary="..." for its own form of the question line. First used on #thecut, after the repentance box
+  (page 1.18, which also carries wording changes on repentance).
+
 Version 7.23.1 (17th December, A.D. 2026) - Reopen bar fixes on phones
 --------------------------------------------------------------------
 Fixed (TPL Explainer): the Reopen bar on phones no longer wraps "Section closed." onto two lines, has a single border
