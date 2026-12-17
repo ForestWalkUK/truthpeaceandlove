@@ -5,6 +5,14 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.23.1 (17th December, A.D. 2026) - Reopen bar fixes on phones
+--------------------------------------------------------------------
+Fixed (TPL Explainer): the Reopen bar on phones no longer wraps "Section closed." onto two lines, has a single border
+  (no double line beside the button) and has "Reopen" centred in its button.
+Fixed: the touch guard's scroll grace period is back to 400ms (1000ms felt sluggish).
+Fixed: "Section closed." is now announced reliably by screen readers (the bar is created when the page loads, and its
+  words change inside the live region).
+
 Version 7.23.0 (17th December, A.D. 2026) - Explainers: no accidental closing on phones; Reopen bar
 -----------------------------------------------------------------------------------------------
 Fixed (site-wide, TPL Explainer): a touch meant for scrolling no longer closes an open explainer box. A tap is

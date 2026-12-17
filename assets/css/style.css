@@ -316,9 +316,10 @@ details.explainer[open]::after{content:"Tap or click anywhere in this section to
 @media (max-width:40em){details.explainer[open]::after{margin-left:1.333em;padding-left:.533em}}
 @media print{details.explainer[open]::after{display:none}}
 /* TPL Explainer Reopen bar (v7.23.0): "Section closed. Reopen" after a tap-close; one shared element made by the script in default.html. Lifted above the floating up button so they never overlap. */
-.explainer-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(1rem + 44px + .75rem + env(safe-area-inset-bottom,0px));z-index:5;max-width:calc(100% - 2rem);display:flex;align-items:center;gap:12px;padding:0 0 0 14px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font:italic 700 .85em/1.25 "Source Sans 3",sans-serif;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.explainer-bar{position:fixed;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100% - 2rem);bottom:calc(1rem + 44px + .75rem + env(safe-area-inset-bottom,0px));z-index:5;display:flex;align-items:stretch;padding:0;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font:italic 700 .85em/1.25 "Source Sans 3",sans-serif;white-space:nowrap;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
 .explainer-bar.show{opacity:1;visibility:visible}
-.explainer-bar button{min-width:44px;min-height:44px;margin:-2px -2px -2px 0;padding:0 16px;border:2px solid var(--ink);background:var(--ink);color:var(--paper);font:inherit;cursor:pointer}
+.explainer-bar span{display:flex;align-items:center;padding:0 14px}
+.explainer-bar button{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin:0;padding:0 16px;border:0;border-left:2px solid var(--ink);background:var(--ink);color:var(--paper);font:inherit;cursor:pointer}
 @media (hover:hover){.explainer-bar button:hover{background:var(--paper);color:var(--ink)}}
 @media (prefers-reduced-motion:reduce){.explainer-bar{transition:none}}
 @media print{.explainer-bar{display:none!important}}
