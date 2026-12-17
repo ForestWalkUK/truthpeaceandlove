@@ -1,6 +1,9 @@
 ---
 title: "Afraid of the Dark? Halloween and the Light of the World"
 changes:
+  - version: "1.16"
+    date: 2026-12-17
+    note: "In “The good news”, the call to come to God now says “may” rather than “can”, includes sorrow for sin, and asks God to turn the heart from sin, since no one can turn themselves. The section you can open on confessing sins to a priest now ends by saying that a troubled conscience may be opened to a wise and godly minister or friend."
   - version: "1.15"
     date: 2026-12-17
     note: "In the summary near the beginning, God’s patience is now said to be meant to lead us to repentance, that is, to turning from our sin to God (Romans 2:4). The section you can open on confessing sins to a priest now begins by pointing to the Lord Jesus Christ as our great High Priest (Hebrews 4:16)."
@@ -171,7 +174,7 @@ And this gift is offered freely to all who will come. The Lord Jesus loves child
 
 Nor does He turn away those who feel they do not fit in. The respectable people of His day complained, “This man receiveth sinners, and eateth with them” (Luke 15:2). Those who are made to feel strange, unwanted or out of place find in Him a welcome that does not last for one night only, but for ever. And of those who hear, believe and trust in Him, He promises, “The LORD thy God in the midst of thee *is* mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing” (Zephaniah 3:17).
 
-Turn from your sin and come to God through Christ. You can do this yourself, alone with God, wherever you are, by praying to Him in your own words: owning the sins you know of, asking Him for mercy for Jesus’ sake, and trusting in Christ alone to save you. He promises, “him that cometh to me I will in no wise cast out” (John 6:37). “Believe on the Lord Jesus Christ, and thou shalt be saved” (Acts 16:31).
+Turn from your sin and come to God through Christ. You may come to Him yourself, alone, wherever you are, and pray to Him in your own words: owning with sorrow the sins you know of, asking Him for mercy for Jesus’ sake and to turn your heart from them, and trusting in Christ alone to save you. He promises, “him that cometh to me I will in no wise cast out” (John 6:37). “Believe on the Lord Jesus Christ, and thou shalt be saved” (Acts 16:31).
 
 {% include confess-to-god.html %}
 
