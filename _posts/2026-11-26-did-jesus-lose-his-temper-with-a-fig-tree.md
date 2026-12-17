@@ -2,6 +2,9 @@
 title: "Did Jesus Lose His Temper with a Fig Tree?"
 sections: [deeper]
 changes:
+  - version: "1.42"
+    date: 2026-12-17
+    note: "In the section you can open on confessing sins to a priest, “to other Christians” now reads “to Christians”, so that it no longer assumes the reader is a Christian."
   - version: "1.41"
     date: 2026-12-17
     note: "In the section you can open on confessing sins to a priest, a sentence now makes clear that confession of sin is always to be made to God, through His Son, though many sins are best not told to any other person."

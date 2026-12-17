@@ -2,6 +2,9 @@
 title: "Must I Forgive Someone Who Isn’t Sorry?"
 sections: [weary, deeper]
 changes:
+  - version: "3.3"
+    date: 2026-12-17
+    note: "In the section you can open on confessing sins to a priest, “to other Christians” now reads “to Christians”, so that it no longer assumes the reader is a Christian."
   - version: "3.2"
     date: 2026-12-17
     note: "In the section you can open on confessing sins to a priest, a sentence now makes clear that confession of sin is always to be made to God, through His Son, though many sins are best not told to any other person."
