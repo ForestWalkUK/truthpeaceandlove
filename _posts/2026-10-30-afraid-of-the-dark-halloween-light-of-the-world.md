@@ -1,6 +1,9 @@
 ---
 title: "Afraid of the Dark? Halloween and the Light of the World"
 changes:
+  - version: "1.14"
+    date: 2026-12-17
+    note: "“Repentance” is now explained where it first appears, the call near the beginning now says to whom we turn, and the call in “The good news” now says how to come to God, by praying to Him yourself. A section you can open after it answers whether sins must be confessed to a priest to be forgiven."
   - version: "1.13"
     date: 2026-12-10
     note: "The closing note on how this was written now ends with a sign-off."
@@ -62,7 +65,7 @@ Yet “God is love” (1 John 4:16); He is the fountain of all true joy and the 
 
 The good news is that Jesus Christ came “that through death he might destroy him that had the power of death, that is, the devil; And deliver them who through fear of death were all their lifetime subject to bondage” (Hebrews 2:14-15). He died for sinners, bearing in the place of all who trust in Him the punishment their sins deserve, and rose again. He welcomes those whom others push away, and He alone can save: “I am the way, the truth, and the life: no man cometh unto the Father, but by me” (John 14:6). Salvation is not earned, for “the wages of sin *is* death; but the gift of God *is* eternal life through Jesus Christ our Lord” (Romans 6:23).
 
-Turn from your sin and trust in Christ, for “now *is* the day of salvation” (2 Corinthians 6:2), and He promises, “him that cometh to me I will in no wise cast out” (John 6:37). “Believe on the Lord Jesus Christ, and thou shalt be saved” (Acts 16:31).
+Turn from your sin and come to God through Christ, trusting in Him alone, for “now *is* the day of salvation” (2 Corinthians 6:2), and He promises, “him that cometh to me I will in no wise cast out” (John 6:37). “Believe on the Lord Jesus Christ, and thou shalt be saved” (Acts 16:31).
 
 Halloween offers a pumpkin’s flickering light against the dark for a single night. God offers the joys of His presence for ever, in a world of which it is written, “there shall be no night there; and they need no candle, neither light of the sun; for the Lord God giveth them light” (Revelation 22:5).
 
@@ -149,7 +152,7 @@ Death is no game: “it is appointed unto men once to die, but after this the ju
 
 Many kind and generous people would say, “But I’m a decent person. I help my neighbours and give to charity.” Such kindness is good, and the world would be poorer without it. But it cannot wash away sin. For what is sin? “Sin is the transgression of the law” (1 John 3:4): the breaking of God’s holy law, summarised in the Ten Commandments (Exodus 20:1-17). Who has never put something else before God, taken His name in vain, lied, stolen, or coveted what belongs to another? And the Lord Jesus taught that God’s law reaches even to the thoughts and desires of the heart (Matthew 5:21-22). Measured against God’s perfect holiness, “we are all as an unclean *thing*, and all our righteousnesses *are* as filthy rags” (Isaiah 64:6). We cannot pay off a debt to God with good deeds, any more than a man can be acquitted of a crime because he was kind to others on other days.
 
-How marvellous is God’s patience with sinners! Day after day He bears with their sin, makes His sun rise on the evil and the good (Matthew 5:45), and holds back the judgment that sin deserves. Yet that patience must never be presumed upon: “Or despisest thou the riches of his goodness and forbearance and longsuffering; not knowing that the goodness of God leadeth thee to repentance?” (Romans 2:4). For God is also holy and just. Think of a judge who let a man guilty of a wicked crime walk free, simply because he said he was sorry, or because the judge felt kindly towards him: we would not call him a good judge, but a corrupt one. God is the perfectly good Judge: “Shall not the Judge of all the earth do right?” (Genesis 18:25). And so in the end He must and will punish sin.
+How marvellous is God’s patience with sinners! Day after day He bears with their sin, makes His sun rise on the evil and the good (Matthew 5:45), and holds back the judgment that sin deserves. Yet that patience must never be presumed upon: “Or despisest thou the riches of his goodness and forbearance and longsuffering; not knowing that the goodness of God leadeth thee to repentance?” (Romans 2:4): that is, to turning from your sin to God. For God is also holy and just. Think of a judge who let a man guilty of a wicked crime walk free, simply because he said he was sorry, or because the judge felt kindly towards him: we would not call him a good judge, but a corrupt one. God is the perfectly good Judge: “Shall not the Judge of all the earth do right?” (Genesis 18:25). And so in the end He must and will punish sin.
 
 Nor is any sin a small thing. A wrong is weighed by the one against whom it is committed. To kick a dog is cruel. To kick a stranger is assault. To kick a police officer is more serious, and everyone would count it graver still to kick a Member of Parliament, and then the Prime Minister. To kick the King is an attack on the Crown itself, an offence under the Treason Act. The act is the same each time; only the standing of the one who is kicked has risen. Now make the leap from the highest of men to God Himself, infinitely great and holy. Every sin is committed against Him, and so even a single sin is infinitely serious. “For whosoever shall keep the whole law, and yet offend in one *point*, he is guilty of all” (James 2:10). That is why the punishment matches the crime, and why His just sentence on all who die in their sins is eternal damnation, for of them the Lord Jesus says, “these shall go away into everlasting punishment: but the righteous into life eternal” (Matthew 25:46).
 
@@ -165,7 +168,9 @@ And this gift is offered freely to all who will come. The Lord Jesus loves child
 
 Nor does He turn away those who feel they do not fit in. The respectable people of His day complained, “This man receiveth sinners, and eateth with them” (Luke 15:2). Those who are made to feel strange, unwanted or out of place find in Him a welcome that does not last for one night only, but for ever. And of those who hear, believe and trust in Him, He promises, “The LORD thy God in the midst of thee *is* mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing” (Zephaniah 3:17).
 
-Turn from your sin and trust in Christ, for He promises, “him that cometh to me I will in no wise cast out” (John 6:37). “Believe on the Lord Jesus Christ, and thou shalt be saved” (Acts 16:31).
+Turn from your sin and come to God through Christ. You can do this yourself, alone with God, wherever you are, by praying to Him in your own words: owning your sin, asking Him for mercy for Jesus’ sake, and trusting in Christ alone to save you. He promises, “him that cometh to me I will in no wise cast out” (John 6:37). “Believe on the Lord Jesus Christ, and thou shalt be saved” (Acts 16:31).
+
+{% include confess-to-god.html %}
 
 ## A light in the darkness
 

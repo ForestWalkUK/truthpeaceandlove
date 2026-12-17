@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "5.0"
+    date: 2026-12-17
+    note: "Question 44 now says plainly how to receive salvation: by praying to God yourself, in your own words, trusting in Christ alone. A section you can open after it answers whether sins must be confessed to a priest to be forgiven."
   - version: "4.9"
     date: 2026-12-10
     note: "The closing note on how this was written now ends with a word of praise to God and a sign-off."
@@ -381,8 +384,9 @@ This study is my attempt to explain the verse biblically, letting the events aro
 </details>
 <details class="head" id="q-44">
 <summary><h3><span class="para-no q-no">Q. 44.</span> How can I receive this salvation?</h3></summary>
-<p>A. Salvation is God’s free gift, which cannot be earned. You receive it by turning from your sin and trusting in Jesus Christ alone. Whoever believes in Him will not perish, but have everlasting life.</p>
+<p>A. Salvation is God’s free gift, which cannot be earned. You receive it by turning from your sin and coming to God through Jesus Christ, trusting in Him alone. You can do this yourself, alone with God, wherever you are, by praying to Him in your own words: owning your sin, asking Him for mercy for Jesus’ sake, and trusting in Christ alone to save you. No one else can do it for you, for “whosoever shall call upon the name of the Lord shall be saved.” Whoever believes in Him will not perish, but have everlasting life.</p>
 <p><em>Bible references: Mark 1:15; Acts 16:31; Ephesians 2:8-9; John 3:16; Romans 10:9-13.</em></p>
+{% include confess-to-god.html %}
 </details>
 <details class="head" id="q-45">
 <summary><h3><span class="para-no q-no">Q. 45.</span> Will Jesus receive me, whatever I have done?</h3></summary>
