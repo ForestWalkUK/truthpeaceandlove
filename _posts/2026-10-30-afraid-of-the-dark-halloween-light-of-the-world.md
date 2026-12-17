@@ -1,6 +1,9 @@
 ---
 title: "Afraid of the Dark? Halloween and the Light of the World"
 changes:
+  - version: "1.19"
+    date: 2026-12-17
+    note: "In the section you can open on confessing sins to a priest, the sentence on John 20:23 is now easier to follow, and the word “remit” is explained."
   - version: "1.18"
     date: 2026-12-17
     note: "The section you can open on confessing sins to a priest is now set out in shorter paragraphs, and says “God’s forgiveness is offered only in this life” where it said “this mercy”."

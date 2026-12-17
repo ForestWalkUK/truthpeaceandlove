@@ -2,6 +2,9 @@
 title: "Did Jesus Lose His Temper with a Fig Tree?"
 sections: [deeper]
 changes:
+  - version: "1.40"
+    date: 2026-12-17
+    note: "In the section you can open on confessing sins to a priest, the sentence on John 20:23 is now easier to follow, and the word “remit” is explained."
   - version: "1.39"
     date: 2026-12-17
     note: "The section you can open on confessing sins to a priest is now set out in shorter paragraphs, and says “God’s forgiveness is offered only in this life” where it said “this mercy”."
