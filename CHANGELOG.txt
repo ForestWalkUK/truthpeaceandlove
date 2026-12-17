@@ -5,6 +5,11 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.24.1 (17th December, A.D. 2026) - Crimson heartbeat in light mode
+--------------------------------------------------------------------------
+Changed: the heartbeat line across the home-page title is now the same deep crimson (#d4143a) in light mode as in
+  dark mode (it was white on light paper since v3.2).
+
 Version 7.24.0 (17th December, A.D. 2026) - Shared explainer: confessing sins to God
 ------------------------------------------------------------------------------------
 New: _includes/confess-to-god.html, a shared TPL Explainer box answering "Must I confess my sins to a priest to be
