@@ -384,7 +384,7 @@ This study is my attempt to explain the verse biblically, letting the events aro
 </details>
 <details class="head" id="q-44">
 <summary><h3><span class="para-no q-no">Q. 44.</span> How can I receive this salvation?</h3></summary>
-<p>A. Salvation is God’s free gift, which cannot be earned. You receive it by turning from your sin and coming to God through Jesus Christ, trusting in Him alone. You can do this yourself, alone with God, wherever you are, by praying to Him in your own words: owning your sin, asking Him for mercy for Jesus’ sake, and trusting in Christ alone to save you. No one else can do it for you, for “whosoever shall call upon the name of the Lord shall be saved.” Whoever believes in Him will not perish, but have everlasting life.</p>
+<p>A. Salvation is God’s free gift, which cannot be earned. You receive it by turning from your sin and coming to God through Jesus Christ, trusting in Him alone. You can do this yourself, alone with God, wherever you are, by praying to Him in your own words: owning the sins you know of, asking Him for mercy for Jesus’ sake, and trusting in Christ alone to save you. No one else can do it for you, for “whosoever shall call upon the name of the Lord shall be saved.” Whoever believes in Him will not perish, but have everlasting life.</p>
 <p><em>Bible references: Mark 1:15; Acts 16:31; Ephesians 2:8-9; John 3:16; Romans 10:9-13.</em></p>
 {% include confess-to-god.html %}
 </details>

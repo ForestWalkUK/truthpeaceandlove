@@ -168,7 +168,7 @@ And this gift is offered freely to all who will come. The Lord Jesus loves child
 
 Nor does He turn away those who feel they do not fit in. The respectable people of His day complained, “This man receiveth sinners, and eateth with them” (Luke 15:2). Those who are made to feel strange, unwanted or out of place find in Him a welcome that does not last for one night only, but for ever. And of those who hear, believe and trust in Him, He promises, “The LORD thy God in the midst of thee *is* mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing” (Zephaniah 3:17).
 
-Turn from your sin and come to God through Christ. You can do this yourself, alone with God, wherever you are, by praying to Him in your own words: owning your sin, asking Him for mercy for Jesus’ sake, and trusting in Christ alone to save you. He promises, “him that cometh to me I will in no wise cast out” (John 6:37). “Believe on the Lord Jesus Christ, and thou shalt be saved” (Acts 16:31).
+Turn from your sin and come to God through Christ. You can do this yourself, alone with God, wherever you are, by praying to Him in your own words: owning the sins you know of, asking Him for mercy for Jesus’ sake, and trusting in Christ alone to save you. He promises, “him that cometh to me I will in no wise cast out” (John 6:37). “Believe on the Lord Jesus Christ, and thou shalt be saved” (Acts 16:31).
 
 {% include confess-to-god.html %}
 
