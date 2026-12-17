@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "5.6"
+    date: 2026-12-17
+    note: "In the section you can open on confessing sins to a priest, a sentence now makes clear that confession of sin is always to be made to God, through His Son, though many sins are best not told to any other person."
   - version: "5.5"
     date: 2026-12-17
     note: "In the section you can open on confessing sins to a priest, the sentence on John 20:23 is now easier to follow, and the word “remit” is explained."
