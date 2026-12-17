@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "5.1"
+    date: 2026-12-17
+    note: "The section you can open on confessing sins to a priest now begins by pointing to the Lord Jesus Christ as our great High Priest (Hebrews 4:16)."
   - version: "5.0"
     date: 2026-12-17
     note: "Question 44 now says plainly how to receive salvation: by praying to God yourself, in your own words, trusting in Christ alone. A section you can open after it answers whether sins must be confessed to a priest to be forgiven."

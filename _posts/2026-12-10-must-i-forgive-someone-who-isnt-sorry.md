@@ -2,6 +2,9 @@
 title: "Must I Forgive Someone Who Isn’t Sorry?"
 sections: [weary, deeper]
 changes:
+  - version: "2.7"
+    date: 2026-12-17
+    note: "The section you can open on confessing sins to a priest now begins by pointing to the Lord Jesus Christ as our great High Priest (Hebrews 4:16)."
   - version: "2.6"
     date: 2026-12-17
     note: "“What repentance is” now says that sins are owned to God. Near the end, the call to turn to God now says how, by praying to Him yourself, and is followed by a section you can open on whether sins must be confessed to a priest to be forgiven."

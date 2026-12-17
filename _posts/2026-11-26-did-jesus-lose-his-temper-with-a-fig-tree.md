@@ -2,6 +2,9 @@
 title: "Did Jesus Lose His Temper with a Fig Tree?"
 sections: [deeper]
 changes:
+  - version: "1.36"
+    date: 2026-12-17
+    note: "The section you can open on confessing sins to a priest now begins by pointing to the Lord Jesus Christ as our great High Priest (Hebrews 4:16)."
   - version: "1.35"
     date: 2026-12-17
     note: "The sentence on passing from debt to credit now speaks of turning from sin and coming to God through Christ, trusting in Him alone. The closing invitation now says how to come to Him, by praying yourself, and is followed by a section you can open on whether sins must be confessed to a priest to be forgiven."
