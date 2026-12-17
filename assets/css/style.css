@@ -315,6 +315,13 @@ details.explainer[open]{margin-bottom:1em}
 details.explainer[open]::after{content:"Tap or click anywhere in this section to close it.";display:block;margin:0 0 0 3.333em;padding:.8em 0 0 1.2em;border-left:1px solid var(--muted);font-style:italic;font-size:.75em;line-height:1.4;color:var(--muted)}
 @media (max-width:40em){details.explainer[open]::after{margin-left:1.333em;padding-left:.533em}}
 @media print{details.explainer[open]::after{display:none}}
+/* TPL Explainer Reopen bar (v7.23.0): "Section closed. Reopen" after a tap-close; one shared element made by the script in default.html. Lifted above the floating up button so they never overlap. */
+.explainer-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(1rem + 44px + .75rem + env(safe-area-inset-bottom,0px));z-index:5;max-width:calc(100% - 2rem);display:flex;align-items:center;gap:12px;padding:0 0 0 14px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font:italic 700 .85em/1.25 "Source Sans 3",sans-serif;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.explainer-bar.show{opacity:1;visibility:visible}
+.explainer-bar button{min-width:44px;min-height:44px;margin:-2px -2px -2px 0;padding:0 16px;border:2px solid var(--ink);background:var(--ink);color:var(--paper);font:inherit;cursor:pointer}
+@media (hover:hover){.explainer-bar button:hover{background:var(--paper);color:var(--ink)}}
+@media (prefers-reduced-motion:reduce){.explainer-bar{transition:none}}
+@media print{.explainer-bar{display:none!important}}
 .accordion-controls{display:flex;flex-wrap:wrap;gap:.4rem}
 
 /* Footer */

@@ -5,6 +5,19 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.23.0 (17th December, A.D. 2026) - Explainers: no accidental closing on phones; Reopen bar
+-----------------------------------------------------------------------------------------------
+Fixed (site-wide, TPL Explainer): a touch meant for scrolling no longer closes an open explainer box. A tap is
+  ignored if the finger moved more than 10px, the page scrolled more than 2px between touch and release, a scroll
+  happened within 1000ms before the touch (the tap that stops a gliding page), or the touch lasted over 600ms.
+  Mouse clicks, the existing exceptions (links, buttons, form controls, selected text) and the question line itself
+  are unchanged.
+New (site-wide, TPL Explainer): after a box is closed by a tap or click in its text, a small bar at the bottom centre
+  says "Section closed." with a Reopen button. Reopen opens that box again and returns the page to where the reader
+  was. The bar goes after 6 seconds, when any explainer is opened, or when another box is tap-closed. It sits above
+  the floating up button, fades (not under reduced motion), is announced politely to screen readers and is not
+  printed. Script in _layouts/default.html, CSS in style.css ("TPL Explainer Reopen bar").
+
 Version 7.22.0 (13th December, A.D. 2026) - Explainer labels with a + box, site-wide
 ------------------------------------------------------------------------------------
 Changed (site-wide, TPL Explainer): the question line of every explainer box is a bordered label with a black + box
