@@ -5,6 +5,11 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.24.2 (17th December, A.D. 2026) - White heartbeat in light mode again
+------------------------------------------------------------------------------
+Fixed: in light mode the heartbeat line is white again, as before 7.24.1. The crimson was too bright on the cream
+  paper, and darker reds turned brown and interfered with the title. Dark mode keeps the crimson (#d4143a).
+
 Version 7.24.1 (17th December, A.D. 2026) - Crimson heartbeat in light mode
 --------------------------------------------------------------------------
 Changed: the heartbeat line across the home-page title is now the same deep crimson (#d4143a) in light mode as in
