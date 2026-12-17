@@ -1,6 +1,9 @@
 ---
 title: "Afraid of the Dark? Halloween and the Light of the World"
 changes:
+  - version: "1.17"
+    date: 2026-12-17
+    note: "The section you can open on confessing sins to a priest now says that it is God alone who forgives sins (Isaiah 43:25; Mark 2:7-10), and that this mercy is offered only in this life (2 Corinthians 6:2; Hebrews 9:27)."
   - version: "1.16"
     date: 2026-12-17
     note: "In “The good news”, the call to come to God now says “may” rather than “can”, includes sorrow for sin, and asks God to turn the heart from sin, since no one can turn themselves. The section you can open on confessing sins to a priest now ends by saying that a troubled conscience may be opened to a wise and godly minister or friend."
