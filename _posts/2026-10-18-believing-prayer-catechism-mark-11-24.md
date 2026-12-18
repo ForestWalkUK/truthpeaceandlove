@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "5.9"
+    date: 2026-12-18
+    note: "In the section you can open on confessing sins to a priest, the last part is now in three paragraphs: a wrong done to someone is to be put right with them, or with their family; a wrong, above all a crime, is never to be covered up (Proverbs 28:13; Luke 23:41); and beyond what justice and putting things right require, many sins are best not told to others, with counsel available where help is needed."
   - version: "5.8"
     date: 2026-12-18
     note: "In the section you can open on confessing sins to a priest, putting right a wrong done to someone is now asked “as far as you can” (Matthew 5:23-24; Romans 12:18)."
