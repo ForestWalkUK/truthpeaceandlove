@@ -2,6 +2,9 @@
 title: "Did Jesus Lose His Temper with a Fig Tree?"
 sections: [deeper]
 changes:
+  - version: "1.45"
+    date: 2026-12-18
+    note: "In the section you can open on confessing to a priest, a plainer sentence about not needing to tell others the details of your past, and Bible references added (Numbers 5:6-8; Luke 19:8; Galatians 6:1-2; James 5:16)."
   - version: "1.44"
     date: 2026-12-18
     note: "In the section you can open on confessing sins to a priest, the last part is now in three paragraphs: a wrong done to someone is to be put right with them, or with their family; a wrong, above all a crime, is never to be covered up (Proverbs 28:13; Luke 23:41); and beyond what justice and putting things right require, many sins are best not told to others, with counsel available where help is needed."
