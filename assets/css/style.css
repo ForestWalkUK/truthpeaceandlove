@@ -159,14 +159,23 @@ body{overflow-x:clip}
 .to-top a{color:var(--ink);text-decoration:none}
 .to-top a:hover{text-decoration:underline}
 #top:focus{outline:none}
-/* Floating up button (v7.8): bottom right, shown by the script in default.html after two screens of scrolling.
+/* Floating up button (v7.8; reading-progress ring v7.25.0): bottom right, shown by the script in default.html after two screens of scrolling.
+   A round button (disc and arrow) inside a ring that fills clockwise from the top as the reader goes down the page, full at the end of the
+   article (the script in default.html says where that is). The faint track shows how much is left. 50px on phones, 56px on desktop;
+   the ring's edge sits 10px from the screen edges. The ring's dash length 163.4 is its circumference (2 x pi x 26) and is used by the script too.
    z-index 4: above the #thecut reveal (line 2, roundel 3), below the skip link (5); VerseClick pop-ups (99999) stay on top of it. */
-.float-top{position:fixed;right:calc(1rem + env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:4;width:44px;height:44px;padding:0;display:flex;align-items:center;justify-content:center;border:2px solid var(--ink);border-radius:0;background:var(--ink);color:var(--paper);cursor:pointer}
+.float-top{position:fixed;right:calc(10px + env(safe-area-inset-right,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:4;width:50px;height:50px;padding:0;display:block;border:0;border-radius:50%;background:transparent;color:var(--ink);cursor:pointer}
 .float-top[hidden]{display:none}
-@media (hover:hover){.float-top:hover{background:var(--paper);color:var(--ink)}}
-.float-top svg{display:block}
-/* Desktop (v7.12.0): the button sits 1.5rem right of the 34em text column instead of the viewport edge; capped so it never passes the right-edge position above. Font-size inherits so 34em matches the column. */
-@media (min-width:52.01em){.float-top{font-size:inherit;right:auto;left:min(calc(max(0px,(100% - 82rem)/2) + clamp(1.15rem,4vw,3rem) + 34em + 1.5rem),calc(100% - 44px - 1rem - env(safe-area-inset-right,0px)))}}
+.float-top svg{display:block;width:100%;height:100%}
+.ft-track,.ft-ring{fill:none;stroke-width:3}
+.ft-track{stroke:var(--muted);stroke-opacity:.35}
+:root[data-theme="light"] .ft-track{stroke-opacity:.28}
+.ft-ring{stroke:var(--ink);stroke-dasharray:163.4 163.4;stroke-dashoffset:163.4}
+.ft-disc{fill:var(--ink)}
+.ft-arrow{fill:none;stroke:var(--paper);stroke-width:2.6;stroke-linecap:square}
+@media (hover:hover){.float-top:hover .ft-disc{fill:var(--paper);stroke:var(--ink);stroke-width:2}.float-top:hover .ft-arrow{stroke:var(--ink)}}
+/* Desktop (v7.12.0; 56px from v7.25.0): the button sits beside the 34em text column (the ring's edge 1.5rem - 6px from it) instead of the viewport edge; capped so it never passes the right-edge position above. Font-size inherits so 34em matches the column. */
+@media (min-width:52.01em){.float-top{width:56px;height:56px;font-size:inherit;right:auto;left:min(calc(max(0px,(100% - 82rem)/2) + clamp(1.15rem,4vw,3rem) + 34em + 1.5rem - 6px),calc(100% - 56px - 10px - env(safe-area-inset-right,0px)))}}
 /* The AI note at the foot of every page (v2.3): quiet, but readable and kept in print. */
 .ai-note{max-width:34em;margin:clamp(3rem,6vw,4.5rem) 0 0;font-style:italic;font-size:.92em;line-height:1.5;color:var(--muted)}
 .ai-note a{color:var(--ink)}
@@ -316,7 +325,7 @@ details.explainer[open]::after{content:"Tap or click anywhere in this section to
 @media (max-width:40em){details.explainer[open]::after{margin-left:1.333em;padding-left:.533em}}
 @media print{details.explainer[open]::after{display:none}}
 /* TPL Explainer Reopen bar (v7.23.0): "Section closed. Reopen" after a tap-close; one shared element made by the script in default.html. Lifted above the floating up button so they never overlap. */
-.explainer-bar{position:fixed;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100% - 2rem);bottom:calc(1rem + 44px + .75rem + env(safe-area-inset-bottom,0px));z-index:5;display:flex;align-items:stretch;padding:0;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font:italic 700 .85em/1.25 "Source Sans 3",sans-serif;white-space:nowrap;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.explainer-bar{position:fixed;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100% - 2rem);bottom:calc(10px + 56px + .75rem + env(safe-area-inset-bottom,0px));z-index:5;display:flex;align-items:stretch;padding:0;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font:italic 700 .85em/1.25 "Source Sans 3",sans-serif;white-space:nowrap;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
 .explainer-bar.show{opacity:1;visibility:visible}
 .explainer-bar span{display:flex;align-items:center;padding:0 14px}
 .explainer-bar button{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin:0;padding:0 16px;border:0;border-left:2px solid var(--ink);background:var(--ink);color:var(--paper);font:inherit;cursor:pointer}

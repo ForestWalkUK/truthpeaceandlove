@@ -87,7 +87,7 @@ main > .thecut{max-width:none}
  .thecut .pairs h3.gl{display:block;grid-column:1;grid-row:1}.thecut .pairs h3.gr{display:block;grid-column:3;grid-row:1}
  .thecut .card{margin-top:0}.thecut .card.onleft{grid-column:1}.thecut .card.onright{grid-column:3}.thecut .card .ctag{display:none}
  /* the floating up button goes to the screen edge here, clear of the right-hand column (#thecut only; the site places it beside the text column) */
- .float-top{left:auto;right:calc(1rem + env(safe-area-inset-right,0px))}
+ .float-top{left:auto;right:calc(10px + env(safe-area-inset-right,0px))}
 }
 .thecut .card h4{margin:0 0 6px;font:700 italic calc(28px*var(--s))/1.2 "Source Sans 3",sans-serif}
 .thecut .card .rank{font:normal 800 calc(22px*var(--s))/1.3 "Source Sans 3",sans-serif;margin:0 0 4px}

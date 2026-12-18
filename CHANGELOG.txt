@@ -5,6 +5,16 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.25.0 (18th December, A.D. 2026) - Reading-progress ring on the up button
+---------------------------------------------------------------------------------
+New: the floating up button is now round, with a ring around it that fills clockwise as the reader goes down the
+  page, so a long article shows how much is left. The ring is full when the end of the article reaches the bottom of
+  the screen: the "How this ... was written" heading where a page has one, else the AI note, else the Back to #top
+  link. A faint track shows the part still to come. No numbers or text are shown.
+Changed: the button is 50px on phones and 56px on desktop (was a 44px square), with the ring's edge 10px from the
+  screen edges (on #thecut too, from 84em up). On desktop it still sits beside the text column. The Reopen bar for
+  explainers sits above the larger button. The button is no longer shown on the home page.
+
 Version 7.24.2 (17th December, A.D. 2026) - White heartbeat in light mode again
 ------------------------------------------------------------------------------
 Fixed: in light mode the heartbeat line is white again, as before 7.24.1. The crimson was too bright on the cream

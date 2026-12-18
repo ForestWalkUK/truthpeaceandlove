@@ -40,7 +40,8 @@
 {% comment %} Back to #top (v7.8): on every page; a plain link to <body id="top">, so it works without JavaScript. {% endcomment %}
 <p class="to-top"><a href="#top">Back to <span class="hash">#</span>top</a></p>
 </main>
-<button type="button" class="float-top" id="float-top" aria-label="Back to the top" hidden><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M8 14V3M3 8l5-5 5 5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg></button>
+{% comment %} Floating up button (v7.8; ring v7.25.0): not on the home page, which is short and has no article. {% endcomment %}
+{% unless page.layout == "home" %}<button type="button" class="float-top" id="float-top" aria-label="Back to the top" hidden><svg viewBox="0 0 56 56" aria-hidden="true" focusable="false"><circle class="ft-track" cx="28" cy="28" r="26"/><circle class="ft-ring" cx="28" cy="28" r="26" transform="rotate(-90 28 28)"/><circle class="ft-disc" cx="28" cy="28" r="22"/><path class="ft-arrow" d="M28 34V23M23 28l5-5 5 5"/></svg></button>{% endunless %}
 <footer class="site-footer wrap">
 <p class="footer-links">{% for item in site.data.sections.footer %}{% assign target = site.pages | where: "url", item.url | first %}{% if target %}<a href="{{ item.url | relative_url }}" aria-label="{{ item.name }}"><span class="hash" aria-hidden="true">#</span>{{ item.tag }}</a> {% endif %}{% endfor %}</p>
 {% unless page.verseclick == false %}
@@ -107,10 +108,18 @@ document.addEventListener("click",function(e){var p=P;P=null;var t=e.target;if(!
 /* Floating up button (v7.8): shown once the reader is more than two screen heights down the page, and hidden
    near the top and whenever the Back to #top link or the footer is on screen, so it never covers them.
    A click scrolls to the top (instantly if the reader prefers reduced motion) and moves keyboard focus to
-   the top of the page, so the next Tab reaches the skip link. */
+   the top of the page, so the next Tab reaches the skip link.
+   Reading-progress ring (v7.25.0): the ring (circle.ft-ring) fills as the reader goes down the page, and is full
+   when the end of the article reaches the bottom of the screen. The end is the first "How this ... was written"
+   heading in <main> (an h2 whose id starts "how-this-"), else the AI note, else the Back to #top link. It is
+   measured afresh on every scroll, so a section opened or closed on the way is allowed for. 163.4 is the
+   ring's circumference, as in style.css. */
 (function(){try{var b=document.getElementById("float-top");if(!b||!window.IntersectionObserver)return;
-var seen={},T=document.querySelectorAll(".to-top,.site-footer");
-function upd(){var near=false;for(var k in seen)if(seen[k])near=true;b.hidden=near||window.scrollY<=2*window.innerHeight}
+var seen={},T=document.querySelectorAll(".to-top,.site-footer"),R=b.querySelector(".ft-ring"),C=163.4;
+function ring(){if(!R)return;var e=document.querySelector('main h2[id^="how-this-"]')||document.querySelector("main .ai-note")||document.querySelector("main .to-top"),p=1;
+if(e){var y=window.scrollY,room=e.getBoundingClientRect().top+y-window.innerHeight;p=room>0?Math.min(1,Math.max(0,y/room)):1}
+R.style.strokeDashoffset=(C*(1-p)).toFixed(1)}
+function upd(){var near=false;for(var k in seen)if(seen[k])near=true;b.hidden=near||window.scrollY<=2*window.innerHeight;ring()}
 var io=new IntersectionObserver(function(es){for(var k=0;k<es.length;k++)seen[es[k].target.className]=es[k].isIntersecting;upd()});
 for(var k=0;k<T.length;k++)io.observe(T[k]);
 var q=false;window.addEventListener("scroll",function(){if(!q){q=true;requestAnimationFrame(function(){q=false;upd()})}},{passive:true});
