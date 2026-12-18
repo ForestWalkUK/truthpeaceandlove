@@ -91,9 +91,11 @@ Long lines in the terminal can be garbled when Carl copies them: characters are 
 ## Local development branches (offline-dev/)
 
 - Branches named offline-dev/... are LOCAL ONLY. Never push them, never set an upstream for them, never publish them.
-- Everyday content changes are committed on main and pushed; then merge main into each offline-dev/ branch (using a temporary worktree if a checkout is blocked by untracked files) so they stay current. Never push them.
+- Everyday content changes are committed on main and pushed. Merge main only into the offline-dev/ branch currently being worked on (using a temporary worktree if a checkout is blocked by untracked files), never into any other. Never push them.
 - Work on them is previewed locally with:
     bundle exec jekyll serve --livereload --config _config.yml,_config_dev.yml
   and viewed at the localhost address Jekyll prints. (_config_dev.yml stops the github-pages gem adding the default Primer theme, whose style.css would overwrite ours.)
 - Merge an offline-dev/ branch into main ONLY when Carl explicitly approves the work. Then: switch to main, merge the branch, bump the site version, add the CHANGELOG.txt entry, give Carl the commit lines, commit, and push main.
+- Parked work is frozen as an annotated tag archive/<topic>, with a bundle in C:\Users\carlh\Documents\Github\tpl-archives. List with: git tag -n. Revive with: git switch -c offline-dev/<topic> archive/<topic>, then merge main into it once.
+- New offline-dev/ branches are created from main.
 - Never merge, push or delete an offline-dev/ branch without Carl's explicit instruction.
