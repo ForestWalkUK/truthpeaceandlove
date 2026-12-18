@@ -2,6 +2,9 @@
 title: "Must I Forgive Someone Who Isn’t Sorry?"
 sections: [weary, deeper]
 changes:
+  - version: "3.4"
+    date: 2026-12-18
+    note: "In the section you can open on confessing sins to a priest, putting right a wrong done to someone is now asked “as far as you can” (Matthew 5:23-24; Romans 12:18)."
   - version: "3.3"
     date: 2026-12-17
     note: "In the section you can open on confessing sins to a priest, “to other Christians” now reads “to Christians”, so that it no longer assumes the reader is a Christian."
