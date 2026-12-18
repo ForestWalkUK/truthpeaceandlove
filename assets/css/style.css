@@ -161,10 +161,10 @@ body{overflow-x:clip}
 #top:focus{outline:none}
 /* Floating up button (v7.8; reading-progress ring v7.25.0): bottom right, shown by the script in default.html after two screens of scrolling.
    A round button (disc and arrow) inside a ring that fills clockwise from the top as the reader goes down the page, full at the end of the
-   article (the script in default.html says where that is). The faint track shows how much is left. 50px on phones, 56px on desktop;
+   article (the script in default.html says where that is). The faint track shows how much is left. 56px (50px on phones in 7.25.0);
    the ring's edge sits 10px from the screen edges. The ring's dash length 163.4 is its circumference (2 x pi x 26) and is used by the script too.
    z-index 4: above the #thecut reveal (line 2, roundel 3), below the skip link (5); VerseClick pop-ups (99999) stay on top of it. */
-.float-top{position:fixed;right:calc(10px + env(safe-area-inset-right,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:4;width:50px;height:50px;padding:0;display:block;border:0;border-radius:50%;background:transparent;color:var(--ink);cursor:pointer}
+.float-top{position:fixed;right:calc(10px + env(safe-area-inset-right,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:4;width:56px;height:56px;padding:0;display:block;border:0;border-radius:50%;background:transparent;color:var(--ink);cursor:pointer}
 .float-top[hidden]{display:none}
 .float-top svg{display:block;width:100%;height:100%}
 .ft-track,.ft-ring{fill:none;stroke-width:3}

@@ -5,6 +5,11 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.25.1 (18th December, A.D. 2026) - Larger up button on phones
+----------------------------------------------------------------------
+Fixed: on phones the round up button is now 56px, the same as on desktop (it was 50px, which felt small on a real
+  phone). The ring's edge stays 10px from the right and bottom of the screen.
+
 Version 7.25.0 (18th December, A.D. 2026) - Reading-progress ring on the up button
 ---------------------------------------------------------------------------------
 New: the floating up button is now round, with a ring around it that fills clockwise as the reader goes down the
