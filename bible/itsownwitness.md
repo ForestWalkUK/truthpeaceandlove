@@ -8,6 +8,9 @@ order: 2
 permalink: /bible/itsownwitness/
 hash_heads: false
 changes:
+  - version: "1.1"
+    date: 2026-12-18
+    note: "Under ‘What the Lord Jesus said’, the sentence after Matthew 4:4 now says only what that verse says: that we need God’s word to live, as truly as we need bread."
   - version: "1.0"
     date: 2026-12-11
     note: "First published."
@@ -43,7 +46,7 @@ At the start of His work, the Gospels (the four accounts of His life) record tha
 
 > It is written, Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God. (Matthew 4:4, KJV)
 
-“It is written” was enough for Him. He treated the words of the Bible as words that had come from God’s own mouth, and as food more vital to us than bread.
+“It is written” was enough for Him. He treated the words of the Bible as words that had come from God’s own mouth, and as food we need to live by, as truly as we need bread.
 
 He also said that not the smallest part of it would fail:
 

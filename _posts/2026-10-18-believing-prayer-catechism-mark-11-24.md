@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "6.1"
+    date: 2026-12-18
+    note: "Q. 31: Jesus’ prayer that the Father would keep those given to Him is now shown to reach all who believe on Him, and to be answered still today; His words at His arrest are one place where we see it at work."
   - version: "6.0"
     date: 2026-12-18
     note: "In the section you can open on confessing to a priest, a plainer sentence about not needing to tell others the details of your past, and Bible references added (Numbers 5:6-8; Luke 19:8; Galatians 6:1-2; James 5:16)."
@@ -334,8 +337,8 @@ This study is my attempt to explain the verse biblically, letting the events aro
 </details>
 <details class="head" id="q-31">
 <summary><h3><span class="para-no q-no">Q. 31.</span> What does Jesus’ prayer in Gethsemane teach us?</h3></summary>
-<p>A. Gethsemane was the garden where Jesus prayed on the night before He died. His prayer there teaches that real faith asks fully, trusts fully and submits fully. Jesus prayed perfectly, yet His request that the cup of suffering be taken away was refused. The deepest heart of His prayer, “not what I will, but what thou wilt”, was granted in full. Earlier that same night He had prayed, “Father, the hour is come; glorify thy Son, that thy Son also may glorify thee”, and through the cross He gained the joy set before Him: first the glory of His Father, and with it the salvation of His people. In that prayer He had also asked the Father to keep those whom He had given Him, and in the garden itself that request was answered at once. When He was arrested, He told the soldiers to let His disciples go, “That the saying might be fulfilled, which he spake, Of them which thou gavest me have I lost none.” So in the same garden one request was refused and another was granted, and both served the same great purpose.</p>
-<p><em>Bible references: Mark 14:36; Luke 22:42-44; John 17:1-5; John 17:11-12; John 17:24; John 18:1; John 18:8-9; Hebrews 5:7; Hebrews 12:2.</em></p>
+<p>A. Gethsemane was the garden where Jesus prayed on the night before He died. His prayer there teaches that real faith asks fully, trusts fully and submits fully. Jesus prayed perfectly, yet His request that the cup of suffering be taken away was refused. The deepest heart of His prayer, “not what I will, but what thou wilt”, was granted in full. Earlier that same night He had prayed, “Father, the hour is come; glorify thy Son, that thy Son also may glorify thee”, and through the cross He gained the joy set before Him: first the glory of His Father, and with it the salvation of His people. In that prayer He had also asked the Father to keep those whom He had given Him: not only His first disciples, but all who would believe on Him through their word. That request is still being answered today, and will be until every one of them is with Him where He is. In the garden itself we see it at work straight away. When He was arrested, He told the soldiers to let His disciples go, “That the saying might be fulfilled, which he spake, Of them which thou gavest me have I lost none.” So in that one garden we see one request refused and another being answered, and both serving the same great purpose.</p>
+<p><em>Bible references: Mark 14:36; Luke 22:42-44; John 10:28-29; John 17:1-5; John 17:11-12; John 17:20; John 17:24; John 18:1; John 18:8-9; Hebrews 5:7; Hebrews 7:25; Hebrews 12:2; 1 Peter 1:5.</em></p>
 </details>
 <details class="head" id="q-32">
 <summary><h3><span class="para-no q-no">Q. 32.</span> Did Jesus “have” what He asked for in Gethsemane?</h3></summary>
