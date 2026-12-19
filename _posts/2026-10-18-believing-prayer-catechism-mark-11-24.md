@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "6.2"
+    date: 2026-12-19
+    note: "In the section you can open on confessing to a priest, two short paragraphs added on the limits of privacy: honesty about your past when seeking a position of trust, and between two people thinking of marriage (Proverbs 12:22; Matthew 7:12; Ephesians 4:15; 1 Peter 4:8)."
   - version: "6.1"
     date: 2026-12-18
     note: "Q. 31: Jesus’ prayer that the Father would keep those given to Him is now shown to reach all who believe on Him, and to be answered still today; His words at His arrest are one place where we see it at work."

@@ -1,6 +1,9 @@
 ---
 title: "Afraid of the Dark? Halloween and the Light of the World"
 changes:
+  - version: "1.25"
+    date: 2026-12-19
+    note: "In the section you can open on confessing to a priest, two short paragraphs added on the limits of privacy: honesty about your past when seeking a position of trust, and between two people thinking of marriage (Proverbs 12:22; Matthew 7:12; Ephesians 4:15; 1 Peter 4:8)."
   - version: "1.24"
     date: 2026-12-18
     note: "In the section you can open on confessing to a priest, a plainer sentence about not needing to tell others the details of your past, and Bible references added (Numbers 5:6-8; Luke 19:8; Galatians 6:1-2; James 5:16)."

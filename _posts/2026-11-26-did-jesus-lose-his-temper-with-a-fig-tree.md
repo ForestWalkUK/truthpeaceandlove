@@ -2,6 +2,9 @@
 title: "Did Jesus Lose His Temper with a Fig Tree?"
 sections: [deeper]
 changes:
+  - version: "1.47"
+    date: 2026-12-19
+    note: "In the section you can open on confessing to a priest, two short paragraphs added on the limits of privacy: honesty about your past when seeking a position of trust, and between two people thinking of marriage (Proverbs 12:22; Matthew 7:12; Ephesians 4:15; 1 Peter 4:8)."
   - version: "1.46"
     date: 2026-12-18
     note: "Under ‘Have faith in God’, the Bible reference for Christ being gladly honoured as King the whole world over is now Isaiah 2:2, the verse that speaks most directly of all nations coming to the LORD."
