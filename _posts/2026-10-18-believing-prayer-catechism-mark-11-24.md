@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "6.3"
+    date: 2026-12-20
+    note: "The section you can open on confessing to a priest now asks “or to anyone else”, with a sentence marking where it turns from forgiveness to when others should be told."
   - version: "6.2"
     date: 2026-12-19
     note: "In the section you can open on confessing to a priest, two short paragraphs added on the limits of privacy: honesty about your past when seeking a position of trust, and between two people thinking of marriage (Proverbs 12:22; Matthew 7:12; Ephesians 4:15; 1 Peter 4:8)."
