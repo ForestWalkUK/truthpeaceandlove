@@ -1,6 +1,9 @@
 ---
 title: "Afraid of the Dark? Halloween and the Light of the World"
 changes:
+  - version: "1.29"
+    date: 2026-12-20
+    note: "In the section you can open on confessing to a priest, the Lord Jesus’ words “No man can serve two masters” (Matthew 6:24) now show why turning to God means the whole life (was Galatians 6:7)."
   - version: "1.28"
     date: 2026-12-20
     note: "In the section you can open on confessing to a priest, sorrow for sin added to what turning to God means."
