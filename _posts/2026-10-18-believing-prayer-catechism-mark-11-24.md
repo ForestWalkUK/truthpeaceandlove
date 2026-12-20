@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "6.7"
+    date: 2026-12-20
+    note: "In the section you can open on confessing to a priest, the sentence on turning the whole life now says we live as though we were our own masters, when we belong to God."
   - version: "6.6"
     date: 2026-12-20
     note: "In the section you can open on confessing to a priest, the Lord Jesus’ words “No man can serve two masters” (Matthew 6:24) now show why turning to God means the whole life (was Galatians 6:7)."
