@@ -2,6 +2,9 @@
 title: "Must I Forgive Someone Who Isn’t Sorry?"
 sections: [weary, deeper]
 changes:
+  - version: "3.9"
+    date: 2026-12-20
+    note: "In the section you can open on confessing to a priest, a plainer account of what coming to God means: turning your whole life from sin to God, holding on to no sin you know of, and trusting in Christ alone (Galatians 6:7; Isaiah 55:7); and a clearer sentence where the section turns to when others should be told."
   - version: "3.8"
     date: 2026-12-20
     note: "The section you can open on confessing to a priest now asks “or to anyone else”, with a sentence marking where it turns from forgiveness to when others should be told."
