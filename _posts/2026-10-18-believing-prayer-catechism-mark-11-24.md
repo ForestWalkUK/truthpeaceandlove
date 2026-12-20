@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "6.8"
+    date: 2026-12-20
+    note: "In the section you can open on confessing to a priest, a repeated phrase removed from the sentence on turning to God. Q. 46 now says to come to Christ turning from your sin to follow Him as your Lord."
   - version: "6.7"
     date: 2026-12-20
     note: "In the section you can open on confessing to a priest, the sentence on turning the whole life now says we live as though we were our own masters, when we belong to God."
@@ -446,7 +449,7 @@ This study is my attempt to explain the verse biblically, letting the events aro
 </details>
 <details class="head" id="q-46">
 <summary><h3><span class="para-no q-no">Q. 46.</span> What should I do now?</h3></summary>
-<p>A. Don’t put it off, for “behold, now <em>is</em> the accepted time; behold, now <em>is</em> the day of salvation.” Come to Christ today, and ask Him for mercy as the tax collector did: “God be merciful to me a sinner.” Read the Gospels to get to know Him, and search the Scriptures daily, asking His blessing on your reading and testing everything you hear by them, for not everyone who speaks in Christ’s name speaks His truth.</p>
+<p>A. Don’t put it off, for “behold, now <em>is</em> the accepted time; behold, now <em>is</em> the day of salvation.” Come to Christ today, turning from your sin to follow Him as your Lord, and ask Him for mercy as the tax collector did: “God be merciful to me a sinner.” Read the Gospels to get to know Him, and search the Scriptures daily, asking His blessing on your reading and testing everything you hear by them, for not everyone who speaks in Christ’s name speaks His truth.</p>
 <p>So be careful whom you listen to. A church is not faithful just because it is friendly, lively or popular, or even because it preaches about Jesus. Ask whether it worships God only in the way He has commanded in His Word, without adding inventions of its own.</p>
 <p>Ask whether it holds to the whole of His truth as summarised in the Westminster Confession of Faith and Catechisms (a summary of Bible teaching drawn up in the 1640s); whether it teaches that nations and churches are bound to enter into covenant with the Lord (a covenant is a solemn agreement between God and a people, on terms He sets, with His blessing promised to those who keep it); and whether, where such covenants have already been made, it acknowledges that they still bind those nations and churches today.</p>
 <details style="margin-bottom: 1em">

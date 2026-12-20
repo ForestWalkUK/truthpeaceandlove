@@ -1,6 +1,9 @@
 ---
 title: "Afraid of the Dark? Halloween and the Light of the World"
 changes:
+  - version: "1.31"
+    date: 2026-12-20
+    note: "In the section you can open on confessing to a priest, a repeated phrase removed from the sentence on turning to God. The call in “In brief” now says to follow Christ as your Lord from now on."
   - version: "1.30"
     date: 2026-12-20
     note: "In the section you can open on confessing to a priest, the sentence on turning the whole life now says we live as though we were our own masters, when we belong to God."
@@ -113,7 +116,7 @@ Yet “God is love” (1 John 4:16); He is the fountain of all true joy and the 
 
 The good news is that Jesus Christ came “that through death he might destroy him that had the power of death, that is, the devil; And deliver them who through fear of death were all their lifetime subject to bondage” (Hebrews 2:14-15). He died for sinners, bearing in the place of all who trust in Him the punishment their sins deserve, and rose again. He welcomes those whom others push away, and He alone can save: “I am the way, the truth, and the life: no man cometh unto the Father, but by me” (John 14:6). Salvation is not earned, for “the wages of sin *is* death; but the gift of God *is* eternal life through Jesus Christ our Lord” (Romans 6:23).
 
-Turn from your sin and come to God through Christ, trusting in Him alone, for “now *is* the day of salvation” (2 Corinthians 6:2), and He promises, “him that cometh to me I will in no wise cast out” (John 6:37). “Believe on the Lord Jesus Christ, and thou shalt be saved” (Acts 16:31).
+Turn from your sin and come to God through Christ, trusting in Him alone and following Him as your Lord from now on, for “now *is* the day of salvation” (2 Corinthians 6:2), and He promises, “him that cometh to me I will in no wise cast out” (John 6:37). “Believe on the Lord Jesus Christ, and thou shalt be saved” (Acts 16:31).
 
 Halloween offers a pumpkin’s flickering light against the dark for a single night. God offers the joys of His presence for ever, in a world of which it is written, “there shall be no night there; and they need no candle, neither light of the sun; for the Lord God giveth them light” (Revelation 22:5).
 

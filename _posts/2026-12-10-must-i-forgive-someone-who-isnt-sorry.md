@@ -2,6 +2,9 @@
 title: "Must I Forgive Someone Who Isn’t Sorry?"
 sections: [weary, deeper]
 changes:
+  - version: "4.3"
+    date: 2026-12-20
+    note: "In the section you can open on confessing to a priest, a repeated phrase removed from the sentence on turning to God."
   - version: "4.2"
     date: 2026-12-20
     note: "In the section you can open on confessing to a priest, the sentence on turning the whole life now says we live as though we were our own masters, when we belong to God."
