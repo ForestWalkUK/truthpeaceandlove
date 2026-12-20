@@ -1,6 +1,9 @@
 ---
 title: "Afraid of the Dark? Halloween and the Light of the World"
 changes:
+  - version: "1.28"
+    date: 2026-12-20
+    note: "In the section you can open on confessing to a priest, sorrow for sin added to what turning to God means."
   - version: "1.27"
     date: 2026-12-20
     note: "In the section you can open on confessing to a priest, a plainer account of what coming to God means: turning your whole life from sin to God, holding on to no sin you know of, and trusting in Christ alone (Galatians 6:7; Isaiah 55:7); and a clearer sentence where the section turns to when others should be told."
