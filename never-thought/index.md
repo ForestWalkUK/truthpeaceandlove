@@ -66,7 +66,7 @@ Where, you might ask, is God’s mercy in the death of His own Son? He saved by 
 
 God’s command to you is plain: He “commandeth all men every where to repent” (Acts 17:30). To repent is to turn from your sin to God, to follow Him as your Lord from now on. To believe is to trust in Christ alone to put you right with Him, and Jesus Himself calls you to do both (Mark 1:15). Christ’s invitation is just as plain: “Come unto me, all *ye* that labour and are heavy laden, and I will give you rest” (Matthew 11:28). And He promises that He will never turn away anyone who comes: “him that cometh to me I will in no wise cast out” (John 6:37). You may come to Him yourself, alone, wherever you are, and pray to Him in your own words, owning with sorrow the sins you know of and asking Him for mercy for Jesus’ sake.
 
-If you would like to go on, read what Jesus said and did for yourself in one of the [Gospels](/gospels/). Mark’s is the shortest. And [Why the Bible?](/bible/) looks at whether any of this is actually true.
+If you would like to go on, read what Jesus said and did in one of the [Gospels](/gospels/). Mark’s is the shortest. And [Why the Bible?](/bible/) looks at whether any of this is actually true.
 
 ## How this page was written
 
