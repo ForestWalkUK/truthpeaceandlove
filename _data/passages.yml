@@ -364,18 +364,18 @@
           v: 6
     - title: "2. God is holy"
       refs:
-        - ref: "Isaiah 46:5"
+        - ref: "Isaiah 6:1-5"
           code: isa
-          ch: 46
-          v: 5
+          ch: 6
+          v: 1
         - ref: "1 John 1:5"
           code: 1jo
           ch: 1
           v: 5
-        - ref: "Isaiah 6:5"
-          code: isa
-          ch: 6
-          v: 5
+        - ref: "Hebrews 12:29"
+          code: heb
+          ch: 12
+          v: 29
     - title: "3. God is triune"
       refs:
         - ref: "1 John 5:7"
