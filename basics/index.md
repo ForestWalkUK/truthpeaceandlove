@@ -44,6 +44,6 @@ The Bible is a large book, and it can be hard to know where to start. Here are s
 
 This is not a complete list: it is a small selection, to help you make a start. There is much more in the Bible than any list can hold.
 
-Tap a reference, or hover over it with a mouse, to see its verses in a small box (or the first of them, if the passage is long). To read on, tap or click the foot of the box: the passage opens on another website, the Online Bible of the Trinitarian Bible Society. I am sorry to send you away from this site for the longer passages. I have asked for permission to show the whole of the King James Bible (the Authorised Version, the English translation I quote on this site) here, and I hope, God willing, to do so in future.
+For now, these passages open on another website, in a new tab, and I am sorry to send you away from this site to read them. I have asked for permission to show the whole of the King James Bible (the Authorised Version, the English translation I quote on this site) here, and I hope, God willing, to do so in future.
 
 {% include passage-list.html %}

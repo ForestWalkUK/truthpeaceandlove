@@ -5,6 +5,14 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.30.0 (21st December, A.D. 2026) - Back to VerseClick for Scripture pop-ups
+------------------------------------------------------------------------------------
+Changed: Bible references use VerseClick again on devices with a mouse, and links to Blue Letter Bible on touch
+  screens (assets/js/references.js restored), as before 7.29.0. Reason: the Trinitarian Bible Society's VerseLinker,
+  used in 7.29.0, limits how many verses one connection may ask for, and a reader who passed the limit was told
+  "Too many requests" instead of being shown the verse. The footer credit, the pop-up styles and the note above the
+  passage list on /basics/ are as they were in 7.28.3.
+
 Version 7.29.0 (21st December, A.D. 2026) - Scripture pop-ups from the Trinitarian Bible Society
 ------------------------------------------------------------------------------------------------
 Changed: Bible references across the site now use VerseLinker, the Trinitarian Bible Society's own tool, in place of
