@@ -3,13 +3,13 @@
 # Group:   id (the section's web address anchor, lower case with hyphens), title, intro (optional, before the list),
 #          note (optional, after the list; may hold a link), passages.
 # Passage: title, ref (shown in brackets; write a range that crosses into another chapter with "to", as in
-#          "Genesis 6:5 to 9:17", because VerseClick misreads "Genesis 6:5-9:17" as Genesis 6:5-9; always give verses, as in
-#          "Genesis 3:1-24", because VerseClick ignores a whole chapter such as "Genesis 3"), code, ch and v (book
+#          "Genesis 6:5 to 9:17", because VerseLinker misreads "Genesis 6:5-9:17" as Genesis 6:5-9; always give verses, as in
+#          "Genesis 3:1-24", because VerseLinker ignores a whole chapter such as "Genesis 3"), code, ch and v (book
 #          code, chapter and first verse: not used since 7.28.3, kept for links to the Authorised Version on this
 #          site, if it is hosted here in future), line (one plain sentence).
 #          Or, for a heading with several passages (as in "The good news explained (1)"): title, refs (a list, each
-#          with ref, code, ch and v; only ref is used, shown as plain text so that VerseClick, or references.js on
-#          touch screens, makes the link), and line (optional).
+#          with ref, code, ch and v; only ref is used, shown as plain text so that VerseLinker makes
+#          the link), and line (optional).
 # All text is site text: curly quotes and apostrophes, British English, LORD typed plainly.
 
 - id: in-the-beginning
@@ -132,7 +132,7 @@
   intro: "Their faith was trust in God and in His promises, often when everything around them seemed to say otherwise."
   passages:
     - title: "Joseph"
-      ref: "Genesis 37:1-36; 39:1 to 45:28"
+      ref: "Genesis 37:1-36; Genesis 39:1 to 45:28"
       code: gen
       ch: 37
       v: 1

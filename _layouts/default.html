@@ -45,7 +45,7 @@
 <footer class="site-footer wrap">
 <p class="footer-links">{% for item in site.data.sections.footer %}{% assign target = site.pages | where: "url", item.url | first %}{% if target %}<a href="{{ item.url | relative_url }}" aria-label="{{ item.name }}"><span class="hash" aria-hidden="true">#</span>{{ item.tag }}</a> {% endif %}{% endfor %}</p>
 {% unless page.verseclick == false %}
-<p>Scripture pop-ups by <a href="https://av1611.com/verseclick/">VerseClick</a>™ from AV1611.com (Authorised Version).</p>
+<p>Scripture pop-ups by <a href="https://www.tbsbibles.org/page/verselinker">VerseLinker</a> from the Trinitarian Bible Society (Authorised Version).</p>
 {% endunless %}
 {% if page.bible == "geneva" %}
 <p>Gospel text from <a href="https://ebible.org/">eBible.org</a>, public domain.</p>
@@ -73,7 +73,7 @@ dn.hidden=up.hidden=false;set(i);
 dn.addEventListener("click",function(){set(i-1)});up.addEventListener("click",function(){set(i+1)});})();
 /* External links (v3.5): any link to another website opens in a new tab, with a hidden
    "(opens in a new tab)" for screen readers. Write links normally in Markdown; this does the rest.
-   Links added later by other scripts (such as VerseClick) are caught when they are clicked. */
+   Links added later by other scripts (such as VerseLinker) are caught when they are clicked. */
 (function(){function ext(a){return a&&a.href&&/^https?:$/.test(a.protocol)&&a.hostname!==location.hostname}
 function mark(a){if(a.target==="_blank")return;a.target="_blank";a.rel="noopener noreferrer";if(!a.querySelector(".sr-only")){var s=document.createElement("span");s.className="sr-only";s.textContent=" (opens in a new tab)";a.appendChild(s)}}
 var all=document.querySelectorAll("a[href]");for(var k=0;k<all.length;k++)if(ext(all[k]))mark(all[k]);
@@ -102,7 +102,7 @@ function show(){mk();clearTimeout(tm);bar.classList.add("show");clearTimeout(st)
 if(document.body)mk();else document.addEventListener("DOMContentLoaded",mk);window.addEventListener("scroll",function(){last=Date.now()},{passive:true});
 document.addEventListener("pointerdown",function(e){if(e.pointerType==="touch"||e.pointerType==="pen")P={x:e.clientX,y:e.clientY,t:Date.now(),y0:window.scrollY,g:Date.now()-last<SCROLL_GRACE_MS};else P=null},true);
 document.addEventListener("toggle",function(e){var t=e.target;if(t&&t.classList&&t.classList.contains("explainer")&&t.open)hide()},true);
-document.addEventListener("click",function(e){var p=P;P=null;var t=e.target;if(!t||!t.closest)return;var d=t.closest("details.explainer");if(!d||!d.open||t.closest("summary,a,button,input,select,textarea,label"))return;var s=window.getSelection&&window.getSelection();if(s&&!s.isCollapsed)return;if(p&&e.pointerType!=="mouse"){if(Math.abs(e.clientX-p.x)>10||Math.abs(e.clientY-p.y)>10||Math.abs(window.scrollY-p.y0)>2||p.g||Date.now()-p.t>600)return}pos=window.scrollY;box=d;d.open=false;var q=d.querySelector("summary");if(q&&q.getBoundingClientRect().top<0)q.scrollIntoView({block:"start"});show()});})();
+document.addEventListener("click",function(e){var p=P;P=null;var t=e.target;if(!t||!t.closest)return;var d=t.closest("details.explainer");if(!d||!d.open||t.closest("summary,a,button,input,select,textarea,label,verselink"))return;var s=window.getSelection&&window.getSelection();if(s&&!s.isCollapsed)return;if(p&&e.pointerType!=="mouse"){if(Math.abs(e.clientX-p.x)>10||Math.abs(e.clientY-p.y)>10||Math.abs(window.scrollY-p.y0)>2||p.g||Date.now()-p.t>600)return}pos=window.scrollY;box=d;d.open=false;var q=d.querySelector("summary");if(q&&q.getBoundingClientRect().top<0)q.scrollIntoView({block:"start"});show()});})();
 /* TPL Drop cap (v7.7): when the first word of a drop-capital paragraph is a single letter (I, A), add class "drop-word" so that style.css can double the gap after the capital. Same selector as the TPL Drop cap CSS. */
 (function(){try{var P=document.querySelectorAll('.drop>p:not(.standing-note):not(p:not(.standing-note)~p),.prose p.opener');for(var k=0;k<P.length;k++)if(/^[A-Za-z]\s/.test(P[k].textContent.trim()))P[k].classList.add("drop-word")}catch(e){}})();
 /* Floating up button (v7.8): shown once the reader is more than two screen heights down the page, and hidden
@@ -133,13 +133,16 @@ upd()}catch(e){}})();
 {% if page.portrait_enlarge %}<script src="{{ '/assets/js/portrait.js' | relative_url }}?v={{ site.site_version }}"></script>
 {% endif %}
 {% unless page.verseclick == false %}
-{% comment %} v6.3: VerseClick only where there is a mouse (hover); touch screens get plain links from references.js. VerseClick's script and address are unchanged. It starts from window.onload, so it must be added while the page is still loading, as here. {% endcomment %}
-<script type="text/javascript">
-(function(){var s=document.createElement("script");s.type="text/javascript";
-var touch=window.matchMedia&&!window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-s.src=touch?"{{ '/assets/js/references.js' | relative_url }}?v={{ site.site_version }}":"https://av1611.com/verseclick/verseclick.js";
-document.body.appendChild(s)})();
+{% comment %} v7.29.0: Scripture pop-ups by VerseLinker, the Trinitarian Bible Society's reference tagger, on every device: hover or tap a reference for its verses; the pop-up opens the passage in the TBS Online Bible. Used from its own address and unchanged. The small script before it marks headings, summaries, menus, buttons and links with the class "noverselink", which VerseLinker skips, lets Enter or Space open a reference and Escape close the pop-up, and closes the pop-up shortly after a mouse leaves it (on touch screens a tap elsewhere closes it). The front-matter key is still "verseclick: false". {% endcomment %}
+<script>
+(function(){var N=document.querySelectorAll("h1,h2,h3,h4,summary,nav,button,a");for(var k=0;k<N.length;k++)N[k].classList.add("noverselink");
+document.addEventListener("keydown",function(e){var t=e.target;if(e.key==="Escape"&&window.verseLinker){verseLinker.hidePopup();return}
+if((e.key!=="Enter"&&e.key!==" ")||!t||t.className!=="obaRef")return;e.preventDefault();var r=t.getBoundingClientRect();
+t.dispatchEvent(new MouseEvent("click",{bubbles:true,view:window,clientX:r.left+r.width/2,clientY:r.bottom-4}))});
+var T=0;document.addEventListener("pointerover",function(e){if(e.pointerType!=="mouse")return;if(e.target.closest&&e.target.closest("verselink,versepopup")){clearTimeout(T);T=0}
+else if(!T)T=setTimeout(function(){T=0;if(window.verseLinker)verseLinker.hidePopup()},700)})})();
 </script>
+<script src="https://www.tbsonlinebible.com/verselinker.min.js" data-trigger="hover" defer></script>
 {% endunless %}
 </body>
 </html>

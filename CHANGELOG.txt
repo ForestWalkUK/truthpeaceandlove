@@ -5,6 +5,19 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.29.0 (21st December, A.D. 2026) - Scripture pop-ups from the Trinitarian Bible Society
+------------------------------------------------------------------------------------------------
+Changed: Bible references across the site now use VerseLinker, the Trinitarian Bible Society's own tool, in place of
+  VerseClick (devices with a mouse) and links to Blue Letter Bible (touch screens). Hovering over or tapping a
+  reference shows its verses in a pop-up, on every device, and the pop-up leads to the TBS Online Bible. Reason: a click
+  on a VerseClick reference opened a Bible with the words of Christ in red. The pop-ups follow the site's light and
+  dark colours, with each verse on its own line. The footer credit is changed to match. assets/js/references.js is deleted.
+New: references can be opened from the keyboard (Enter or Space), and Escape closes the pop-up. With a mouse, the
+  pop-up closes shortly after the pointer moves away; on a touch screen, a tap elsewhere closes it.
+Changed: a tap on a reference inside a section the reader can open no longer counts as a tap to close the section.
+Changed: two references written out with the book name, which VerseLinker needs (1 Samuel 27:1 in "Must I Forgive
+  Someone Who Isn't Sorry?", now 4.4; Genesis 39:1 on /basics/), and the note above the passage list on /basics/.
+
 Version 7.28.3 (21st December, A.D. 2026) - #basics passages use VerseClick only
 --------------------------------------------------------------------------------
 Changed: the passage titles on /basics/ are no longer links to Blue Letter Bible. Each title is now in bold, and the
