@@ -5,6 +5,14 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.27.1 (21st December, A.D. 2026) - #thecut: short subtitle on phones
+-----------------------------------------------------------------------------
+Fixed: on phones the subtitle of #thecut was a six-line paragraph of instructions, which at the larger subtitle
+  size of 7.27.0 read as a heavy block, with the version line stranded beneath it. The phone subtitle is now just
+  the question ("Who goes to heaven and who goes to hell, according to the Bible?"), and the instructions follow
+  in ordinary text just above the chart (p.phone-intro, shown at 820px and under; thecut.css). Wide screens are
+  unchanged. #thecut page 1.40.
+
 Version 7.27.0 (21st December, A.D. 2026) - Subtitles larger than the text on phones; drop capital option
 ---------------------------------------------------------------------------------------------------------
 Fixed: on phones the subtitle (deck) under a page's hashtag title was slightly SMALLER than the reading text
