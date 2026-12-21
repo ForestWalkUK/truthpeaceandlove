@@ -8,12 +8,15 @@ order: 4
 permalink: /basics/nicenecreed/
 hash_heads: false
 changes:
+  - version: "1.1"
+    date: 2026-12-21
+    note: "The introduction now says that the teaching which led to the two councils was false and dangerous, and why: only God can save us from our sins (Isaiah 43:11)."
   - version: "1.0"
     date: 2026-12-21
     note: "First published."
 ---
 
-The Nicene Creed takes its name from Nicaea (in modern Turkey), where a council of church leaders from many lands met in A.D. 325 and drew up its first form. A later council, at Constantinople (now Istanbul), enlarged it in A.D. 381. Both councils met because a teaching was spreading that the Son of God was a created being, less than God. The Creed sets out plainly what the Bible teaches: that Jesus Christ is truly God, of the same being as the Father, and that He became truly man for our salvation.
+The Nicene Creed takes its name from Nicaea (in modern Turkey), where a council of church leaders from many lands met in A.D. 325 and drew up its first form. A later council, at Constantinople (now Istanbul), enlarged it in A.D. 381. Both councils met because a dangerous false teaching was spreading: that the Son of God was a created being, less than God. Such a Christ could not save us from our sins, for God Himself says, “beside me *there is* no saviour” (Isaiah 43:11). The Creed sets out plainly what the Bible teaches: that Jesus Christ is truly God, of the same being as the Father, and that He became truly man for our salvation.
 
 Like every creed (a short statement of belief, from the Latin *credo*, “I believe”), it is not part of the Bible. It is worth learning because it agrees with what the Bible teaches, and only so far as it does.
 
