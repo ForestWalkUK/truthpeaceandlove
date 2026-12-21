@@ -5,6 +5,16 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.27.0 (21st December, A.D. 2026) - Subtitles larger than the text on phones; drop capital option
+---------------------------------------------------------------------------------------------------------
+Fixed: on phones the subtitle (deck) under a page's hashtag title was slightly SMALLER than the reading text
+  (about 20.8px against 21.5px), so it looked like a stray line of the text. It is now never less than 1.2 times
+  the reading text, and it grows with the reader's text-size buttons. At the normal text size on wide screens it
+  is unchanged (2rem).
+New: a section or door page can set "dropcap: true" in its front matter to give its opening paragraph the TPL Drop
+  cap and small-capital first line, as articles have. Section opening pages without it (such as /bible/) are
+  unchanged. First used on #neverthought.
+
 Version 7.26.0 (21st December, A.D. 2026) - Section pages with their own text
 -----------------------------------------------------------------------------
 New: a section or door page can set "empty_note: false" in its front matter, so that the line "This part of the

@@ -5,6 +5,7 @@ tag: neverthought
 deck: I have never given much thought to God.
 permalink: /never-thought/
 empty_note: false
+dropcap: true
 date: 2026-12-21
 ---
 
