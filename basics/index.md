@@ -6,7 +6,6 @@ deck: "Where to begin: what Christians have taught newcomers for centuries."
 permalink: /basics/
 empty_note: false
 list_pages: false
-verseclick: false
 date: 2026-12-21
 ---
 
@@ -45,6 +44,6 @@ The Bible is a large book, and it can be hard to know where to start. Here are s
 
 This is not a complete list: it is a small selection, to help you make a start. There is much more in the Bible than any list can hold.
 
-For now, these passages open on another website, Blue Letter Bible, in a new tab, and I am sorry to send you away from this site to read them. I have asked for permission to show the whole of the King James Bible (the Authorised Version, the English translation I quote on this site) here, and I hope, God willing, to do so in future.
+For now, these passages open on another website, in a new tab, and I am sorry to send you away from this site to read them. I have asked for permission to show the whole of the King James Bible (the Authorised Version, the English translation I quote on this site) here, and I hope, God willing, to do so in future.
 
 {% include passage-list.html %}

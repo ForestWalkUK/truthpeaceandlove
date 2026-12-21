@@ -2,10 +2,12 @@
 # Each group becomes one closed section in the TPL Accordion Style; groups and passages show in the order given here.
 # Group:   id (the section's web address anchor, lower case with hyphens), title, intro (optional, before the list),
 #          note (optional, after the list; may hold a link), passages.
-# Passage: title, ref (shown in brackets), code (Blue Letter Bible book code, listed in CLAUDE.md), ch and v (the
+# Passage: title, ref (shown in brackets; write a range that crosses into another chapter with "to", as in
+#          "Genesis 6:5 to 9:17", because VerseClick misreads "Genesis 6:5-9:17" as Genesis 6:5-9), code (Blue Letter Bible book code, listed in CLAUDE.md), ch and v (the
 #          chapter and verse the link opens at: a range links to its first verse), line (one plain sentence).
 #          Or, for a heading with several passages (as in "The good news explained (1)"): title, refs (a list, each
-#          with ref, code, ch and v; each is linked in turn), and line (optional).
+#          with ref, code, ch and v; only ref is used, shown as plain text so that VerseClick, or references.js on
+#          touch screens, makes the link), and line (optional).
 # All text is site text: curly quotes and apostrophes, British English, LORD typed plainly.
 
 - id: in-the-beginning
@@ -30,7 +32,7 @@
       v: 1
       line: "The first murder, and God’s warning to Cain before it."
     - title: "The Flood"
-      ref: "Genesis 6:5-9:17"
+      ref: "Genesis 6:5 to 9:17"
       code: gen
       ch: 6
       v: 5
@@ -64,7 +66,7 @@
       v: 4
       line: "People dying from snake bites are healed by looking at a serpent of brass lifted up on a pole. Jesus later spoke of it as a picture of Himself (John 3:14-15)."
     - title: "The suffering Servant"
-      ref: "Isaiah 52:13-53:12"
+      ref: "Isaiah 52:13 to 53:12"
       code: isa
       ch: 52
       v: 13
@@ -486,7 +488,7 @@
       v: 31
       line: "Christ will come again as Judge of all, and separate all people as a shepherd divides the sheep from the goats."
     - title: "A new heaven and a new earth"
-      ref: "Revelation 21:1-22:5"
+      ref: "Revelation 21:1 to 22:5"
       code: rev
       ch: 21
       v: 1

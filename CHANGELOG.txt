@@ -5,6 +5,17 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.28.2 (21st December, A.D. 2026) - Scripture pop-ups on #basics
+-------------------------------------------------------------------------
+Fixed: the Bible references on /basics/ had no VerseClick pop-ups. The page had VerseClick switched off
+  (verseclick: false), and the references under "The good news explained (2)" were ready-made links to Blue Letter
+  Bible, which VerseClick leaves alone. VerseClick is now on for that page and those references are plain text. On
+  touch screens references.js turns them into Blue Letter Bible links, as elsewhere on the site. The passage titles
+  still link to Blue Letter Bible.
+Fixed: three ranges that cross into another chapter are now written with "to" (Genesis 6:5 to 9:17, Isaiah 52:13 to
+  53:12, Revelation 21:1 to 22:5), because VerseClick misread the hyphenated form (Genesis 6:5-9:17 as Genesis 6:5-9).
+Changed: the note above the passage list no longer names Blue Letter Bible, as some references now open elsewhere.
+
 Version 7.28.1 (21st December, A.D. 2026) - Even hashtag sizes in section lists
 --------------------------------------------------------------------------------
 Fixed: in a list of a section's pages (the "More in #..." list at the foot of an article, and a section page's own
