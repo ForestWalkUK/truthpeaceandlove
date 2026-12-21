@@ -5,6 +5,13 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.26.0 (21st December, A.D. 2026) - Section pages with their own text
+-----------------------------------------------------------------------------
+New: a section or door page can set "empty_note: false" in its front matter, so that the line "This part of the
+  site is still being written" is not shown when the page has its own text but no pages or posts listed under it.
+  First used on the #neverthought page (/never-thought/), which now has its own text. Pages without the setting
+  (such as #weary) are unchanged.
+
 Version 7.25.1 (18th December, A.D. 2026) - Larger up button on phones
 ----------------------------------------------------------------------
 Fixed: on phones the round up button is now 56px, the same as on desktop (it was 50px, which felt small on a real
