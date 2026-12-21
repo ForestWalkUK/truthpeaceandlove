@@ -5,6 +5,26 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.28.0 (21st December, A.D. 2026) - The #basics section
+-----------------------------------------------------------------
+New: the #basics section (/basics/), in the menu after #blog: the Lord's Prayer, the Ten Commandments, the Gospels,
+  the two creeds, and some of the best-known Bible passages from Genesis to Revelation, in closed sections (TPL
+  Accordion Style) under fourteen headings, including a seven-step outline of the gospel ("The good news explained
+  (2)"), each step with several linked passages.
+New: pages for the Lord's Prayer (/basics/lordsprayer/, Matthew 6:9-13) and the Ten Commandments
+  (/basics/tencommandments/, Exodus 20:1-17), quoted from the Authorised Version one verse to a line with red verse
+  numbers (within Cambridge University Press's allowance for quotation), with words and phrases explained in a section the reader can open.
+New: the passage list is built from one data file, _data/passages.yml, by _includes/passage-list.html, so a passage
+  is added by adding one entry. Each passage links to Blue Letter Bible at its first verse; an entry with "refs:"
+  shows a heading followed by several linked passages.
+New: pages for the Apostles' Creed (/basics/apostlescreed/) and the Nicene Creed (/basics/nicenecreed/), in their
+  older wording, with words and phrases explained in a section the reader can open. A new style, .creed, sets a creed one clause to a line, with wrapped lines
+  indented and no red rule (a creed is not Scripture); each creed opens with the drop capital and small capitals of
+  the articles. On these pages the word lists, the Shorter Catechism links and the note on where the text comes
+  from are in sections the reader can open, so the Scripture or creed stands uncluttered.
+New: a section page can set "list_pages: false" in its front matter to leave out the automatic list of its pages,
+  where its own text links to them (first used on /basics/).
+
 Version 7.27.1 (21st December, A.D. 2026) - #thecut: short subtitle on phones
 -----------------------------------------------------------------------------
 Fixed: on phones the subtitle of #thecut was a six-line paragraph of instructions, which at the larger subtitle

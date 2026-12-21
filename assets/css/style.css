@@ -196,6 +196,17 @@ body{overflow-x:clip}
 /* Text */
 blockquote{margin:1.5em 0;padding:.1em 0 .1em 1.15em;border-left:4px solid var(--rubric)}
 blockquote p:last-child{margin-bottom:0}
+/* Creeds (7.28.0): one clause to a line, wrapped lines indented under the first; no red rule, since a creed is not Scripture. The first paragraph has class "opener", so it gets the TPL Drop cap, here always in its float form (initial-letter would not reach the next clause, which is a block of its own; the doubled .opener raises the rule above the TPL Drop cap rules); its first two clauses are not indented. */
+.creed{margin:1.5em 0}
+.creed p{margin:0 0 1em}
+.creed span{display:block;padding-left:1.2em;text-indent:-1.2em}
+.prose .creed p.opener.opener::first-letter{float:left;-webkit-initial-letter:normal;initial-letter:normal;font-size:3.388em;line-height:.86;margin:.031em .08em 0 0}
+.prose .creed p.opener.opener.drop-word::first-letter{margin-right:.16em}
+@supports (initial-letter:3) or (-webkit-initial-letter:3){.prose .creed p.opener.opener::first-letter{float:left;-webkit-initial-letter:normal;initial-letter:normal;font-size:3.388em;line-height:.86;margin:.031em .08em 0 0}.prose .creed p.opener.opener.drop-word::first-letter{margin-right:.16em}}
+.creed p.opener>span:nth-child(-n+2){padding-left:0;text-indent:0}
+/* Bible passage lists on /basics/ (7.28.0), and the word lists in #basics explainer boxes, spaced like paragraphs. */
+ul.passages li{margin-bottom:.6em}
+ul.wordlist li{margin-bottom:.9em}
 hr{border:0;border-top:2px solid var(--ink);margin:2.5em 0}
 .footnotes{font-size:.9em;color:var(--muted)}
 .footnotes a{color:var(--muted)}

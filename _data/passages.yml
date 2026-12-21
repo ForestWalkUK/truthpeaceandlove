@@ -1,0 +1,493 @@
+# Bible passages listed on /basics/ (_includes/passage-list.html), since 7.28.0.
+# Each group becomes one closed section in the TPL Accordion Style; groups and passages show in the order given here.
+# Group:   id (the section's web address anchor, lower case with hyphens), title, intro (optional, before the list),
+#          note (optional, after the list; may hold a link), passages.
+# Passage: title, ref (shown in brackets), code (Blue Letter Bible book code, listed in CLAUDE.md), ch and v (the
+#          chapter and verse the link opens at: a range links to its first verse), line (one plain sentence).
+#          Or, for a heading with several passages (as in "The good news explained (1)"): title, refs (a list, each
+#          with ref, code, ch and v; each is linked in turn), and line (optional).
+# All text is site text: curly quotes and apostrophes, British English, LORD typed plainly.
+
+- id: in-the-beginning
+  title: "In the beginning"
+  passages:
+    - title: "Creation"
+      ref: "Genesis 1-2"
+      code: gen
+      ch: 1
+      v: 1
+      line: "How God made the heavens and the earth in six days, and the first man and woman."
+    - title: "The Fall"
+      ref: "Genesis 3"
+      code: gen
+      ch: 3
+      v: 1
+      line: "How sin and death came into the world, and God’s first promise of One who would undo the harm."
+    - title: "Cain and Abel"
+      ref: "Genesis 4:1-16"
+      code: gen
+      ch: 4
+      v: 1
+      line: "The first murder, and God’s warning to Cain before it."
+    - title: "The Flood"
+      ref: "Genesis 6:5-9:17"
+      code: gen
+      ch: 6
+      v: 5
+      line: "God’s judgement on a violent world, and the ark that saved Noah and his family."
+    - title: "The tower of Babel"
+      ref: "Genesis 11:1-9"
+      code: gen
+      ch: 11
+      v: 1
+      line: "The whole earth has one language, until men set out to make a name for themselves; God confuses their speech and scatters them, and so begin the many languages of the world."
+
+- id: gods-promises
+  title: "God’s promises"
+  passages:
+    - title: "God’s promise to Abraham"
+      ref: "Genesis 12:1-3"
+      code: gen
+      ch: 12
+      v: 1
+      line: "God calls Abraham from his home and promises that in him all the families of the earth will be blessed."
+    - title: "Abraham offers Isaac"
+      ref: "Genesis 22:1-19"
+      code: gen
+      ch: 22
+      v: 1
+      line: "Abraham is told to offer up his only son, and God provides a ram in his place."
+    - title: "The serpent of brass"
+      ref: "Numbers 21:4-9"
+      code: num
+      ch: 21
+      v: 4
+      line: "People dying from snake bites are healed by looking at a serpent of brass lifted up on a pole. Jesus later spoke of it as a picture of Himself (John 3:14-15)."
+    - title: "The suffering Servant"
+      ref: "Isaiah 52:13-53:12"
+      code: isa
+      ch: 52
+      v: 13
+      line: "Written about seven hundred years before Christ: One who would be wounded for the sins of others."
+    - title: "The new covenant"
+      ref: "Jeremiah 31:31-34"
+      code: jer
+      ch: 31
+      v: 31
+      line: "God promises a new covenant (a solemn agreement, on terms He sets): He will write His law in people’s hearts, and remember their sin no more."
+    - title: "The valley of dry bones"
+      ref: "Ezekiel 37:1-14"
+      code: eze
+      ch: 37
+      v: 1
+      line: "The prophet Ezekiel (one who brought God’s word to the people) sees a valley of dry bones come to life at God’s word."
+    - title: "The ruler from Bethlehem"
+      ref: "Micah 5:2"
+      code: mic
+      ch: 5
+      v: 2
+      line: "The town where the promised King would be born, named some seven hundred years before His birth."
+
+- id: god-rescues-his-people
+  title: "God rescues His people"
+  passages:
+    - title: "The burning bush"
+      ref: "Exodus 3"
+      code: exo
+      ch: 3
+      v: 1
+      line: "God speaks to Moses from a bush that burns but is not burnt up, and sends him to bring the nation of Israel out of slavery in Egypt."
+    - title: "The Passover"
+      ref: "Exodus 12"
+      code: exo
+      ch: 12
+      v: 1
+      line: "The blood of a lamb on the doorposts, and the night God passed over the homes it marked."
+    - title: "The crossing of the Red Sea"
+      ref: "Exodus 14"
+      code: exo
+      ch: 14
+      v: 1
+      line: "God opens a way through the sea for Israel, and the army of Egypt is drowned behind them."
+    - title: "The walls of Jericho"
+      ref: "Joshua 6"
+      code: jos
+      ch: 6
+      v: 1
+      line: "A city’s walls fall at God’s word, and Rahab, who had trusted Him, is spared with her family."
+    - title: "Daniel in the lions’ den"
+      ref: "Daniel 6"
+      code: dan
+      ch: 6
+      v: 1
+      line: "Daniel goes on praying to God though the law forbids it, and God shuts the lions’ mouths."
+  note: "The greatest rescue of all is God’s rescue of sinners through His Son: see <a href=\"#jesus-death-burial-resurrection\">Jesus’ death, burial and resurrection</a>, below."
+
+- id: men-and-women-of-faith
+  title: "Men and women of faith"
+  intro: "Their faith was trust in God and in His promises, often when everything around them seemed to say otherwise."
+  passages:
+    - title: "Joseph"
+      ref: "Genesis 37; 39-45"
+      code: gen
+      ch: 37
+      v: 1
+      line: "Sold as a slave by his brothers, raised to rule in Egypt, and used by God to save many lives."
+    - title: "Ruth"
+      ref: "Ruth 1-4"
+      code: rth
+      ch: 1
+      v: 1
+      line: "A young widow from another nation, who trusted the God of Israel and became the great-grandmother of King David."
+    - title: "David and Goliath"
+      ref: "1 Samuel 17"
+      code: 1sa
+      ch: 17
+      v: 1
+      line: "A shepherd boy faces a giant, trusting not in sword or spear but in the LORD."
+    - title: "The LORD is my shepherd"
+      ref: "Psalm 23"
+      code: psa
+      ch: 23
+      v: 1
+      line: "David’s song of trust in God’s care, in life and through the valley of the shadow of death."
+    - title: "Elijah on Mount Carmel"
+      ref: "1 Kings 18"
+      code: 1ki
+      ch: 18
+      v: 1
+      line: "One prophet of the LORD (a man who brought God’s word to the people) against four hundred and fifty prophets of Baal, a god of the nations around Israel: who will answer by fire?"
+
+- id: sin-and-turning-back-to-god
+  title: "Sin and turning back to God"
+  passages:
+    - title: "Isaiah sees the LORD"
+      ref: "Isaiah 6"
+      code: isa
+      ch: 6
+      v: 1
+      line: "The prophet Isaiah (one who brought God’s word to the people) sees God’s holiness, cries out at his own sin, and is cleansed."
+    - title: "David’s sin"
+      ref: "2 Samuel 11-12"
+      code: 2sa
+      ch: 11
+      v: 1
+      line: "King David takes another man’s wife and has him killed; then the prophet Nathan confronts him."
+    - title: "David’s prayer for mercy"
+      ref: "Psalm 51"
+      code: psa
+      ch: 51
+      v: 1
+      line: "The prayer David wrote afterwards, asking God to wash him from his sin and give him a clean heart."
+    - title: "Jonah"
+      ref: "Jonah 1-4"
+      code: jon
+      ch: 1
+      v: 1
+      line: "A prophet runs away from God, and a whole city turns from its sin when he at last brings God’s warning."
+    - title: "Saul’s conversion"
+      ref: "Acts 9:1-22"
+      code: act
+      ch: 9
+      v: 1
+      line: "A man hunting down the followers of Jesus meets the risen Lord on the road to Damascus, and becomes the apostle Paul, one of the men Christ sent out to carry His message."
+
+- id: the-life-of-jesus
+  title: "The life of Jesus"
+  passages:
+    - title: "The Word made flesh"
+      ref: "John 1:1-18"
+      code: jhn
+      ch: 1
+      v: 1
+      line: "Who Jesus is: the Word who was with God and was God, come in human flesh."
+    - title: "The birth of Jesus"
+      ref: "Luke 2:1-20"
+      code: luk
+      ch: 2
+      v: 1
+      line: "Born in Bethlehem and laid in a manger, while angels bring the news to shepherds."
+    - title: "The Sermon on the Mount"
+      ref: "Matthew 5-7"
+      code: mat
+      ch: 5
+      v: 1
+      line: "The best known of Jesus’ teaching, including the Lord’s Prayer."
+    - title: "“Ye must be born again”"
+      ref: "John 3:1-21"
+      code: jhn
+      ch: 3
+      v: 1
+      line: "Jesus tells Nicodemus, a religious leader, that no one can see the kingdom of God without a new birth from God."
+    - title: "The woman at the well"
+      ref: "John 4:1-42"
+      code: jhn
+      ch: 4
+      v: 1
+      line: "Jesus offers living water to a woman of Samaria, and tells her that He is the Christ, the King God had promised."
+
+- id: miracles-of-jesus
+  title: "Miracles of Jesus"
+  passages:
+    - title: "The storm stilled"
+      ref: "Mark 4:35-41"
+      code: mar
+      ch: 4
+      v: 35
+      line: "Jesus speaks, and the wind and the sea obey Him."
+    - title: "The five thousand fed"
+      ref: "John 6:1-14"
+      code: jhn
+      ch: 6
+      v: 1
+      line: "Five loaves and two fishes feed a great crowd, with twelve baskets left over."
+    - title: "The man born blind"
+      ref: "John 9"
+      code: jhn
+      ch: 9
+      v: 1
+      line: "Jesus gives sight to a man blind from birth, who will not deny what Jesus has done for him."
+    - title: "Lazarus raised"
+      ref: "John 11"
+      code: jhn
+      ch: 11
+      v: 1
+      line: "Jesus calls His friend Lazarus out of the tomb after four days: “I am the resurrection, and the life”."
+
+- id: parables-of-jesus
+  title: "Parables of Jesus"
+  intro: "A parable is a story Jesus told from everyday life to teach a truth about God and His kingdom."
+  passages:
+    - title: "The sower"
+      ref: "Matthew 13:1-23"
+      code: mat
+      ch: 13
+      v: 1
+      line: "Seed falling on four kinds of ground: four ways of hearing God’s word."
+    - title: "The good Samaritan"
+      ref: "Luke 10:25-37"
+      code: luk
+      ch: 10
+      v: 25
+      line: "Who is my neighbour? A man from a despised people shows mercy where two religious men passed by."
+    - title: "The lost son"
+      ref: "Luke 15:11-32"
+      code: luk
+      ch: 15
+      v: 11
+      line: "A son wastes everything and comes home, and his father runs to meet him."
+    - title: "The guests at the wedding feast"
+      ref: "Luke 14:7-11"
+      code: luk
+      ch: 14
+      v: 7
+      line: "Jesus sees guests choosing the best seats at a wedding feast, and teaches that those who exalt themselves will be humbled, and those who humble themselves will be exalted."
+
+- id: jesus-death-burial-resurrection
+  title: "Jesus’ death, burial and resurrection"
+  passages:
+    - title: "The last supper"
+      ref: "Matthew 26:17-30"
+      code: mat
+      ch: 26
+      v: 17
+      line: "On the night He was betrayed, Jesus gives His closest followers bread and wine as signs of His body and blood."
+    - title: "The crucifixion and burial"
+      ref: "John 19"
+      code: jhn
+      ch: 19
+      v: 1
+      line: "Jesus is condemned and crucified, and cries, “It is finished”; then He is laid in a tomb."
+    - title: "The resurrection"
+      ref: "Luke 24"
+      code: luk
+      ch: 24
+      v: 1
+      line: "The empty tomb, and the risen Lord with His followers."
+    - title: "The good news in a few words"
+      ref: "1 Corinthians 15:1-8"
+      code: 1co
+      ch: 15
+      v: 1
+      line: "Christ died for our sins, was buried, and rose again the third day, and was seen by more than five hundred people at once."
+    - title: "The Great Commission"
+      ref: "Matthew 28:16-20"
+      code: mat
+      ch: 28
+      v: 16
+      line: "The risen Lord sends His followers to teach all nations."
+
+- id: the-church-begins
+  title: "The church begins"
+  passages:
+    - title: "The ascension and Pentecost"
+      ref: "Acts 1-2"
+      code: act
+      ch: 1
+      v: 1
+      line: "Jesus returns to heaven; ten days later, at the Jewish feast of Pentecost, the Holy Spirit is poured out, and three thousand people believe in one day."
+    - title: "Paul at Athens"
+      ref: "Acts 17:16-34"
+      code: act
+      ch: 17
+      v: 16
+      line: "Paul tells the thinkers of Athens about the God who made the world, and calls them to turn from their sin to Him."
+
+- id: the-good-news-explained-1
+  title: "The good news explained (1)"
+  passages:
+    - title: "The good news in a few words"
+      ref: "1 Corinthians 15:1-8"
+      code: 1co
+      ch: 15
+      v: 1
+      line: "Christ died for our sins, was buried, and rose again the third day, according to the Scriptures, and was seen by many witnesses."
+
+- id: the-good-news-explained-2
+  title: "The good news explained (2)"
+  passages:
+    - title: "1. God is Creator"
+      refs:
+        - ref: "Genesis 1:1"
+          code: gen
+          ch: 1
+          v: 1
+        - ref: "Psalm 19:1"
+          code: psa
+          ch: 19
+          v: 1
+        - ref: "Psalm 33:6"
+          code: psa
+          ch: 33
+          v: 6
+    - title: "2. God is holy"
+      refs:
+        - ref: "Isaiah 46:5"
+          code: isa
+          ch: 46
+          v: 5
+        - ref: "1 John 1:5"
+          code: 1jo
+          ch: 1
+          v: 5
+        - ref: "Isaiah 6:5"
+          code: isa
+          ch: 6
+          v: 5
+    - title: "3. God is triune"
+      refs:
+        - ref: "1 John 5:7"
+          code: 1jo
+          ch: 5
+          v: 7
+        - ref: "Matthew 28:19"
+          code: mat
+          ch: 28
+          v: 19
+      line: "One God in three Persons: the Father, the Son and the Holy Ghost (the Holy Spirit)."
+    - title: "4. Man created good"
+      refs:
+        - ref: "Genesis 1:27"
+          code: gen
+          ch: 1
+          v: 27
+        - ref: "Ecclesiastes 7:29"
+          code: ecc
+          ch: 7
+          v: 29
+        - ref: "Genesis 1:31"
+          code: gen
+          ch: 1
+          v: 31
+    - title: "5. Man a fallen rebel"
+      refs:
+        - ref: "Genesis 8:21"
+          code: gen
+          ch: 8
+          v: 21
+        - ref: "Jeremiah 17:9"
+          code: jer
+          ch: 17
+          v: 9
+        - ref: "Romans 3:10"
+          code: rom
+          ch: 3
+          v: 10
+        - ref: "Job 15:16"
+          code: job
+          ch: 15
+          v: 16
+    - title: "6. Man to be judged"
+      refs:
+        - ref: "Hebrews 9:27"
+          code: heb
+          ch: 9
+          v: 27
+        - ref: "Revelation 20:11-12"
+          code: rev
+          ch: 20
+          v: 11
+    - title: "7. Christ the Saviour"
+      refs:
+        - ref: "John 3:16"
+          code: jhn
+          ch: 3
+          v: 16
+        - ref: "1 John 1:7"
+          code: 1jo
+          ch: 1
+          v: 7
+        - ref: "Luke 24:45-47"
+          code: luk
+          ch: 24
+          v: 45
+
+- id: the-good-news-explained-3
+  title: "The good news explained (3)"
+  passages:
+    - title: "Put right with God through faith"
+      ref: "Romans 3:19-28"
+      code: rom
+      ch: 3
+      v: 19
+      line: "No one can be put right with God by keeping His law; we are put right freely, by His grace, through faith in Christ."
+    - title: "Peace with God"
+      ref: "Romans 5:1-11"
+      code: rom
+      ch: 5
+      v: 1
+      line: "Christ died for us while we were still sinners."
+    - title: "Saved by grace"
+      ref: "Ephesians 2:1-10"
+      code: eph
+      ch: 2
+      v: 1
+      line: "Dead in sin and made alive by God: saved by grace (His undeserved kindness), through faith, not by our own works."
+    - title: "Love"
+      ref: "1 Corinthians 13"
+      code: 1co
+      ch: 13
+      v: 1
+      line: "What love is, and why without it nothing else counts. (The Authorised Version says “charity”, meaning love.)"
+    - title: "The resurrection of the dead"
+      ref: "1 Corinthians 15:12-58"
+      code: 1co
+      ch: 15
+      v: 12
+      line: "Because Christ rose, all who belong to Him will rise too, and death will be swallowed up in victory."
+
+- id: all-things-made-new
+  title: "All things made new"
+  passages:
+    - title: "The Day of Judgement"
+      ref: "Matthew 25:31-46"
+      code: mat
+      ch: 25
+      v: 31
+      line: "Christ will come again as Judge of all, and separate all people as a shepherd divides the sheep from the goats."
+    - title: "A new heaven and a new earth"
+      ref: "Revelation 21:1-22:5"
+      code: rev
+      ch: 21
+      v: 1
+      line: "God will wipe away all tears from the eyes of all who belong to Him; there will be no more death, no more sorrow, and no more pain."

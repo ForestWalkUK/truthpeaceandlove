@@ -33,6 +33,9 @@ menu:
   - tag: blog
     name: Blog
     url: /blog/
+  - tag: basics
+    name: The basics
+    url: /basics/
   - tag: whatsnew
     name: What’s new
     url: /
