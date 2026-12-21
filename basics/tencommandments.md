@@ -8,6 +8,9 @@ order: 2
 permalink: /basics/tencommandments/
 hash_heads: false
 changes:
+  - version: "1.1"
+    date: 2026-12-21
+    note: "The heading above the commandments now reads “The Ten Commandments”."
   - version: "1.0"
     date: 2026-12-21
     note: "First published."
@@ -17,7 +20,7 @@ In the Bible we read that after God had brought the nation of Israel out of slav
 
 The Lord Jesus summed them up in two great commandments: to love God with all our heart, soul and mind, and to love our neighbour as ourselves (Matthew 22:37-40).
 
-## The commandments
+## The Ten Commandments
 
 <blockquote>
 <p class="gv"><span class="vn">1</span> And God spake all these words, saying,</p>
