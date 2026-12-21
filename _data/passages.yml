@@ -3,8 +3,10 @@
 # Group:   id (the section's web address anchor, lower case with hyphens), title, intro (optional, before the list),
 #          note (optional, after the list; may hold a link), passages.
 # Passage: title, ref (shown in brackets; write a range that crosses into another chapter with "to", as in
-#          "Genesis 6:5 to 9:17", because VerseClick misreads "Genesis 6:5-9:17" as Genesis 6:5-9), code (Blue Letter Bible book code, listed in CLAUDE.md), ch and v (the
-#          chapter and verse the link opens at: a range links to its first verse), line (one plain sentence).
+#          "Genesis 6:5 to 9:17", because VerseClick misreads "Genesis 6:5-9:17" as Genesis 6:5-9; always give verses, as in
+#          "Genesis 3:1-24", because VerseClick ignores a whole chapter such as "Genesis 3"), code, ch and v (book
+#          code, chapter and first verse: not used since 7.28.3, kept for links to the Authorised Version on this
+#          site, if it is hosted here in future), line (one plain sentence).
 #          Or, for a heading with several passages (as in "The good news explained (1)"): title, refs (a list, each
 #          with ref, code, ch and v; only ref is used, shown as plain text so that VerseClick, or references.js on
 #          touch screens, makes the link), and line (optional).
@@ -14,13 +16,13 @@
   title: "In the beginning"
   passages:
     - title: "Creation"
-      ref: "Genesis 1-2"
+      ref: "Genesis 1:1 to 2:25"
       code: gen
       ch: 1
       v: 1
       line: "How God made the heavens and the earth in six days, and the first man and woman."
     - title: "The Fall"
-      ref: "Genesis 3"
+      ref: "Genesis 3:1-24"
       code: gen
       ch: 3
       v: 1
@@ -94,31 +96,31 @@
   title: "God rescues His people"
   passages:
     - title: "The burning bush"
-      ref: "Exodus 3"
+      ref: "Exodus 3:1-22"
       code: exo
       ch: 3
       v: 1
       line: "God speaks to Moses from a bush that burns but is not burnt up, and sends him to bring the nation of Israel out of slavery in Egypt."
     - title: "The Passover"
-      ref: "Exodus 12"
+      ref: "Exodus 12:1-51"
       code: exo
       ch: 12
       v: 1
       line: "The blood of a lamb on the doorposts, and the night God passed over the homes it marked."
     - title: "The crossing of the Red Sea"
-      ref: "Exodus 14"
+      ref: "Exodus 14:1-31"
       code: exo
       ch: 14
       v: 1
       line: "God opens a way through the sea for Israel, and the army of Egypt is drowned behind them."
     - title: "The walls of Jericho"
-      ref: "Joshua 6"
+      ref: "Joshua 6:1-27"
       code: jos
       ch: 6
       v: 1
       line: "A city’s walls fall at God’s word, and Rahab, who had trusted Him, is spared with her family."
     - title: "Daniel in the lions’ den"
-      ref: "Daniel 6"
+      ref: "Daniel 6:1-28"
       code: dan
       ch: 6
       v: 1
@@ -130,31 +132,31 @@
   intro: "Their faith was trust in God and in His promises, often when everything around them seemed to say otherwise."
   passages:
     - title: "Joseph"
-      ref: "Genesis 37; 39-45"
+      ref: "Genesis 37:1-36; 39:1 to 45:28"
       code: gen
       ch: 37
       v: 1
       line: "Sold as a slave by his brothers, raised to rule in Egypt, and used by God to save many lives."
     - title: "Ruth"
-      ref: "Ruth 1-4"
+      ref: "Ruth 1:1 to 4:22"
       code: rth
       ch: 1
       v: 1
       line: "A young widow from another nation, who trusted the God of Israel and became the great-grandmother of King David."
     - title: "David and Goliath"
-      ref: "1 Samuel 17"
+      ref: "1 Samuel 17:1-58"
       code: 1sa
       ch: 17
       v: 1
       line: "A shepherd boy faces a giant, trusting not in sword or spear but in the LORD."
     - title: "The LORD is my shepherd"
-      ref: "Psalm 23"
+      ref: "Psalm 23:1-6"
       code: psa
       ch: 23
       v: 1
       line: "David’s song of trust in God’s care, in life and through the valley of the shadow of death."
     - title: "Elijah on Mount Carmel"
-      ref: "1 Kings 18"
+      ref: "1 Kings 18:1-46"
       code: 1ki
       ch: 18
       v: 1
@@ -164,25 +166,25 @@
   title: "Sin and turning back to God"
   passages:
     - title: "Isaiah sees the LORD"
-      ref: "Isaiah 6"
+      ref: "Isaiah 6:1-13"
       code: isa
       ch: 6
       v: 1
       line: "The prophet Isaiah (one who brought God’s word to the people) sees God’s holiness, cries out at his own sin, and is cleansed."
     - title: "David’s sin"
-      ref: "2 Samuel 11-12"
+      ref: "2 Samuel 11:1 to 12:31"
       code: 2sa
       ch: 11
       v: 1
       line: "King David takes another man’s wife and has him killed; then the prophet Nathan confronts him."
     - title: "David’s prayer for mercy"
-      ref: "Psalm 51"
+      ref: "Psalm 51:1-19"
       code: psa
       ch: 51
       v: 1
       line: "The prayer David wrote afterwards, asking God to wash him from his sin and give him a clean heart."
     - title: "Jonah"
-      ref: "Jonah 1-4"
+      ref: "Jonah 1:1 to 4:11"
       code: jon
       ch: 1
       v: 1
@@ -210,7 +212,7 @@
       v: 1
       line: "Born in Bethlehem and laid in a manger, while angels bring the news to shepherds."
     - title: "The Sermon on the Mount"
-      ref: "Matthew 5-7"
+      ref: "Matthew 5:1 to 7:29"
       code: mat
       ch: 5
       v: 1
@@ -244,13 +246,13 @@
       v: 1
       line: "Five loaves and two fishes feed a great crowd, with twelve baskets left over."
     - title: "The man born blind"
-      ref: "John 9"
+      ref: "John 9:1-41"
       code: jhn
       ch: 9
       v: 1
       line: "Jesus gives sight to a man blind from birth, who will not deny what Jesus has done for him."
     - title: "Lazarus raised"
-      ref: "John 11"
+      ref: "John 11:1-57"
       code: jhn
       ch: 11
       v: 1
@@ -295,13 +297,13 @@
       v: 17
       line: "On the night He was betrayed, Jesus gives His closest followers bread and wine as signs of His body and blood."
     - title: "The crucifixion and burial"
-      ref: "John 19"
+      ref: "John 19:1-42"
       code: jhn
       ch: 19
       v: 1
       line: "Jesus is condemned and crucified, and cries, “It is finished”; then He is laid in a tomb."
     - title: "The resurrection"
-      ref: "Luke 24"
+      ref: "Luke 24:1-53"
       code: luk
       ch: 24
       v: 1
@@ -323,7 +325,7 @@
   title: "The church begins"
   passages:
     - title: "The ascension and Pentecost"
-      ref: "Acts 1-2"
+      ref: "Acts 1:1 to 2:47"
       code: act
       ch: 1
       v: 1
@@ -466,7 +468,7 @@
       v: 1
       line: "Dead in sin and made alive by God: saved by grace (His undeserved kindness), through faith, not by our own works."
     - title: "Love"
-      ref: "1 Corinthians 13"
+      ref: "1 Corinthians 13:1-13"
       code: 1co
       ch: 13
       v: 1

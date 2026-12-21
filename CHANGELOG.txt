@@ -5,6 +5,13 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.28.3 (21st December, A.D. 2026) - #basics passages use VerseClick only
+--------------------------------------------------------------------------------
+Changed: the passage titles on /basics/ are no longer links to Blue Letter Bible. Each title is now in bold, and the
+  reference beside it is the link, made by VerseClick (or by references.js on touch screens).
+Changed: the 23 references that gave whole chapters now give verses (Genesis 3 is now Genesis 3:1-24), because
+  VerseClick ignores a reference without a verse. The passages themselves are the same.
+
 Version 7.28.2 (21st December, A.D. 2026) - Scripture pop-ups on #basics
 -------------------------------------------------------------------------
 Fixed: the Bible references on /basics/ had no VerseClick pop-ups. The page had VerseClick switched off
