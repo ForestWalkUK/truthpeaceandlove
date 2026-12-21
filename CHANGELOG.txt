@@ -5,6 +5,13 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.28.1 (21st December, A.D. 2026) - Even hashtag sizes in section lists
+--------------------------------------------------------------------------------
+Fixed: in a list of a section's pages (the "More in #..." list at the foot of an article, and a section page's own
+  list), a tag over 14 characters was set smaller than the rest, so the list looked uneven (seen in #basics, where
+  #tencommandments was smaller than #apostlescreed). Now, if any page in the section has a long tag, every tag in the
+  list uses the smaller size. Sections whose tags are all short are unchanged.
+
 Version 7.28.0 (21st December, A.D. 2026) - The #basics section
 -----------------------------------------------------------------
 New: the #basics section (/basics/), in the menu after #blog: the Lord's Prayer, the Ten Commandments, the Gospels,
