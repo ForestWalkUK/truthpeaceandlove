@@ -8,6 +8,9 @@ order: 1
 permalink: /basics/lordsprayer/
 hash_heads: false
 changes:
+  - version: "1.1"
+    date: 2026-12-21
+    note: "The heading above the prayer now reads “The Lord’s Prayer”."
   - version: "1.0"
     date: 2026-12-21
     note: "First published."
@@ -15,7 +18,7 @@ changes:
 
 In the Bible we read that one day, when Jesus had finished praying, one of His followers asked Him, “Lord, teach us to pray” (Luke 11:1). The prayer He gave them has been known ever since as the Lord’s Prayer. It is found in two of the Gospels, the four accounts of His life. The form below comes from His Sermon on the Mount, His best-known teaching, in the Gospel of Matthew; a shorter form is in the Gospel of Luke (Luke 11:2-4). Jesus gave it as a pattern for prayer: “After this manner therefore pray ye”.
 
-## The prayer
+## The Lord’s Prayer
 
 <blockquote>
 <p class="gv"><span class="vn">9</span> After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name.</p>
