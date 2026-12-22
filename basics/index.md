@@ -9,9 +9,11 @@ list_pages: false
 date: 2026-12-21
 ---
 
-If you are new to the Christian faith, where do you begin? For many centuries Christians have taught newcomers the same few things first: the Lord’s Prayer, the Ten Commandments and a short creed, and with them the accounts of the life of Jesus Christ. Children learned them by heart, and so did grown men and women coming to the faith for the first time. They are short enough to learn, yet they hold the heart of what the Bible teaches.
+If you are new to the Christian faith, where do you begin? For many centuries, children and newcomers to the faith have been taught three things first: the Lord’s Prayer, the Ten Commandments and the Apostles’ Creed (a short summary of what Christians believe). They are short, yet they sum up so much of what the Bible teaches.
 
-This page gathers them in one place, with a list of some of the best-known passages of the Bible, from its first book to its last.
+Over time, many Christians learned them by heart, often beginning with the two shortest, the Lord’s Prayer and the Apostles’ Creed. But please don’t feel that you must do so before you can begin. Simply read them, and take your time.
+
+This page gathers them in one place, together with the four Gospels (the accounts of the life of Jesus Christ) and a list of some of the best-known passages of the Bible, from its first book to its last.
 
 ## The Lord’s Prayer
 
@@ -21,22 +23,19 @@ When the first followers of Jesus asked Him to teach them to pray, He gave them 
 
 ## The Ten Commandments
 
-The Ten Commandments sum up God’s moral law: what He requires of every one of us. God spoke them aloud from Mount Sinai to the nation of Israel, after He had brought them out of slavery in Egypt, and wrote them on two tablets of stone.
+The Ten Commandments sum up God’s moral law: what He requires of every one of us, as the standard for how we live. God spoke them aloud from Mount Sinai to the nation of Israel, after He had brought them out of slavery in Egypt, and wrote them on two tablets of stone. We cannot be saved by keeping them, for we have all broken them; but they show us our sin, and our need of the Saviour, Jesus Christ (Romans 3:20-24).
 
 - [Read the Ten Commandments](/basics/tencommandments/), with some of their words and phrases explained
+
+## The Apostles’ Creed
+
+A creed (from the Latin *credo*, “I believe”) is a short statement of what Christians believe. A creed is not part of the Bible: it is worth knowing because it agrees with what the Bible teaches, and only so far as it does. The Apostles’ Creed has been used by Christians in many lands for many centuries.
+
+- [Read the Apostles’ Creed](/basics/apostlescreed/), with some of its words and phrases explained
 
 ## The Gospels
 
 The four Gospels, Matthew, Mark, Luke and John, are the accounts of the life of Jesus Christ: what He said and did, His death, and His rising from the dead. The word Gospel simply means good news. You can [read all four on this site](/gospels/). Mark’s is the shortest, and a good place to begin.
-
-## The creeds
-
-A creed (from the Latin *credo*, “I believe”) is a short statement of what Christians believe. A creed is not part of the Bible: it is worth learning because it agrees with what the Bible teaches, and only so far as it does. Two creeds have been used by Christians in many lands for many centuries:
-
-- [The Apostles’ Creed](/basics/apostlescreed/): the shorter of the two, and the one most often learned by heart
-- [The Nicene Creed](/basics/nicenecreed/): a fuller statement, first drawn up in the fourth century, setting out more fully who Jesus Christ is
-
-Christians have also drawn up longer summaries of the Bible’s teaching. One that has been widely used for centuries is the Westminster Shorter Catechism, a short summary of the Bible’s teaching in questions and answers, drawn up by ministers meeting in London in the 1640s. You can read it {% include wsc-link.html q="1" text="on the Reformed Standards website" %} (see also [my note on quotations and links](/quotations/)). I am sorry to send you away from this site to read it; in time I hope, God willing, to have it here too.
 
 ## Some of the best-known passages of the Bible
 
@@ -47,3 +46,5 @@ This is not a complete list: it is a small selection, to help you make a start. 
 For now, these passages open on another website, in a new tab, and I am sorry to send you away from this site to read them. I have asked for permission to show the whole of the King James Bible (the Authorised Version, the English translation I quote on this site) here, and I hope, God willing, to do so in future.
 
 {% include passage-list.html %}
+
+When you would like to go further, you will find more under [#deeper](/deeper/).

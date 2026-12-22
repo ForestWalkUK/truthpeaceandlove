@@ -5,6 +5,13 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.30.1 (22nd December, A.D. 2026) - #basics made simpler
+----------------------------------------------------------------
+Moved: the Nicene Creed page from /basics/nicenecreed/ to /deeper/nicenecreed/. The old address forwards to the new one.
+Moved: the paragraph on the Westminster Shorter Catechism from /basics/ to /deeper/.
+Changed: /basics/ has a plainer opening, which says that nothing need be learned by heart before beginning; "The creeds"
+  is now "The Apostles' Creed", placed before the Gospels; a closing line points to /deeper/.
+
 Version 7.30.0 (21st December, A.D. 2026) - Back to VerseClick for Scripture pop-ups
 ------------------------------------------------------------------------------------
 Changed: Bible references use VerseClick again on devices with a mouse, and links to Blue Letter Bible on touch

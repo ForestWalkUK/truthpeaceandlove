@@ -3,11 +3,14 @@ layout: article
 title: The Nicene Creed
 tag: nicenecreed
 deck: A fuller statement of the Christian faith, setting out who Jesus Christ is.
-section: basics
-order: 4
-permalink: /basics/nicenecreed/
+section: deeper
+order: 1
+permalink: /deeper/nicenecreed/
 hash_heads: false
 changes:
+  - version: "1.3"
+    date: 2026-12-22
+    note: "This page has moved from #basics to #deeper. Its text is unchanged."
   - version: "1.2"
     date: 2026-12-21
     note: "“Of the same being as the Father” is now “of one substance with the Father”, the Creed’s own words, and the word list explains them more fully: the Father and the Son are two distinct Persons, and yet, with the Holy Spirit, one God."

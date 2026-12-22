@@ -36,7 +36,7 @@ changes:
     date: 2026-11-06
     note: "First published."
 section: deeper
-order: 1
+order: 2
 date: 2026-11-06
 permalink: /deeper/sorrowandjoy/
 dropcap: false
