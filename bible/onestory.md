@@ -9,6 +9,9 @@ permalink: /bible/onestory/
 date: 2026-12-24
 hash_heads: false
 changes:
+  - version: "1.2"
+    date: 2026-12-24
+    note: "The Westminster Confession’s words on the Bible (chapter 1, section 5) now have a link, and ‘After He rose’ became ‘After He rose from the dead’."
   - version: "1.1"
     date: 2026-12-24
     note: "In the section you can open on Babylon the great, it is now clearer that this was the belief of the Protestant churches and nations, not only my own. After Romans 8:7, a sentence now says that it is God who shows us our own heart."
@@ -137,7 +140,7 @@ And of these closing promises God Himself says, “these words are true and fait
 
 ## Why it matters
 
-How could so many writers, over so many centuries, tell one story without losing the thread? The Bible’s own answer is that behind the many writers stands one Author, God Himself (2 Peter 1:21). The Westminster Confession, a summary of Bible teaching drawn up in the 1640s, counts this agreement of all the parts among the abundant evidence that the Bible is God’s word. But it says that we come to be fully sure only as God the Holy Spirit works in our hearts through the Bible itself (chapter 1, section 5).
+How could so many writers, over so many centuries, tell one story without losing the thread? The Bible’s own answer is that behind the many writers stands one Author, God Himself (2 Peter 1:21). The Westminster Confession, a summary of Bible teaching drawn up in the 1640s, counts this agreement of all the parts among the abundant evidence that the Bible is God’s word. But it says that we come to be fully sure only as God the Holy Spirit works in our hearts through the Bible itself ([chapter 1, section 5](https://reformedstandards.com/westminster/wcf?a=article-1-5); see also [my note on quotations and links](/quotations/)).
 
 And the story is not only about other people, long ago. It is a real-life story, and every one of us is in it:
 
