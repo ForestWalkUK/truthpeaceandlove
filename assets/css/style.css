@@ -149,6 +149,8 @@ body{overflow-x:clip}
 .planned{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem 2.5rem;padding:clamp(1rem,2.4vw,2rem) 0}
 .planned .list-tag{color:var(--planned)}
 .planned .list-line{color:var(--planned-line)}
+/* The line under an article's "More in #..." list, pointing to the planned articles (v7.32.0). */
+.more-all{margin:1.25rem 0 0;font-size:clamp(1.12rem,1.6vw,1.4rem);line-height:1.35}
 .planned-note{display:block;font-style:italic;color:var(--muted)}
 .list-title{flex:1 1 100%;font-weight:900;font-size:clamp(1.45rem,3vw,2.3rem);line-height:1.05;letter-spacing:-.035em}
 .prose .list-big{margin:1.5rem 0}

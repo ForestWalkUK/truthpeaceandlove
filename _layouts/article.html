@@ -14,5 +14,7 @@ layout: default
 <nav class="more" aria-labelledby="more-h">
 <p class="more-h" id="more-h">{% if others.size > 1 %}More in {% else %}Back to {% endif %}<a href="{{ sec.url | default: '/' | relative_url }}" aria-label="{{ sec.name | default: page.section }}"><span class="hash" aria-hidden="true">#</span>{{ page.section }}</a></p>
 {% if others.size > 1 %}{% include section-list.html section=page.section skip=page.url %}{% endif %}
+{% comment %} 7.32.0: where the section still has planned articles (_data/planned.yml), a line pointing to the list on its front page (id "more" in section.html). {% endcomment %}
+{% assign to_come = false %}{% for a in site.data.planned[page.section] %}{% assign live = others | where: "tag", a.tag %}{% if live.size == 0 %}{% assign to_come = true %}{% endif %}{% endfor %}{% if to_come %}<p class="more-all"><a href="{{ sec.url | default: '/' | relative_url }}#more">See all the articles in <span class="hash" aria-hidden="true">#</span>{{ page.section }}, including those planned</a></p>{% endif %}
 </nav>
 {% endif %}

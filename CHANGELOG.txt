@@ -5,6 +5,12 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.32.0 (24th December, A.D. 2026) - Articles point to the planned articles in their section
+---------------------------------------------------------------------------------------------------
+New: where a section has planned articles, its articles end with a line under the "More in #..." list, "See all the
+  articles in #..., including those planned", linking to the list on the section's front page
+  (_layouts/article.html, _layouts/section.html).
+
 Version 7.31.1 (24th December, A.D. 2026) - Planned articles fainter; long addresses wrap
 -----------------------------------------------------------------------------------------
 Changed: the titles and descriptions of articles still to come are fainter, in colours of their own (--planned and
