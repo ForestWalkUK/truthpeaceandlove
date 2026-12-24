@@ -5,5 +5,5 @@ With planned=true (section front pages), the articles still to come follow, from
 {% for p in items %}{% unless p.url == include.skip %}
 <li><a href="{{ p.url | relative_url }}"><span class="list-tag{% if p.title.size > 40 %} long{% endif %}">{{ p.title }}</span>{% if p.deck and p.deck != p.title %}<span class="list-line">{{ p.deck }}</span>{% endif %}</a></li>{% endunless %}{% endfor %}
 {% if include.planned %}{% for a in site.data.planned[include.section] %}{% assign live = items | where: "tag", a.tag %}{% if live.size == 0 %}
-<li><div class="planned"><span class="list-tag{% if a.title.size > 40 %} long{% endif %}">{{ a.title }}</span><span class="list-line">{{ a.line }}<span class="planned-note">(Planned article to come, Lord willing.)</span></span></div></li>{% endif %}{% endfor %}{% endif %}
+<li><div class="planned"><span class="list-tag{% if a.title.size > 40 %} long{% endif %}">{{ a.title }}</span><span class="list-line">{{ a.line }}<span class="planned-note">(Planned article.)</span></span></div></li>{% endif %}{% endfor %}{% endif %}
 </ul>

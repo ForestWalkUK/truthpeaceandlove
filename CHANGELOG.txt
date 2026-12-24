@@ -5,6 +5,13 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.31.1 (24th December, A.D. 2026) - Planned articles fainter; long addresses wrap
+-----------------------------------------------------------------------------------------
+Changed: the titles and descriptions of articles still to come are fainter, in colours of their own (--planned and
+  --planned-line in assets/css/style.css).
+Changed: the note after each of them is now "(Planned article.)" (_includes/section-list.html).
+Fixed: a long web address in the text no longer makes a page too wide on phones (/deeper/).
+
 Version 7.31.0 (24th December, A.D. 2026) - Article titles in title case; planned articles listed
 -------------------------------------------------------------------------------------------------
 Changed: an article inside a section shows its own title in title case ("The Ten Commandments") in place of a hashtag,
