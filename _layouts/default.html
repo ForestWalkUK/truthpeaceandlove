@@ -80,8 +80,9 @@ var all=document.querySelectorAll("a[href]");for(var k=0;k<all.length;k++)if(ext
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(ext(a)&&a.target!=="_blank"){a.target="_blank";a.rel="noopener noreferrer"}},true);})();
 /* TPL Accordion Style (v4.5; named in v6.0): sections written as <details class="part"> (or class="head") open by
    themselves when a link or web address points into them, all open for printing, and a page
-   with two or more gets #open all and #close all buttons above the first. Other pages are untouched. */
-(function(){var H=document.querySelectorAll("details.part,details.head");if(!H.length)return;
+   with two or more gets #open all and #close all buttons above the first. Since v7.33.1 a link to a TPL Explainer
+   with an id opens that box on any page. Other pages are untouched. */
+(function(){var H=document.querySelectorAll("details.part,details.head");if(!H.length&&!document.querySelector("details.explainer[id]"))return;
 function idOf(h){try{return decodeURIComponent(h)}catch(x){return h}}
 function openTo(id){var t=id&&document.getElementById(id);if(!t||!t.closest)return null;var d=t.closest("details");while(d){d.open=true;d=d.parentElement&&d.parentElement.closest("details")}return t}
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^='#']");if(a)openTo(idOf(a.getAttribute("href").slice(1)))},true);

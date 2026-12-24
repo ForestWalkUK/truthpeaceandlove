@@ -5,6 +5,11 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.33.1 (24th December, A.D. 2026) - Links to an explainer box open it
+-----------------------------------------------------------------------------
+Fixed: a link to an explainer box (for example /bible/#inspired) now opens the box as well as going to it. Before this,
+  it did so only on pages that also had accordion sections (_layouts/default.html).
+
 Version 7.33.0 (24th December, A.D. 2026) - The Ten Commandments numbered
 -------------------------------------------------------------------------
 New: on the Ten Commandments page (/basics/tencommandments/) the number of each commandment stands in a black circle on
