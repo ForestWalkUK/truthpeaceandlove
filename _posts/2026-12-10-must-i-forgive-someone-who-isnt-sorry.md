@@ -2,6 +2,9 @@
 title: "Must I Forgive Someone Who Isn’t Sorry?"
 sections: [weary, deeper]
 changes:
+  - version: "4.5"
+    date: 2026-12-24
+    note: "The note for anyone in danger now says that 999 is the number to call in Britain and Ireland."
   - version: "4.4"
     date: 2026-12-21
     note: "One Bible reference written out in full (1 Samuel 27:1), so that its verse can be opened."
@@ -113,7 +116,7 @@ Someone has wronged you, perhaps badly. Perhaps they have never said sorry, or w
 
 <div class="distress-note" markdown="1">
 
-If you are in danger now, or someone else is, please stop reading and call the emergency services: 999 in the UK, 911 in the US and Canada, 112 across Europe, or your own country’s emergency number.
+If you are in danger now, or someone else is, please stop reading and call the emergency services: 999 in Britain and Ireland, 911 in the US and Canada, 112 across Europe, or your own country’s emergency number.
 
 If you are not in immediate danger but are in despair, do not carry it alone today. Speak, in person, to someone you trust: a minister, a friend, or a family member. A page cannot see your face or answer a second question, and this one does not pretend to.
 

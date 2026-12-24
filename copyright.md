@@ -19,7 +19,7 @@ The last condition matters: these pages deal with the truths of God’s Word, an
 
 The Gospels on this site are from the Geneva Bible, in its 1599 edition. The words are the 1599 words; only the spelling has been brought up to date, working from an original-spelling text freely available from [eBible.org](https://ebible.org/) as a public domain work.
 
-Scripture quotations elsewhere are from the Authorised (King James) Version. Rights in the Authorised Version in the United Kingdom are vested in the Crown. Reproduced by permission of the Crown’s patentee, Cambridge University Press.
+Scripture quotations elsewhere are from the Authorised (King James) Version. Cambridge University Press asks for this notice, in its own words: “Scripture quotations from The Authorized (King James) Version. Rights in the Authorized Version in the United Kingdom are vested in the Crown. Reproduced by permission of the Crown’s patentee, Cambridge University Press.”
 
 ## Other quotations
 

@@ -1,6 +1,9 @@
 ---
 title: "Afraid of the Dark? Halloween and the Light of the World"
 changes:
+  - version: "1.32"
+    date: 2026-12-24
+    note: "RE:Online is now described simply as a guide to world religions for schoolteachers."
   - version: "1.31"
     date: 2026-12-20
     note: "In the section you can open on confessing to a priest, a repeated phrase removed from the sentence on turning to God. The call in “In brief” now says to follow Christ as your Lord from now on."
@@ -169,7 +172,7 @@ Some would say that cartoon ghosts and jokey witches simply make fun of evil. Bu
 
 ## What the night gets wrong
 
-First, it misrepresents. RE:Online, a guide to world religions for teachers in UK schools, says that at this time “Communicating with ancestors and departed loved ones is easy”.[^1] The “ghosts” of Halloween teach the same falsehood, for the Bible tells us that at death the soul goes at once to heaven or to hell (Luke 16:22-23; Luke 23:43).
+First, it misrepresents. RE:Online, a guide to world religions for schoolteachers, says that at this time “Communicating with ancestors and departed loved ones is easy”.[^1] The “ghosts” of Halloween teach the same falsehood, for the Bible tells us that at death the soul goes at once to heaven or to hell (Luke 16:22-23; Luke 23:43).
 
 The Bible records only one occasion when a departed soul appeared to someone consulting a medium: Samuel, to King Saul (1 Samuel 28). Commentators differ on whether it was Samuel himself or an evil spirit impersonating him, but either way Saul died for “asking *counsel* of *one that had* a familiar spirit” (1 Chronicles 10:13). Scripture warns again and again against such “familiar spirits” (Leviticus 19:31). They are not departed souls, but fallen angels, malevolent and intent on our eternal destruction, who mislead and lie to those who seek their counsel, for “Satan himself is transformed into an angel of light” (2 Corinthians 11:14).
 
