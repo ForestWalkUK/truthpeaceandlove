@@ -35,7 +35,7 @@
 {{ content | replace: "LORD’S", "<span class='lord'>L<span>ORD’S</span></span>" | replace: "LORD'S", "<span class='lord'>L<span>ORD'S</span></span>" | replace: "LORD", "<span class='lord'>L<span>ORD</span></span>" | replace: "KJV", "<span class='kjv'>KJV</span>" }}
 {% comment %} The AI note (v2.3). Wording: _data/ai_notes.yml. Which line: "ai_note" (defaults in _config.yml). {% endcomment %}
 {% assign ai_line = site.data.ai_notes[page.ai_note] %}{% if ai_line %}
-<p class="ai-note">{{ ai_line }} <a href="{{ '/how-this-site-is-written/' | relative_url }}">How this site is written</a>.</p>
+<p class="ai-note">{{ ai_line }} {% if page.ai_note == "gospels" %}<a href="{{ '/gospels/#about-this-text' | relative_url }}">About this text</a>{% else %}<a href="{{ '/how-this-site-is-written/' | relative_url }}">How this site is written</a>{% endif %}.</p>
 {% endif %}
 {% comment %} Back to #top (v7.8): on every page; a plain link to <body id="top">, so it works without JavaScript. {% endcomment %}
 <p class="to-top"><a href="#top">Back to <span class="hash">#</span>top</a></p>

@@ -5,6 +5,12 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.30.2 (24th December, A.D. 2026) - The Bible text named at the foot of the Gospel pages too
+----------------------------------------------------------------------------------------------------
+Changed: the note at the foot of each Gospel page names the Geneva Bible, with the link "About this text", as at the
+  top of the page (_layouts/default.html, _data/ai_notes.yml). It replaces the line on Claude's help with the
+  spelling, which "About this text" already describes.
+
 Version 7.30.1 (22nd December, A.D. 2026) - #basics made simpler
 ----------------------------------------------------------------
 Moved: the Nicene Creed page from /basics/nicenecreed/ to /deeper/nicenecreed/. The old address forwards to the new one.
