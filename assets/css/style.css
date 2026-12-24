@@ -239,6 +239,13 @@ sup{line-height:0}
 .vn{position:relative;top:-.6em;line-height:0;font-size:.62em;font-weight:400;color:var(--rubric);font-variant-numeric:lining-nums;margin-right:.08em}
 .chap{float:left;font-size:3.3em;line-height:.8;margin:.08em .14em 0 0;color:var(--rubric);font-variant-numeric:lining-nums}
 .vn.sr{position:absolute;top:auto}
+/* The Ten Commandments (7.33.0), on /basics/tencommandments/: the number of each commandment in a black circle on the red line, beside its first verse, with a little more space before each new commandment. The numbers are counted and drawn here, so nothing is added to the text of Scripture itself. Sizes are in ems, to follow the text-size buttons; on phones the circle is a little smaller, to stay clear of the edge of the screen at the largest text size. In print the black is kept, and the passage moves in a little so that the circles are not cut off by the margin. */
+.commandments{counter-reset:commandment}
+.commandments .commandment{position:relative;margin-top:1em;counter-increment:commandment}
+.commandments>p:last-child{margin-top:1em}
+.commandment::before{content:counter(commandment);content:counter(commandment) / "Commandment " counter(commandment);position:absolute;left:calc(-2.568em - 2px);top:.108em;display:grid;place-items:center;width:2.027em;height:2.027em;border:2px solid var(--ink);border-radius:50%;background:var(--ink);color:var(--paper);box-shadow:0 0 0 .2em var(--paper);font:700 .74em/1 "Source Sans 3",sans-serif;font-variant-numeric:lining-nums;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media (max-width:40em){.commandment::before{left:calc(-2.5em - 2px);top:.176em;width:1.892em;height:1.892em}}
+@media print{.commandments{margin-left:.75em}.commandment::before{left:calc(-2.5em - 2px);top:.054em;width:1.892em;height:1.892em}}
 .bible-note{font-size:.85em;color:var(--muted)}
 .chapter-list,.book-list{list-style:none;padding:0;margin:1.25rem 0}
 .chapter-list{display:flex;flex-wrap:wrap;gap:.5rem}

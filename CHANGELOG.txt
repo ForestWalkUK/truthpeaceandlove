@@ -5,6 +5,12 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.33.0 (24th December, A.D. 2026) - The Ten Commandments numbered
+-------------------------------------------------------------------------
+New: on the Ten Commandments page (/basics/tencommandments/) the number of each commandment stands in a black circle on
+  the red line, beside its first verse, with a little more space before each new commandment. The numbers are drawn by
+  assets/css/style.css, not typed into the page, so the text of Scripture is unchanged.
+
 Version 7.32.0 (24th December, A.D. 2026) - Articles point to the planned articles in their section
 ---------------------------------------------------------------------------------------------------
 New: where a section has planned articles, its articles end with a line under the "More in #..." list, "See all the

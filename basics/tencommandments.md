@@ -8,6 +8,9 @@ order: 2
 permalink: /basics/tencommandments/
 hash_heads: false
 changes:
+  - version: "1.2"
+    date: 2026-12-24
+    note: "Each commandment now has its number, from 1 to 10, in a circle beside its first verse."
   - version: "1.1"
     date: 2026-12-21
     note: "The heading above the commandments now reads “The Ten Commandments”."
@@ -22,24 +25,24 @@ The Lord Jesus summed them up in two great commandments: to love God with all ou
 
 ## The Ten Commandments
 
-<blockquote>
+<blockquote class="commandments">
 <p class="gv"><span class="vn">1</span> And God spake all these words, saying,</p>
 <p class="gv"><span class="vn">2</span> I <em>am</em> the LORD thy God, which have brought thee out of the land of Egypt, out of the house of bondage.</p>
-<p class="gv"><span class="vn">3</span> Thou shalt have no other gods before me.</p>
-<p class="gv"><span class="vn">4</span> Thou shalt not make unto thee any graven image, or any likeness <em>of any thing</em> that <em>is</em> in heaven above, or that <em>is</em> in the earth beneath, or that <em>is</em> in the water under the earth:</p>
+<p class="gv commandment"><span class="vn">3</span> Thou shalt have no other gods before me.</p>
+<p class="gv commandment"><span class="vn">4</span> Thou shalt not make unto thee any graven image, or any likeness <em>of any thing</em> that <em>is</em> in heaven above, or that <em>is</em> in the earth beneath, or that <em>is</em> in the water under the earth:</p>
 <p class="gv"><span class="vn">5</span> Thou shalt not bow down thyself to them, nor serve them: for I the LORD thy God <em>am</em> a jealous God, visiting the iniquity of the fathers upon the children unto the third and fourth <em>generation</em> of them that hate me;</p>
 <p class="gv"><span class="vn">6</span> And shewing mercy unto thousands of them that love me, and keep my commandments.</p>
-<p class="gv"><span class="vn">7</span> Thou shalt not take the name of the LORD thy God in vain; for the LORD will not hold him guiltless that taketh his name in vain.</p>
-<p class="gv"><span class="vn">8</span> Remember the sabbath day, to keep it holy.</p>
+<p class="gv commandment"><span class="vn">7</span> Thou shalt not take the name of the LORD thy God in vain; for the LORD will not hold him guiltless that taketh his name in vain.</p>
+<p class="gv commandment"><span class="vn">8</span> Remember the sabbath day, to keep it holy.</p>
 <p class="gv"><span class="vn">9</span> Six days shalt thou labour, and do all thy work:</p>
 <p class="gv"><span class="vn">10</span> But the seventh day <em>is</em> the sabbath of the LORD thy God: <em>in it</em> thou shalt not do any work, thou, nor thy son, nor thy daughter, thy manservant, nor thy maidservant, nor thy cattle, nor thy stranger that <em>is</em> within thy gates:</p>
 <p class="gv"><span class="vn">11</span> For <em>in</em> six days the LORD made heaven and earth, the sea, and all that in them <em>is</em>, and rested the seventh day: wherefore the LORD blessed the sabbath day, and hallowed it.</p>
-<p class="gv"><span class="vn">12</span> Honour thy father and thy mother: that thy days may be long upon the land which the LORD thy God giveth thee.</p>
-<p class="gv"><span class="vn">13</span> Thou shalt not kill.</p>
-<p class="gv"><span class="vn">14</span> Thou shalt not commit adultery.</p>
-<p class="gv"><span class="vn">15</span> Thou shalt not steal.</p>
-<p class="gv"><span class="vn">16</span> Thou shalt not bear false witness against thy neighbour.</p>
-<p class="gv"><span class="vn">17</span> Thou shalt not covet thy neighbour’s house, thou shalt not covet thy neighbour’s wife, nor his manservant, nor his maidservant, nor his ox, nor his ass, nor any thing that <em>is</em> thy neighbour’s.</p>
+<p class="gv commandment"><span class="vn">12</span> Honour thy father and thy mother: that thy days may be long upon the land which the LORD thy God giveth thee.</p>
+<p class="gv commandment"><span class="vn">13</span> Thou shalt not kill.</p>
+<p class="gv commandment"><span class="vn">14</span> Thou shalt not commit adultery.</p>
+<p class="gv commandment"><span class="vn">15</span> Thou shalt not steal.</p>
+<p class="gv commandment"><span class="vn">16</span> Thou shalt not bear false witness against thy neighbour.</p>
+<p class="gv commandment"><span class="vn">17</span> Thou shalt not covet thy neighbour’s house, thou shalt not covet thy neighbour’s wife, nor his manservant, nor his maidservant, nor his ox, nor his ass, nor any thing that <em>is</em> thy neighbour’s.</p>
 <p>(Exodus 20:1-17, KJV)</p>
 </blockquote>
 
