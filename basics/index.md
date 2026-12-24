@@ -1,6 +1,6 @@
 ---
 layout: section
-title: The basics
+title: The Basics
 tag: basics
 deck: "Where to begin: what Christians have taught newcomers for centuries."
 permalink: /basics/
