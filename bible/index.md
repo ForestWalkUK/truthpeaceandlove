@@ -55,7 +55,7 @@ The Bible does not present itself as the best thoughts of good men about God. Ag
 
 That is a very large claim. If it is false, the Bible is wrong about the very thing it says most often, and cannot be trusted as God’s word at all. If it is true, then this is the most important book anyone could read, because in it God speaks to us.
 
-The pages in this section look, or will look, at that claim: why a Maker would speak to us at all, what the Bible says about itself and what the Lord Jesus said about it, how its many parts fit together, the things it foretold long before they happened, whether it has come down to us unchanged, what history has shown, and what it has done in people’s lives.
+The pages in this section look, or will look, at that claim: why a Maker would speak to us at all, what the Bible says about itself and what the Lord Jesus said about it, how its many parts fit together, the things it foretold long before they happened, whether it has come down to us unchanged, the real people and places it tells of, what science can and cannot tell us, and what God’s word has done in people’s lives.
 
 None of this is offered as a proof that leaves no room for doubt. The reasons are real, and they show that the Bible deserves a hearing. But the Bible itself says that a person comes to know it is God’s word when God, by His Holy Spirit, opens their eyes as they read it (Psalm 119:18; Luke 24:45). That is why each page here closes with an invitation to read it for yourself.
 

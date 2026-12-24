@@ -20,9 +20,12 @@ whythebible:
   - tag: keptsafe
     title: "Kept Safe Through the Centuries"
     line: "Has the Bible been changed over the centuries?"
-  - tag: historyagrees
-    title: "Does History Agree?"
-    line: "Where history and archaeology bear out what the Bible records."
+  - tag: realhistory
+    title: "Real People, Real Places"
+    line: "The Bible records things that truly happened, and traces of some of them can still be seen today."
+  - tag: science
+    title: "What About Science?"
+    line: "What science can and cannot tell us about the world God made."
   - tag: changedlives
     title: "Changed Lives"
     line: "What God’s word has done in people’s lives."
