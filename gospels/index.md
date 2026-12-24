@@ -20,6 +20,6 @@ Here is what Jesus said and did, as told in the four Gospels: Matthew, Mark, Luk
 
 ## About this text {#about-this-text}
 
-These pages use the Geneva Bible, in its 1599 edition. The words are the 1599 words. Only the spelling has been brought up to date, so that it is easy to read. A few old forms of speech remain as they were, such as *thou*, *hath* and *ye*.
+These pages use the Geneva Bible, in its 1599 edition. The words are the 1599 words. Only the spelling has been brought up to date, so that it is easy to read. A few old forms of speech remain as they were, such as *thou*, *hath* and *ye*. Where an old word may puzzle a modern reader, its meaning is given after it in square brackets, like this: bruit <span class="gloss">[<em>report</em>]</span>. The words in brackets are not part of the Bible text.
 
 The spelling was modernised for this site with the help of Claude, an AI assistant made by Anthropic, working from an original-spelling text that [eBible.org](https://ebible.org/) makes freely available to everyone as a public domain work. You can read more about how AI is used on this site in [How this site is written]({{ '/how-this-site-is-written/' | relative_url }}).
