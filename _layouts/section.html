@@ -13,12 +13,14 @@ A section's front page (a door page, Creation, Going Deeper...). It lists, autom
 </div>
 {% endif %}
 {% assign items = site.pages | where: "section", page.tag %}
-{% comment %} 7.28.0: "list_pages: false" leaves out the automatic list of this section's pages, for a section page that links to them in its own text (/basics/). {% endcomment %}
+{% comment %} 7.28.0: "list_pages: false" leaves out the automatic list of this section's pages. No page uses it since 7.31.0. {% endcomment %}
 {% if page.list_pages == false %}{% assign items = "" | split: "," %}{% endif %}
 {% assign posts = site.posts | where_exp: "p", "p.sections contains page.tag" %}
 {% if items.size > 0 or posts.size > 0 %}
 <nav class="more" aria-label="Pages in this section">
-{% if items.size > 0 %}{% include section-list.html section=page.tag %}{% endif %}
+{% if items.size > 0 %}
+<p class="more-h">More in <span class="hash" aria-hidden="true">#</span>{{ page.tag }}</p>
+{% include section-list.html section=page.tag planned=true %}{% endif %}
 {% if posts.size > 0 %}
 <p class="more-h">From the <a href="{{ '/blog/' | relative_url }}" aria-label="Blog"><span class="hash" aria-hidden="true">#</span>blog</a></p>
 <ul class="list-big post-list">

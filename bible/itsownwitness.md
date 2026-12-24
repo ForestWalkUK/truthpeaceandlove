@@ -1,6 +1,6 @@
 ---
 layout: article
-title: What the Bible says about itself
+title: What the Bible Says About Itself
 tag: itsownwitness
 deck: The Bible’s own claim, and what the Lord Jesus said about it.
 section: whythebible

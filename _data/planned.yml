@@ -1,0 +1,28 @@
+# Truth, Peace and Love - articles still to come, by section (v7.31.0)
+# Shown at the end of the "More in #..." list on the section's front page only: in grey, not as links,
+# followed by "(Planned article to come, Lord willing.)".
+# An entry drops out by itself once a page with the same section and tag is published.
+#
+# tag:   the tag the page will have in its front matter (capital letters count)
+# title: in title case
+# line:  one sentence, as the page's deck will be
+
+whythebible:
+  - tag: onestory
+    title: "One Story, Many Writers"
+    line: "How writers fifteen centuries apart told one true story, with Jesus Christ at its centre."
+  - tag: itallfits
+    title: "It All Fits"
+    line: "How parts of the Bible that seem to stand alone fit into the whole."
+  - tag: foretold
+    title: "Foretold Long Before"
+    line: "Events written down in the Bible long before they happened."
+  - tag: keptsafe
+    title: "Kept Safe Through the Centuries"
+    line: "Has the Bible been changed over the centuries?"
+  - tag: historyagrees
+    title: "Does History Agree?"
+    line: "Where history and archaeology bear out what the Bible records."
+  - tag: changedlives
+    title: "Changed Lives"
+    line: "What God’s word has done in people’s lives."

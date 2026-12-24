@@ -1,9 +1,9 @@
-{% comment %} Lists the pages whose front matter says "section: <this section's tag>", in "order". {% endcomment %}
+{% comment %} Lists the pages whose front matter says "section: <this section's tag>", in "order", by title (7.31.0; hashtags before that).
+With planned=true (section front pages), the articles still to come follow, from _data/planned.yml: not links, and each one drops out by itself once a page with the same section and tag is published. {% endcomment %}
 {% assign items = site.pages | where: "section", include.section | sort: "order", "last" %}
-{% assign count = 0 %}
-{% comment %} 7.28.1: if any page in the section has a long tag (over 14 characters), every tag in the list uses the smaller "long" size, so the list is even. {% endcomment %}
-{% assign long = false %}{% for p in items %}{% if p.tag.size > 14 %}{% assign long = true %}{% endif %}{% endfor %}
 <ul class="list-big">
-{% for p in items %}{% unless p.url == include.skip %}{% assign count = count | plus: 1 %}
-<li><a href="{{ p.url | relative_url }}"><span class="sr-only">{{ p.title }}. </span><span class="list-tag{% if long %} long{% endif %}" aria-hidden="true"><span class="hash">#</span>{{ p.tag }}</span>{% if p.deck %}<span class="list-line">{{ p.deck }}</span>{% endif %}</a></li>{% endunless %}{% endfor %}
+{% for p in items %}{% unless p.url == include.skip %}
+<li><a href="{{ p.url | relative_url }}"><span class="list-tag{% if p.title.size > 40 %} long{% endif %}">{{ p.title }}</span>{% if p.deck and p.deck != p.title %}<span class="list-line">{{ p.deck }}</span>{% endif %}</a></li>{% endunless %}{% endfor %}
+{% if include.planned %}{% for a in site.data.planned[include.section] %}{% assign live = items | where: "tag", a.tag %}{% if live.size == 0 %}
+<li><div class="planned"><span class="list-tag{% if a.title.size > 40 %} long{% endif %}">{{ a.title }}</span><span class="list-line">{{ a.line }}<span class="planned-note">(Planned article to come, Lord willing.)</span></span></div></li>{% endif %}{% endfor %}{% endif %}
 </ul>

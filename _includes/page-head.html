@@ -1,9 +1,12 @@
 {% comment %} The giant hashtag title, built from "tag" (and "deck", if given) in a page's front matter. "deck_narrow" is an optional phone/tablet version of the deck, currently used only on /thecut/, where thecut.css decides which one shows. {% endcomment %}
 <header class="page-head">
-{% if page.tag %}<h1 class="tag-title{% if page.tag.size > 11 %} long{% endif %}"><span aria-hidden="true"><span class="hash">#</span>{{ page.tag }}</span><span class="sr-only">{{ page.title }}</span></h1>
+{% comment %} 7.31.0: articles (include.article) show their section's hashtag, small, as a link, with the page's own title below it in title case. Titles over 40 characters are set smaller. {% endcomment %}
+{% if include.article %}{% assign head_sec = site.data.sections.menu | where: "tag", page.section | first %}{% if page.section %}<p class="sec-tag"><a href="{{ head_sec.url | default: '/' | relative_url }}" aria-label="{{ head_sec.name | default: page.section }}"><span class="hash" aria-hidden="true">#</span>{{ page.section }}</a></p>{% endif %}
+<h1 class="article-title{% if page.title.size > 40 %} long{% endif %}">{{ page.title }}</h1>
+{% elsif page.tag %}<h1 class="tag-title{% if page.tag.size > 11 %} long{% endif %}"><span aria-hidden="true"><span class="hash">#</span>{{ page.tag }}</span><span class="sr-only">{{ page.title }}</span></h1>
 {% else %}<h1>{{ page.title }}</h1>{% endif %}
 {% if page.deck_narrow %}<p class="deck deck-wide">{{ page.deck }}</p>
-<p class="deck deck-narrow">{{ page.deck_narrow }}</p>{% elsif page.deck %}<p class="deck">{{ page.deck }}</p>{% endif %}
+<p class="deck deck-narrow">{{ page.deck_narrow }}</p>{% elsif page.deck and page.deck != page.title %}<p class="deck">{{ page.deck }}</p>{% endif %}
 {% if include.byline %}{% include byline.html %}{% endif %}
 {% include version-line.html %}
 </header>

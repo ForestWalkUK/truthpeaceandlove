@@ -1,6 +1,6 @@
 ---
 layout: article
-title: Has God spoken?
+title: Has God Spoken?
 tag: Godhasspoken
 deck: If there is a Maker, why would He not tell us who He is?
 section: whythebible
@@ -100,7 +100,7 @@ The Bible says that God spoke these words first through the prophets, the men th
 
 The Bible claims to be the written record of what God has said. It begins at the beginning, with the account of the One who was there. It tells us where we came from, why we are here, what has gone wrong, and what is still to come. And from beginning to end it tells us of Jesus Christ (Luke 24:27). At the very centre of the Bible stand His coming into the world as a man, His life, His death, His rising from the dead and His return to heaven; and through Him God has spoken most clearly of all.
 
-That claim does not prove itself, and none of the pages in this section pretend that it does. But if there is a God who made us, the question of whether He has spoken is the most important question we could ask. The next page, [What the Bible says about itself](/bible/itsownwitness/), looks at what the Bible claims in its own words.
+That claim does not prove itself, and none of the pages in this section pretend that it does. But if there is a God who made us, the question of whether He has spoken is the most important question we could ask. The next page, [What the Bible Says About Itself](/bible/itsownwitness/), looks at what the Bible claims in its own words.
 
 Better still, read it for yourself: a good place to begin is one of the [Gospels](/gospels/), the accounts of the life of Jesus Christ.
 

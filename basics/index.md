@@ -5,7 +5,6 @@ tag: basics
 deck: "Where to begin: what Christians have taught newcomers for centuries."
 permalink: /basics/
 empty_note: false
-list_pages: false
 date: 2026-12-21
 ---
 

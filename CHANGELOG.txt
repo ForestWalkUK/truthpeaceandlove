@@ -5,6 +5,17 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.31.0 (24th December, A.D. 2026) - Article titles in title case; planned articles listed
+-------------------------------------------------------------------------------------------------
+Changed: an article inside a section shows its own title in title case ("The Ten Commandments") in place of a hashtag,
+  with its section's hashtag small above it as a link. Section pages, the menu and the doors keep their hashtags. Titles
+  over 40 characters are set smaller, and a deck that only repeats the title is not shown (_includes/page-head.html).
+Changed: the "More in #..." lists name pages by title (_includes/section-list.html).
+New: section front pages have the "More in #..." heading above their list, and /basics/ shows its list again.
+New: articles still to come, from _data/planned.yml, are listed on a section's front page in grey, not as links. The
+  first six are in #whythebible.
+Changed: "Has God Spoken?" and "What the Bible Says About Itself" in title case.
+
 Version 7.30.2 (24th December, A.D. 2026) - The Bible text named at the foot of the Gospel pages too
 ----------------------------------------------------------------------------------------------------
 Changed: the note at the foot of each Gospel page names the Geneva Bible, with the link "About this text", as at the
