@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "6.10"
+    date: 2026-12-25
+    note: "The question in the section you can open about confessing to a priest is now shorter. The answer is unchanged."
   - version: "6.9"
     date: 2026-12-25
     note: "In the section you can open on confessing to a priest, one sentence now says that it is to the Lord Himself that we confess our sins to be forgiven."

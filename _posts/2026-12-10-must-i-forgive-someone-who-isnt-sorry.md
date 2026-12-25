@@ -2,6 +2,9 @@
 title: "Must I Forgive Someone Who Isn’t Sorry?"
 sections: [weary, deeper]
 changes:
+  - version: "4.9"
+    date: 2026-12-25
+    note: "The question in the section you can open about confessing to a priest is now shorter. The answer is unchanged."
   - version: "4.8"
     date: 2026-12-25
     note: "The sentence introducing the Westminster Shorter Catechism on repentance is now shorter and in two parts, so that God’s call to turn to Him stands out more clearly."

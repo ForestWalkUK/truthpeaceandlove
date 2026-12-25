@@ -2,6 +2,9 @@
 title: "Did Jesus Lose His Temper with a Fig Tree?"
 sections: [deeper]
 changes:
+  - version: "1.56"
+    date: 2026-12-25
+    note: "The question in the section you can open about confessing to a priest is now shorter. The answer is unchanged."
   - version: "1.55"
     date: 2026-12-25
     note: "Under ‘A solemn warning’, the sentences on what lies beneath our sins now say that sin has corrupted our very nature, so that we live as though we were our own masters, and that we must answer to God for everything (Romans 14:12)."
