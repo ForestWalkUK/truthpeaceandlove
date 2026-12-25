@@ -5,6 +5,13 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.34.0 (25th December, A.D. 2026) - A word to troubled readers; boxes inside boxes
+------------------------------------------------------------------------------------------
+New: a shared box, "Are you troubled by what you have read here?" (_includes/if-troubled.html), for pages with painful
+  history about Rome. First used on /bible/onestory/, inside the box on Babylon the great.
+Added: the shared box on confessing to a priest has the id confess-to-god, so that a page can link to it and open it
+  (_includes/confess-to-god.html). Its wording is unchanged.
+
 Version 7.33.1 (24th December, A.D. 2026) - Links to an explainer box open it
 -----------------------------------------------------------------------------
 Fixed: a link to an explainer box (for example /bible/#inspired) now opens the box as well as going to it. Before this,
