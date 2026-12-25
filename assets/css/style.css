@@ -338,16 +338,27 @@ details.head[open]>summary::after{content:"\2212"}
 @media (hover:hover){details.head>summary:hover h3{text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.18em}}
 details.head[open]{padding-bottom:1.25em}
 details.head[open]>summary{margin-bottom:.4em}
-/* TPL Explainer (v7.1): an optional closed box inside an article or post: <details class="explainer"> with a plain question in its <summary>, ending "(tap or click to read)". Opens for printing (script in default.html). */
+/* TPL Explainer (v7.1): an optional closed box inside an article or post: <details class="explainer"> with a plain question in its <summary>. Opens for printing (script in default.html). */
 details.explainer{margin:0 0 1em}
-/* TPL Explainer label (v7.22.0; first used on #thecut in 7.19.0): the question line is a bordered label with a black + box (- when open), so it looks tappable.
-   The box is drawn by ::before in the label's left padding, so the summary's own words and its <em> "(tap or click to read)" flow as ordinary text. */
-details.explainer>summary{display:block;list-style:none;position:relative;width:fit-content;max-width:100%;min-height:44px;box-sizing:border-box;padding:8px 16px 8px 46px;border:2px solid var(--ink);cursor:pointer;font:italic 700 .8em/1.25 "Source Sans 3",sans-serif}
+/* TPL Explainer label (v7.22.0; first used on #thecut in 7.19.0; a lozenge since 7.36.0): the question line is a label with round ends and a round black + (- when open), so it looks tappable.
+   The circle is drawn by ::before in the label's left padding, so the summary's own words flow as ordinary text. A label that wraps has lines of even length, and a script in default.html narrows it to its longest line. */
+details.explainer>summary{display:block;list-style:none;position:relative;width:fit-content;max-width:100%;min-height:44px;box-sizing:border-box;padding:8px 22px 8px 52px;border:2px solid var(--ink);border-radius:31px;text-wrap:balance;align-content:center;cursor:pointer;font:italic 700 .8em/1.25 "Source Sans 3",sans-serif}
 details.explainer>summary::-webkit-details-marker{display:none}
-details.explainer>summary::before{content:"+";position:absolute;left:6px;top:calc(50% - 14px);width:28px;height:28px;display:grid;place-items:center;background:var(--ink);color:var(--paper);font:normal 800 22px/1 "Source Sans 3",sans-serif}
+details.explainer>summary::before{content:"+";position:absolute;left:10px;top:calc(50% - 14px);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--paper);font:normal 800 22px/1 "Source Sans 3",sans-serif}
 details.explainer[open]>summary::before{content:"\2212"}
 details.explainer[open]>summary{margin-bottom:12px}
 details.explainer>summary em{font-weight:400}
+/* TPL Explainer label on phones (v7.36.0; sizes chosen by Carl): smaller fittings to suit the smaller lettering, and a shorter title that stays on one line.
+   A label with two titles holds <span class="long"> and <span class="short">; phones show the short one, everything else (print too) the long one.
+   ::after keeps the area that can be tapped comfortable for a finger (about 44px). */
+details.explainer>summary .short{display:none}
+@media screen and (max-width:40em){
+details.explainer>summary{min-height:38.5px;padding:6px 18.5px 6px 41px;font-size:.837em}
+details.explainer>summary::before{left:8.5px;top:calc(50% - 12px);width:24px;height:24px;font-size:19px}
+details.explainer>summary::after{content:"";position:absolute;inset:-5px 0}
+details.explainer>summary .long{display:none}
+details.explainer>summary .short{display:inline}
+}
 /* TPL Drop cap (v7.2): the first paragraph of the text of every post and article opens with a two-line capital in Source Serif 4 Regular (the reading face), in the ink colour, and the rest of its first line is in small capitals. The post and article layouts add class "drop" to the text; "dropcap: false" in a page's front matter turns it off. The Important note (p.standing-note), block quotations and explainer boxes never get one. Browsers with initial-letter (Chrome, Edge, Safari) size and place the letter themselves; others (Firefox) use the float, which was calculated to match. Tuned by Carl, 26 Nov 2026. When the first word is a single letter (I, A), a script in default.html adds class drop-word and the gap after the capital is doubled (v7.7). A paragraph can also be marked by hand with class "opener" (in Markdown, a line {: .opener} directly under the paragraph), for a second opening in a long piece or on a page without the automatic one (v7.6). */
 :is(.drop>p:not(.standing-note):not(p:not(.standing-note)~p),.prose p.opener)::first-letter{font-family:var(--serif);font-weight:400;font-style:normal;float:left;font-size:3.388em;line-height:0.86;margin:0.031em 0.08em 0 0}
 @supports (initial-letter:3) or (-webkit-initial-letter:3){:is(.drop>p:not(.standing-note):not(p:not(.standing-note)~p),.prose p.opener)::first-letter{float:none;font-size:inherit;line-height:inherit;margin:0 0.27em 0 0;-webkit-initial-letter:2 2;initial-letter:2 2}}

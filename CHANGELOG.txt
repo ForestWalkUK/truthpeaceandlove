@@ -5,6 +5,19 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.36.0 (25th December, A.D. 2026) - Question labels become lozenges
+--------------------------------------------------------------------------
+Changed (site-wide, TPL Explainer): the question line of every explainer box is now a lozenge, a label with round ends and
+  a round black + (- when open), in place of the square label and square + box (assets/css/style.css, "TPL Explainer
+  label"). The site's other buttons keep their square corners.
+Changed (site-wide): "(tap or click to read)" is no longer in the labels, which it made tall on phones; the + shows that
+  they open. For the same reason "Tap or click here:" is no longer in the labels on /thecut/.
+Changed: the plain "Covenants?" section in the Believing Prayer post is now a lozenge like the others.
+Improvement (phones): the label is slimmer, to suit the smaller lettering there, and its words sit in the middle. Long
+  titles have a shorter one for phones, so that a label stays on one line (span.long and span.short, assets/css/style.css). The area that can be tapped is still about 44px high.
+Improvement: a label that wraps has lines of even length, and is narrowed to its longest line (script in
+  _layouts/default.html). Without the script it is only a little wider.
+
 Version 7.35.0 (25th December, A.D. 2026) - A small table for setting two things side by side
 ---------------------------------------------------------------------------------------------
 New: a table style, a table inside <div class="compare">, for setting two or three things side by side (assets/css/style.css). First
