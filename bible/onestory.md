@@ -9,6 +9,9 @@ permalink: /bible/onestory/
 date: 2026-12-24
 hash_heads: false
 changes:
+  - version: "1.5"
+    date: 2026-12-25
+    note: "In the section you can open on confessing to a priest, one sentence now says that it is to the Lord Himself that we confess our sins to be forgiven."
   - version: "1.4"
     date: 2026-12-24
     note: "Shorter paragraphs in the sections you can open. No change to the wording."

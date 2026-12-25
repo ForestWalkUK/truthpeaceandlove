@@ -2,6 +2,9 @@
 title: "Must I Forgive Someone Who Isn’t Sorry?"
 sections: [weary, deeper]
 changes:
+  - version: "4.6"
+    date: 2026-12-25
+    note: "In the section you can open on confessing to a priest, one sentence now says that it is to the Lord Himself that we confess our sins to be forgiven."
   - version: "4.5"
     date: 2026-12-24
     note: "The note for anyone in danger now says that 999 is the number to call in Britain and Ireland."

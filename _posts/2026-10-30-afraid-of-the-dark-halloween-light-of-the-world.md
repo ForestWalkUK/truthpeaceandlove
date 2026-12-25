@@ -1,6 +1,9 @@
 ---
 title: "Afraid of the Dark? Halloween and the Light of the World"
 changes:
+  - version: "1.33"
+    date: 2026-12-25
+    note: "In the section you can open on confessing to a priest, one sentence now says that it is to the Lord Himself that we confess our sins to be forgiven."
   - version: "1.32"
     date: 2026-12-24
     note: "RE:Online is now described simply as a guide to world religions for schoolteachers."

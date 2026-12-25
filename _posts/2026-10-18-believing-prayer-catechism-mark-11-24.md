@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "6.9"
+    date: 2026-12-25
+    note: "In the section you can open on confessing to a priest, one sentence now says that it is to the Lord Himself that we confess our sins to be forgiven."
   - version: "6.8"
     date: 2026-12-20
     note: "In the section you can open on confessing to a priest, a repeated phrase removed from the sentence on turning to God. Q. 46 now says to come to Christ turning from your sin to follow Him as your Lord."
