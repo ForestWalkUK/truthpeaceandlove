@@ -9,6 +9,9 @@ permalink: /bible/onestory/
 date: 2026-12-24
 hash_heads: false
 changes:
+  - version: "1.12"
+    date: 2026-12-25
+    note: "A repeated remark about the Bible’s strong words removed."
   - version: "1.11"
     date: 2026-12-25
     note: "The explanation of the word “sin” now says that it includes the wrongs we do to one another. The nature we are all born with is described more fully: we are spiritually dead, and cannot turn to God unless He gives us life."
@@ -77,7 +80,7 @@ Adam acted for all who would come from him, so his disobedience was counted as o
 
 > Wherefore, as by one man sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned: (Romans 5:12, KJV)
 
-Ever since, every one of us has been born spiritually dead, or as the Bible puts it, “dead in trespasses and sins” (Ephesians 2:1): alive in body, but with no life towards God, and with a nature set against Him and inclined to all evil. By ourselves we cannot please Him, or even turn to Him, unless He gives us life (Ephesians 2:5; John 6:44). The Bible’s own words for it are strong.
+Ever since, every one of us has been born spiritually dead, or as the Bible puts it, “dead in trespasses and sins” (Ephesians 2:1): alive in body, but with no life towards God, and with a nature set against Him and inclined to all evil. By ourselves we cannot please Him, or even turn to Him, unless He gives us life (Ephesians 2:5; John 6:44).
 
 Paul wrote that the human mind, as it is by nature, “*is* enmity against God: for it is not subject to the law of God, neither indeed can be” (Romans 8:7). “Enmity” means hostility.
 
