@@ -9,6 +9,9 @@ permalink: /bible/onestory/
 date: 2026-12-24
 hash_heads: false
 changes:
+  - version: "1.11"
+    date: 2026-12-25
+    note: "The explanation of the word “sin” now says that it includes the wrongs we do to one another. The nature we are all born with is described more fully: we are spiritually dead, and cannot turn to God unless He gives us life."
   - version: "1.10"
     date: 2026-12-25
     note: "The section on what “Antichrist” means explains the Greek and Latin words more exactly, and what is meant by the visible church."
@@ -70,11 +73,11 @@ Everything else was theirs freely. While they obeyed, they had life with God; bu
 
 But they did disobey. The devil, one of the angels who had turned against God of their own accord (Jude 1:6), came to Eve, speaking through a serpent (Revelation 12:9). The serpent contradicted God flatly: “Ye shall not surely die” (Genesis 3:4). She believed him rather than God, and ate the fruit, and gave some to Adam, and he ate it too (Genesis 3:6). That day they were shut out from life with God. He sent them out of the garden, and in time they died, as He had said (Genesis 3:19, 23-24).
 
-Adam acted for all who would come from him, so his disobedience was counted as ours, and, as in a tree, what went wrong in the root has passed into every branch. Paul, one of the first followers of Jesus Christ, wrote many of the letters in the New Testament (the second part of the Bible, written after Christ came). He put it like this (“sin” is the Bible’s word for every wrong against God):
+Adam acted for all who would come from him, so his disobedience was counted as ours, and, as in a tree, what went wrong in the root has passed into every branch. Paul, one of the first followers of Jesus Christ, wrote many of the letters in the New Testament (the second part of the Bible, written after Christ came). He put it like this (“sin” is the Bible’s word for every wrong against God, and that includes the wrongs we do to one another):
 
 > Wherefore, as by one man sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned: (Romans 5:12, KJV)
 
-Ever since, every one of us has been born with a nature turned away from God, unable by ourselves to please Him and inclined to wrong. The Bible’s own words for it are strong.
+Ever since, every one of us has been born spiritually dead, or as the Bible puts it, “dead in trespasses and sins” (Ephesians 2:1): alive in body, but with no life towards God, and with a nature set against Him and inclined to all evil. By ourselves we cannot please Him, or even turn to Him, unless He gives us life (Ephesians 2:5; John 6:44). The Bible’s own words for it are strong.
 
 Paul wrote that the human mind, as it is by nature, “*is* enmity against God: for it is not subject to the law of God, neither indeed can be” (Romans 8:7). “Enmity” means hostility.
 
