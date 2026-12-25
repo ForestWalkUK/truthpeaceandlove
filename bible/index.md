@@ -45,7 +45,7 @@ Rules: a real photograph, not AI-generated; no people from Bible history and no 
 
 ## One story from beginning to end
 
-For all its many writers, the Bible tells one story. It begins with God making the world and everything in it, and the first man and woman, Adam and Eve. It tells how they disobeyed God, drawn in by the lie of the devil, and how every one of us since has been born with the same nature, turned away from God; and it tells of the trouble that has followed in every generation. Yet from its first pages it carries a promise: that God would send Someone to put things right (Genesis 3:15).
+For all its many writers, the Bible tells one story. It begins with God making the world and everything in it, and the first man and woman, Adam and Eve. It tells how they disobeyed God, drawn in by the lie of the devil, and how every one of us since has been born with no life towards God, and with a nature set against Him; and it tells of the trouble that has followed in every generation. Yet from its first pages it carries a promise: that God would send Someone to put things right (Genesis 3:15).
 
 The Bible says that this promise was kept in Jesus Christ. The Lord Jesus Himself said of the Old Testament, the Scriptures He read and taught from, “they are they which testify of me” (John 5:39). That is, the whole of it points to Him.
 
