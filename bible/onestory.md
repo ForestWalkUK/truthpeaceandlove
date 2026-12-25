@@ -9,6 +9,9 @@ permalink: /bible/onestory/
 date: 2026-12-24
 hash_heads: false
 changes:
+  - version: "1.13"
+    date: 2026-12-25
+    note: "The section “How it went wrong” is easier to read, and explains sin as falling short of what God requires as well as doing what He forbids. A new section you can open explains what the Bible means by “sin”."
   - version: "1.12"
     date: 2026-12-25
     note: "A repeated remark about the Bible’s strong words removed."
@@ -76,15 +79,25 @@ Everything else was theirs freely. While they obeyed, they had life with God; bu
 
 But they did disobey. The devil, one of the angels who had turned against God of their own accord (Jude 1:6), came to Eve, speaking through a serpent (Revelation 12:9). The serpent contradicted God flatly: “Ye shall not surely die” (Genesis 3:4). She believed him rather than God, and ate the fruit, and gave some to Adam, and he ate it too (Genesis 3:6). That day they were shut out from life with God. He sent them out of the garden, and in time they died, as He had said (Genesis 3:19, 23-24).
 
-Adam acted for all who would come from him, so his disobedience was counted as ours, and, as in a tree, what went wrong in the root has passed into every branch. Paul, one of the first followers of Jesus Christ, wrote many of the letters in the New Testament (the second part of the Bible, written after Christ came). He put it like this (“sin” is the Bible’s word for every wrong against God, and that includes the wrongs we do to one another):
+Adam acted for all who would come from him, so his disobedience was counted as ours. As in a tree, what went wrong in the root has passed into every branch.
+
+The Bible’s word for what went wrong is “sin”. Sin is falling short of what God requires of us, as well as doing what He forbids. It is always against God, and often against other people too.
+
+Paul, one of the first followers of Jesus Christ, wrote many of the letters in the New Testament (the second part of the Bible, written after Christ came). He put it like this:
 
 > Wherefore, as by one man sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned: (Romans 5:12, KJV)
 
-Ever since, every one of us has been born spiritually dead, or as the Bible puts it, “dead in trespasses and sins” (Ephesians 2:1): alive in body, but with no life towards God, and with a nature set against Him and inclined to all evil. By ourselves we cannot please Him, or even turn to Him, unless He gives us life (Ephesians 2:5; John 6:44).
+Ever since, every one of us has been born spiritually dead: alive in body, but with no life towards God. The Bible’s own words are “dead in trespasses and sins” (Ephesians 2:1). Our very nature is set against Him and inclined to all evil. We cannot please Him, or even turn to Him, unless He gives us life (Ephesians 2:5; John 6:44).
+
+An apple tree is not an apple tree because it bears apples; it bears apples because it is an apple tree. In the same way, we are not sinners only because we sin: we sin because we are sinners by nature.
 
 Paul wrote that the human mind, as it is by nature, “*is* enmity against God: for it is not subject to the law of God, neither indeed can be” (Romans 8:7). “Enmity” means hostility.
 
-Those are hard words, and few people would describe themselves that way until God, by His Holy Spirit, shows them their own heart (John 16:8). Many people are kind and honest, and many are sincere and careful in what they believe. But the Bible is speaking of the heart beneath all that: whether we have ignored God, followed what we were brought up to believe, or sought Him in ways of our own, each of us has gone our own way rather than His. In the words of Isaiah, one of the prophets (the men through whom God spoke His messages), “All we like sheep have gone astray; we have turned every one to his own way” (Isaiah 53:6). The Bible traces every wrong we have ever thought, said or done back to that turning away; and it was through Adam’s sin that sorrow, sickness and death came into the world.
+Those are hard words, and few people would describe themselves that way until God, by His Holy Spirit, shows them their own heart (John 16:8). Many people are kind and honest, and many are sincere and careful in what they believe.
+
+But the Bible is speaking of the heart beneath all that: whether we have ignored God, followed what we were brought up to believe, or sought Him in ways of our own, each of us has gone our own way rather than His. In the words of Isaiah, one of the prophets (the men through whom God spoke His messages), “All we like sheep have gone astray; we have turned every one to his own way” (Isaiah 53:6). The Bible traces every wrong we have ever thought, said or done back to that turning away; and it was through Adam’s sin that sorrow, sickness and death came into the world.
+
+<details class="explainer" id="meaning-of-sin"><summary>What does the Bible mean by “sin”? <em>(tap or click to read)</em></summary><p>The Westminster Shorter Catechism, a short summary of the Bible’s teaching in questions and answers, drawn up by ministers meeting in London in the 1640s, says: “Sin is any want of conformity unto, or transgression of, the law of God.” “Want of conformity” means falling short of what God’s law requires (James 4:17), and “transgression” means breaking it (1 John 3:4). This is {% include wsc-link.html q="14" text="Question 14" %} of the Catechism (see also <a href="{{ '/quotations/' | relative_url }}">my note on quotations and links</a>).</p><p>So sin is in what we are, as well as in what we think, say and do. At its root it is turning away from the God who made us, and living as though we were our own masters, when we belong to Him.</p><p>The Lord Jesus summed up God’s law in two commandments: to love God with all our heart, and to love our neighbour as ourselves (Matthew 22:37-40). So when we wrong another person, we sin against them, and against God as well (1 Corinthians 8:12).</p><p>Some sins are worse than others (John 19:11), but even the least deserves God’s holy anger and His curse, both in this life and in the life to come (Galatians 3:10). We can neither pay for our sins nor free ourselves from them. But “Christ Jesus came into the world to save sinners” (1 Timothy 1:15). He never sinned, yet He bore that anger and that curse in the place of all who would trust in Him.</p></details>
 
 {% comment %} IMAGE 1 of 2 (PLACEHOLDER, invisible on the live page; replace with the image when chosen).
 Subject: An old tree with its great roots showing, in warm light (for example an old Scots pine in the Highlands).
