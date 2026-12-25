@@ -5,6 +5,11 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.35.0 (25th December, A.D. 2026) - A small table for setting two things side by side
+---------------------------------------------------------------------------------------------
+New: a table style, a table inside <div class="compare">, for setting two or three things side by side (assets/css/style.css). First
+  used on /bible/onestory/, in the box "What does 'Antichrist' mean?".
+
 Version 7.34.0 (25th December, A.D. 2026) - A word to troubled readers; boxes inside boxes
 ------------------------------------------------------------------------------------------
 New: a shared box, "Are you troubled by what you have read here?" (_includes/if-troubled.html), for pages with painful

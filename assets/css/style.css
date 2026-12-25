@@ -222,6 +222,12 @@ blockquote p:last-child{margin-bottom:0}
 /* Bible passage lists on /basics/ (7.28.0), and the word lists in #basics explainer boxes, spaced like paragraphs. */
 ul.passages li{margin-bottom:.6em}
 ul.wordlist li{margin-bottom:.9em}
+/* A small table setting two things side by side (7.35.0). The wrapper takes an explainer box's indent and grey line. */
+div.compare{margin:0 0 1.2em}
+div.compare table{width:100%;border-collapse:collapse;font-size:.8em;line-height:1.35}
+div.compare th,div.compare td{border:1px solid var(--muted);padding:.45em .5em;text-align:left;vertical-align:top}
+div.compare th{font-weight:600}
+@media (max-width:40em){div.compare table{font-size:.72em}div.compare th,div.compare td{padding:.4em .35em}}
 hr{border:0;border-top:2px solid var(--ink);margin:2.5em 0}
 .footnotes{font-size:.9em;color:var(--muted)}
 .footnotes a{color:var(--muted)}
