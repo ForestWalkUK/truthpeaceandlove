@@ -2,6 +2,9 @@
 title: "Did Jesus Lose His Temper with a Fig Tree?"
 sections: [deeper]
 changes:
+  - version: "1.57"
+    date: 2026-12-27
+    note: "Under ‘A loving Saviour’, “wrath”, the Bible’s own word, replaces “holy anger” in the sentence on the cross."
   - version: "1.56"
     date: 2026-12-25
     note: "The question in the section you can open about confessing to a priest is now shorter. The answer is unchanged."
@@ -207,7 +210,7 @@ We may think our own sins are small beside the terrible crimes in the news. Yet 
 
 But look at the One who spoke the sentence. Only days before, as He came near to Jerusalem, “he beheld the city, and wept over it” (Luke 19:41). He takes “no pleasure in the death of the wicked” (Ezekiel 33:11). When we are petulant, we lash out because we have not got what we wanted for ourselves. The Lord Jesus warned because He wanted something for them: “the things *which belong* unto thy peace” (Luke 19:42).
 
-And He did far more than warn. One day He will come again as Judge, “in flaming fire taking vengeance on them that know not God” (2 Thessalonians 1:8). But first He came to bear the curse Himself, the penalty that our breaking of God’s law deserves. “Christ hath redeemed us from the curse of the law, being made a curse for us: for it is written, Cursed *is* every one that hangeth on a tree” (Galatians 3:13). Within days of cursing a tree, He hung upon a tree: the cross, where He was made a curse for us. He who was God, come in human flesh, bore in His soul and body the full weight of God’s holy anger against sin and sinners, in the place of all who would trust in Him.
+And He did far more than warn. One day He will come again as Judge, “in flaming fire taking vengeance on them that know not God” (2 Thessalonians 1:8). But first He came to bear the curse Himself, the penalty that our breaking of God’s law deserves. “Christ hath redeemed us from the curse of the law, being made a curse for us: for it is written, Cursed *is* every one that hangeth on a tree” (Galatians 3:13). Within days of cursing a tree, He hung upon a tree: the cross, where He was made a curse for us. He who was God, come in human flesh, bore in His soul and body the full weight of God’s wrath against sin and sinners, in the place of all who would trust in Him.
 
 This is why it matters so much that He was not bad-tempered that morning. Every sin is a debt we owe to God (Matthew 6:12), and every one of us is bankrupt, with nothing to pay (Luke 7:42). Yet even if our debt were wiped out, we would only be back to nothing, and nothing is not enough to stand before a holy God. We need a perfect record of obedience to God, every moment of the life He has given us, and not one of us has it. Had the Lord Jesus sinned even once, He would have had a debt of His own to answer for, and no perfect record to give. But He never did. Conceived by the Holy Ghost, God’s own Spirit, and not by a human father, He did not inherit the sinful nature that every other human being has received from Adam, the first man. He “did no sin, neither was guile found in his mouth” (1 Peter 2:22). On the cross He paid in full the debt of all who would trust in Him. And His own perfect obedience, of infinite worth because He is the Son of God, is put to their account as well (2 Corinthians 5:21). So the moment you turn from your sin, the whole of your rebellion against God, and come to Him through Christ, trusting in Him alone, you pass once and for all from infinite debt to infinite credit, and there you stand for ever, because “though he was rich, yet for your sakes he became poor, that ye through his poverty might be rich” (2 Corinthians 8:9).
 
