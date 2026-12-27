@@ -5,6 +5,10 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "6.11"
+    date: 2026-12-27
+    note: "Q. 39: “wrath”, the Bible’s own word, replaces “anger” in the sentence on the cross, with a few words to explain it. The sentence now also says that Christ bore it in His human body and soul."
+
   - version: "6.10"
     date: 2026-12-25
     note: "The question in the section you can open about confessing to a priest is now shorter. The answer is unchanged."
@@ -407,7 +411,7 @@ This study is my attempt to explain the verse biblically, letting the events aro
 </details>
 <details class="head" id="q-39">
 <summary><h3><span class="para-no q-no">Q. 39.</span> Where can we see most clearly that God’s will is good?</h3></summary>
-<p>A. At the cross. There God willed that His Son should suffer and die for sinners. To human eyes it looked like the worst thing that could ever happen; yet through it God gave His unspeakable gift: His own Son, who bore the full weight of God’s anger against sin, so that all who trust in Him, though they were God’s enemies, might be rescued from their sins, and from the eternal wrath due to them. Nor is that all, for Christ is “the Saviour of the world”. Through the cross, God will one day set His whole creation free from the confusion, misery, pain and death that came into the world through the sin of the first man, Adam, and He will make all things new. And if God did not spare His own Son, we can trust Him with everything else: “He that spared not his own Son, but delivered him up for us all, how shall he not with him also freely give us all things?” The greatest of those “all things” is God Himself. In Christ He gives Himself to His people, to be their God for ever. In the new heavens and the new earth they will see His face and dwell with Him, together with His holy angels and all those He has rescued, from every nation, in a joy that will never end.</p>
+<p>A. At the cross. There God willed that His Son should suffer and die for sinners. To human eyes it looked like the worst thing that could ever happen; yet through it God gave His unspeakable gift: His own Son, who bore in His human body and soul the full weight of God’s wrath, His just and terrible judgement against sin, so that all who trust in Him, though they were God’s enemies, might be rescued from their sins, and from the eternal wrath due to them. Nor is that all, for Christ is “the Saviour of the world”. Through the cross, God will one day set His whole creation free from the confusion, misery, pain and death that came into the world through the sin of the first man, Adam, and He will make all things new. And if God did not spare His own Son, we can trust Him with everything else: “He that spared not his own Son, but delivered him up for us all, how shall he not with him also freely give us all things?” The greatest of those “all things” is God Himself. In Christ He gives Himself to His people, to be their God for ever. In the new heavens and the new earth they will see His face and dwell with Him, together with His holy angels and all those He has rescued, from every nation, in a joy that will never end.</p>
 <p><em>Bible references: Isaiah 53:5-6, 10; Matthew 1:21; Acts 2:23; Acts 4:27-28; 2 Corinthians 9:15; Romans 5:8-10; John 4:42; 1 John 4:14; Romans 8:19-23; Colossians 1:19-20; Revelation 21:4-5; Romans 8:32; Revelation 21:3; 2 Peter 3:13; Revelation 22:3-5; Hebrews 12:22-23; Revelation 7:9; Psalm 16:11.</em></p>
 </details>
 </details>
