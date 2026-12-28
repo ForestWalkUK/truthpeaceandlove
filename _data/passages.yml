@@ -173,12 +173,18 @@
       ch: 22
       v: 34
       line: "Jesus sums up the whole law: to love God with all our heart, soul and mind, and to love our neighbour as ourselves."
-    - title: "What the law is for"
+    - title: "How the law brings us to Christ"
       ref: "Galatians 3:19-26"
       code: gal
       ch: 3
       v: 19
       line: "The law cannot give us life. It shows us our sin, to bring us to Christ, so that we might be put right with God through faith in Him."
+    - title: "How God would have us live"
+      ref: "Romans 13:8-10; 1 John 5:1-5"
+      code: rom
+      ch: 13
+      v: 8
+      line: "God’s law is good, and it still shows every one of us how He would have us live. Those who trust in Christ are no longer condemned by it, and God’s Spirit makes them willing to keep it, out of love: “his commandments are not grievous” (1 John 5:3), that is, not a heavy burden."
   note: "You can <a href=\"/basics/tencommandments/\">read the Ten Commandments</a> on this site, with some of their words explained."
 
 - id: men-and-women-of-faith
