@@ -93,7 +93,7 @@
       line: "The town where the promised King would be born, named some seven hundred years before His birth."
 
 - id: god-rescues-his-people
-  title: "God rescues His people"
+  title: "God rescues and leads His people"
   passages:
     - title: "The burning bush"
       ref: "Exodus 3:1-22"
@@ -113,6 +113,18 @@
       ch: 14
       v: 1
       line: "God opens a way through the sea for Israel, and the army of Egypt is drowned behind them."
+    - title: "Bread from heaven"
+      ref: "Exodus 16:1-36"
+      code: exo
+      ch: 16
+      v: 1
+      line: "The people are hungry in the wilderness, and God sends them bread from heaven, called manna, every day but the seventh. Jesus later called Himself the true bread from heaven (John 6:32-35)."
+    - title: "Forty years in the wilderness"
+      ref: "Numbers 13:1 to 14:45"
+      code: num
+      ch: 13
+      v: 1
+      line: "At the edge of the land God had promised them, the people are afraid and will not trust Him to bring them in. They must wander for forty years, until that generation has died; but God promises to bring their children in."
     - title: "The walls of Jericho"
       ref: "Joshua 6:1-27"
       code: jos
@@ -132,6 +144,42 @@
       v: 1
       line: "Daniel goes on praying to God though the law forbids it, and God shuts the lions’ mouths."
   note: "The greatest rescue of all is God’s rescue of sinners through His Son: see <a href=\"#jesus-death-burial-resurrection\">Jesus’ death, burial and resurrection</a>, below."
+
+- id: god-gives-his-law
+  title: "God gives His law"
+  intro: "Before God gave Israel His commandments, He reminded them that He had already rescued them: “I <em>am</em> the LORD thy God, which have brought thee out of the land of Egypt, out of the house of bondage” (Exodus 20:2, KJV), that is, out of slavery. It is the same with the good news. God does not rescue people from their sins because they have kept His law, for no one has, except Jesus Christ. He rescues all who trust in Christ, and then they seek to keep His law, out of love and thankfulness to Him."
+  passages:
+    - title: "Mount Sinai and the Ten Commandments"
+      ref: "Exodus 19:1 to 20:21"
+      code: exo
+      ch: 19
+      v: 1
+      line: "The mountain smokes and shakes as God comes down upon it in fire, and speaks His commandments aloud to the nation of Israel."
+    - title: "The golden calf"
+      ref: "Exodus 32:1-35; Exodus 34:1-9"
+      code: exo
+      ch: 32
+      v: 1
+      line: "While Moses is still on the mountain, the people make an idol of gold and worship it. Moses breaks the tablets of stone on which God had written His law, and pleads with God to forgive them. God, who is “merciful and gracious”, has the tablets made again."
+    - title: "The Ten Commandments repeated"
+      ref: "Deuteronomy 5:1-33"
+      code: deu
+      ch: 5
+      v: 1
+      line: "Nearly forty years later, as a new generation is about to enter the land God had promised them, Moses repeats the Ten Commandments and calls on them to remember what God has done."
+    - title: "The two great commandments"
+      ref: "Matthew 22:34-40"
+      code: mat
+      ch: 22
+      v: 34
+      line: "Jesus sums up the whole law: to love God with all our heart, soul and mind, and to love our neighbour as ourselves."
+    - title: "What the law is for"
+      ref: "Galatians 3:19-26"
+      code: gal
+      ch: 3
+      v: 19
+      line: "The law cannot give us life. It shows us our sin, to bring us to Christ, so that we might be put right with God through faith in Him."
+  note: "You can <a href=\"/basics/tencommandments/\">read the Ten Commandments</a> on this site, with some of their words explained."
 
 - id: men-and-women-of-faith
   title: "Men and women of faith"
