@@ -137,6 +137,12 @@
   title: "Men and women of faith"
   intro: "Their faith was trust in God and in His promises, often when everything around them seemed to say otherwise."
   passages:
+    - title: "Sarah"
+      ref: "Genesis 18:1-15; Genesis 21:1-7"
+      code: gen
+      ch: 18
+      v: 1
+      line: "Abraham’s wife, long past the age for having children, laughs when she hears that she will have a son. But she comes to trust the One who promised it, and Isaac is born."
     - title: "Joseph and his coat of many colours"
       ref: "Genesis 37:1-36; Genesis 39:1 to 45:28"
       code: gen
@@ -161,6 +167,12 @@
       ch: 1
       v: 1
       line: "A young widow from another nation, who trusted the God of Israel and became the great-grandmother of King David."
+    - title: "Hannah"
+      ref: "1 Samuel 1:1 to 2:11"
+      code: 1sa
+      ch: 1
+      v: 1
+      line: "Childless and in tears, she asks God for a son, and promises to give him back to God. Her son is Samuel, who becomes a prophet (one who brought God’s word to the people)."
     - title: "David and Goliath"
       ref: "1 Samuel 17:1-58"
       code: 1sa
@@ -179,12 +191,30 @@
       ch: 18
       v: 1
       line: "One prophet of the LORD (a man who brought God’s word to the people) against four hundred and fifty prophets of Baal, a god of the nations around Israel: who will answer by fire?"
+    - title: "Queen Esther"
+      ref: "Esther 1:1 to 10:3"
+      code: est
+      ch: 1
+      v: 1
+      line: "A Jewish orphan becomes queen of Persia (modern Iran). When all her people are to be killed, she asks them to fast with her, and risks her life to plead for them before the king."
     - title: "Job"
       ref: "Job 1:1 to 2:13; Job 42:1-17"
       code: job
       ch: 1
       v: 1
       line: "A man who fears God loses his children, his wealth and his health, and is not told why. In the end, the LORD blesses him even more than at the beginning."
+    - title: "Mary, the mother of Jesus"
+      ref: "Luke 1:26-56"
+      code: luk
+      ch: 1
+      v: 26
+      line: "The angel Gabriel tells her that, though a virgin, she will bear the Son of God. She takes God at His word, and praises Him as her Saviour."
+    - title: "The woman of Canaan"
+      ref: "Matthew 15:21-28"
+      code: mat
+      ch: 15
+      v: 21
+      line: "A mother from another nation begs Jesus to help her suffering daughter, and will not give up even when He seems to turn her away. He tells her that her faith is great, and her daughter is healed."
 
 - id: sin-and-turning-back-to-god
   title: "Sin and turning back to God"
