@@ -5,6 +5,15 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.37.0 (28th December, A.D. 2026) - Accordion sections close with a tap
+-------------------------------------------------------------------------------
+New (site-wide, TPL Accordion Style): a click or tap anywhere in the text of an open section closes it, as the explainer
+  boxes already do, with the same guard against scrolling touches, the same "Section closed. Reopen" bar, and a line at the
+  foot of the section to say so (_layouts/default.html, assets/css/style.css). Used on /basics/, the Confession in
+  /deeper/ and the Believing Prayer study.
+Note: only the smallest section closes. One that holds smaller sections, such as a chapter of questions, still closes by
+  its heading or by #close all.
+
 Version 7.36.0 (25th December, A.D. 2026) - Question labels become lozenges
 --------------------------------------------------------------------------
 Changed (site-wide, TPL Explainer): the question line of every explainer box is now a lozenge, a label with round ends and

@@ -338,6 +338,9 @@ details.head[open]>summary::after{content:"\2212"}
 @media (hover:hover){details.head>summary:hover h3{text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.18em}}
 details.head[open]{padding-bottom:1.25em}
 details.head[open]>summary{margin-bottom:.4em}
+/* TPL Accordion close (v7.37.0): a click or tap anywhere in the text of an open section closes it, as in the TPL Explainer (script in default.html). This muted line at its foot says so. A section that holds smaller sections closes by its heading only, so it has no line. Not printed. */
+details.head[open]::after,details.part[open]:not(:has(details.head,details.part))::after{content:"Tap or click anywhere in this section to close it.";display:block;padding-top:.8em;font-style:italic;font-size:.75em;line-height:1.4;color:var(--muted)}
+@media print{details.head[open]::after,details.part[open]::after{display:none!important}}
 /* TPL Explainer (v7.1): an optional closed box inside an article or post: <details class="explainer"> with a plain question in its <summary>. Opens for printing (script in default.html). */
 details.explainer{margin:0 0 1em}
 /* TPL Explainer label (v7.22.0; first used on #thecut in 7.19.0; a lozenge since 7.36.0): the question line is a label with round ends and a round black + (- when open), so it looks tappable.
