@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "6.12"
+    date: 2026-12-28
+    note: "Question 14 now says that God hears anyone who turns from their sin to Him and asks for mercy, so that no one takes it to mean that asking is all."
   - version: "6.11"
     date: 2026-12-27
     note: "Q. 39: “wrath”, the Bible’s own word, replaces “anger” in the sentence on the cross, with a few words to explain it. The sentence now also says that Christ bore it in His human body and soul."
@@ -277,7 +280,7 @@ This study is my attempt to explain the verse biblically, letting the events aro
 </details>
 <details class="head" id="q-14">
 <summary><h3><span class="para-no q-no">Q. 14.</span> Is there any prayer God will hear from someone who does not yet know Him?</h3></summary>
-<p>A. Yes, and gladly. God has promised to hear anyone, from anywhere, who turns to Him and asks for mercy, like the tax collector who prayed, “God be merciful to me a sinner.” No one who comes to Him in that way is ever turned away.</p>
+<p>A. Yes, and gladly. God has promised to hear anyone, from anywhere, who turns from their sin to Him and asks for mercy, like the tax collector who prayed, “God be merciful to me a sinner.” No one who comes to Him in that way is ever turned away.</p>
 <p><em>Bible references: Luke 18:13-14; Romans 10:13; Isaiah 55:6-7; John 6:37.</em></p>
 </details>
 <details class="head" id="q-15">
