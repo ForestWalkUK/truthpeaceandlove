@@ -124,7 +124,7 @@
       code: dan
       ch: 3
       v: 1
-      line: "Three men, Shadrach, Meshach and Abednego, refuse to worship a king’s golden image and are thrown into a blazing furnace. God brings them out unharmed."
+      line: "Three men, Shadrach, Meshach and Abednego, refuse to worship a king’s golden image and are thrown into a blazing furnace. The king sees a fourth figure walking with them in the fire, “like the Son of God”, and God brings them out unharmed."
     - title: "Daniel in the lions’ den"
       ref: "Daniel 6:1-28"
       code: dan
@@ -293,6 +293,12 @@
 - id: miracles-of-jesus
   title: "Miracles of Jesus"
   passages:
+    - title: "Jesus turns water into wine"
+      ref: "John 2:1-11"
+      code: jhn
+      ch: 2
+      v: 1
+      line: "At a wedding the wine runs out, and Jesus turns water into the best wine of the feast. It is the first of His miracles: it shows His glory, and His followers believe in Him."
     - title: "The storm stilled"
       ref: "Mark 4:35-41"
       code: mar
@@ -396,12 +402,24 @@
       ch: 1
       v: 1
       line: "Jesus returns to heaven; ten days later, at the Jewish feast of Pentecost, the Holy Spirit is poured out, and three thousand people believe in one day."
+    - title: "Cornelius, a Roman officer"
+      ref: "Acts 10:1-48"
+      code: act
+      ch: 10
+      v: 1
+      line: "God sends Peter, one of Jesus’ first followers, to the house of a Gentile (someone who is not Jewish). As he tells those gathered there about Christ, the Holy Spirit is poured out on them too: the good news is for every nation."
+    - title: "Paul’s missionary journeys"
+      ref: "Acts 13:1 to 14:28; Acts 15:36 to 18:22; Acts 18:23 to 21:17"
+      code: act
+      ch: 13
+      v: 1
+      line: "Paul, who had once hunted down the followers of Jesus, makes three long journeys by land and sea to tell people of Him, and churches begin in many of the places he visits."
     - title: "Paul at Athens"
       ref: "Acts 17:16-34"
       code: act
       ch: 17
       v: 16
-      line: "Paul tells the thinkers of Athens about the God who made the world, and calls them to turn from their sin to Him."
+      line: "On the second of these journeys, Paul tells the thinkers of Athens about the God who made the world, and calls them to turn from their sin to Him."
 
 - id: the-good-news-explained-1
   title: "The good news explained (1)"
