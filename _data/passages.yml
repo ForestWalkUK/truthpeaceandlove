@@ -21,7 +21,7 @@
       ch: 1
       v: 1
       line: "How God made the heavens and the earth in six days, and the first man and woman."
-    - title: "The Fall"
+    - title: "Adam and Eve: the Fall"
       ref: "Genesis 3:1-24"
       code: gen
       ch: 3
@@ -33,7 +33,7 @@
       ch: 4
       v: 1
       line: "The first murder, and God’s warning to Cain before it."
-    - title: "The Flood"
+    - title: "Noah’s ark and the Flood"
       ref: "Genesis 6:5 to 9:17"
       code: gen
       ch: 6
@@ -107,7 +107,7 @@
       ch: 12
       v: 1
       line: "The blood of a lamb on the doorposts, and the night God passed over the homes it marked."
-    - title: "The crossing of the Red Sea"
+    - title: "Moses and the parting of the Red Sea"
       ref: "Exodus 14:1-31"
       code: exo
       ch: 14
@@ -119,6 +119,12 @@
       ch: 6
       v: 1
       line: "A city’s walls fall at God’s word, and Rahab, who had trusted Him, is spared with her family."
+    - title: "The fiery furnace"
+      ref: "Daniel 3:1-30"
+      code: dan
+      ch: 3
+      v: 1
+      line: "Three men, Shadrach, Meshach and Abednego, refuse to worship a king’s golden image and are thrown into a blazing furnace. God brings them out unharmed."
     - title: "Daniel in the lions’ den"
       ref: "Daniel 6:1-28"
       code: dan
@@ -131,12 +137,24 @@
   title: "Men and women of faith"
   intro: "Their faith was trust in God and in His promises, often when everything around them seemed to say otherwise."
   passages:
-    - title: "Joseph"
+    - title: "Joseph and his coat of many colours"
       ref: "Genesis 37:1-36; Genesis 39:1 to 45:28"
       code: gen
       ch: 37
       v: 1
-      line: "Sold as a slave by his brothers, raised to rule in Egypt, and used by God to save many lives."
+      line: "His father’s favourite son, envied by his brothers and sold as a slave; but God raised him to rule in Egypt, and used him to save many lives."
+    - title: "Gideon and his three hundred men"
+      ref: "Judges 6:1 to 7:25"
+      code: jdg
+      ch: 6
+      v: 1
+      line: "By his own account the least in his family, he is sent to free Israel from its enemies. God cuts his army to three hundred, so that no one can boast that they saved themselves."
+    - title: "Samson and Delilah"
+      ref: "Judges 13:1 to 16:31"
+      code: jdg
+      ch: 13
+      v: 1
+      line: "God gives Samson great strength, but Delilah, the woman he loves, betrays him to his enemies, who blind and chain him. He prays for strength once more, and brings their building down on them and on himself."
     - title: "Ruth"
       ref: "Ruth 1:1 to 4:22"
       code: rth
@@ -161,6 +179,12 @@
       ch: 18
       v: 1
       line: "One prophet of the LORD (a man who brought God’s word to the people) against four hundred and fifty prophets of Baal, a god of the nations around Israel: who will answer by fire?"
+    - title: "Job"
+      ref: "Job 1:1 to 2:13; Job 42:1-17"
+      code: job
+      ch: 1
+      v: 1
+      line: "A man who fears God loses his children, his wealth and his health, and is not told why. In the end, the LORD blesses him even more than at the beginning."
 
 - id: sin-and-turning-back-to-god
   title: "Sin and turning back to God"
@@ -171,7 +195,7 @@
       ch: 6
       v: 1
       line: "The prophet Isaiah (one who brought God’s word to the people) sees God’s holiness, cries out at his own sin, and is cleansed."
-    - title: "David’s sin"
+    - title: "David and Bathsheba"
       ref: "2 Samuel 11:1 to 12:31"
       code: 2sa
       ch: 11
@@ -183,12 +207,12 @@
       ch: 51
       v: 1
       line: "The prayer David wrote afterwards, asking God to wash him from his sin and give him a clean heart."
-    - title: "Jonah"
+    - title: "Jonah and the whale"
       ref: "Jonah 1:1 to 4:11"
       code: jon
       ch: 1
       v: 1
-      line: "A prophet runs away from God, and a whole city turns from its sin when he at last brings God’s warning."
+      line: "A prophet (one who brought God’s word to the people) runs away from God, and is swallowed by a great fish and brought back alive. When he at last gives God’s warning, a whole city turns from its sin."
     - title: "Saul’s conversion"
       ref: "Acts 9:1-22"
       code: act
@@ -211,6 +235,12 @@
       ch: 2
       v: 1
       line: "Born in Bethlehem and laid in a manger, while angels bring the news to shepherds."
+    - title: "The wise men"
+      ref: "Matthew 2:1-12"
+      code: mat
+      ch: 2
+      v: 1
+      line: "Men from the east follow a star to the young child Jesus, worship Him, and give Him gold, frankincense and myrrh."
     - title: "The Sermon on the Mount"
       ref: "Matthew 5:1 to 7:29"
       code: mat
@@ -245,13 +275,19 @@
       ch: 6
       v: 1
       line: "Five loaves and two fishes feed a great crowd, with twelve baskets left over."
+    - title: "Jesus walks on the water"
+      ref: "Matthew 14:22-33"
+      code: mat
+      ch: 14
+      v: 22
+      line: "Jesus comes to His followers across the sea at night. Peter steps out to meet Him, begins to sink, and is caught."
     - title: "The man born blind"
       ref: "John 9:1-41"
       code: jhn
       ch: 9
       v: 1
       line: "Jesus gives sight to a man blind from birth, who will not deny what Jesus has done for him."
-    - title: "Lazarus raised"
+    - title: "Lazarus raised from the dead"
       ref: "John 11:1-57"
       code: jhn
       ch: 11
@@ -274,7 +310,7 @@
       ch: 10
       v: 25
       line: "Who is my neighbour? A man from a despised people shows mercy where two religious men passed by."
-    - title: "The lost son"
+    - title: "The prodigal (wasteful) son"
       ref: "Luke 15:11-32"
       code: luk
       ch: 15

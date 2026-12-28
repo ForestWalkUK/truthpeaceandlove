@@ -40,6 +40,8 @@ The four Gospels, Matthew, Mark, Luke and John, are the accounts of the life of 
 
 The Bible is a large book, and it can be hard to know where to start. Here are some of its best-known passages, from its first book to its last, gathered under headings. Tap or click a heading to open it.
 
+You may have heard of some of these already: [Adam and Eve](#in-the-beginning), [Noah’s ark](#in-the-beginning), [Joseph and his coat of many colours](#men-and-women-of-faith), [Moses and the Red Sea](#god-rescues-his-people), [Samson and Delilah](#men-and-women-of-faith), [David and Goliath](#men-and-women-of-faith), [Daniel in the lions’ den](#god-rescues-his-people), or [Jonah and the whale](#sin-and-turning-back-to-god). The Bible records them not as legends, but as history.
+
 This is not a complete list: it is a small selection, to help you make a start. There is much more in the Bible than any list can hold.
 
 For now, these passages open on another website, in a new tab, and I am sorry to send you away from this site to read them. I have asked for permission to show the whole of the King James Bible (the Authorised Version, the English translation I quote on this site) here, and I hope, God willing, to do so in future.
