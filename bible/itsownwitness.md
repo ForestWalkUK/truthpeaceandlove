@@ -8,6 +8,9 @@ order: 2
 permalink: /bible/itsownwitness/
 hash_heads: false
 changes:
+  - version: "1.2"
+    date: 2026-12-30
+    note: "The Old Testament is now described as written before Jesus was born, and the New Testament as written after Jesus ascended to heaven."
   - version: "1.1"
     date: 2026-12-18
     note: "Under ‘What the Lord Jesus said’, the sentence after Matthew 4:4 now says only what that verse says: that we need God’s word to live, as truly as we need bread."
@@ -20,7 +23,7 @@ If you wanted to know whether a witness could be trusted, one of the first thing
 
 ## Breathed out by God
 
-Paul was one of the first followers of Jesus Christ, and the writer of many of the letters in the New Testament (the second part of the Bible, written after Christ came). Near the end of his life he wrote to Timothy, a younger man whom he had taught. He reminded Timothy that he had known the Bible since he was a child, and then said this about it:
+Paul was one of the first followers of Jesus Christ, and the writer of many of the letters in the New Testament (the second part of the Bible, written after Jesus ascended to heaven). Near the end of his life he wrote to Timothy, a younger man whom he had taught. He reminded Timothy that he had known the Bible since he was a child, and then said this about it:
 
 > All scripture *is* given by inspiration of God, and *is* profitable for doctrine, for reproof, for correction, for instruction in righteousness: That the man of God may be perfect, throughly furnished unto all good works. (2 Timothy 3:16-17, KJV)
 
@@ -30,7 +33,7 @@ He also said what it is for: to teach us what is true, to show us where we are w
 
 ## Moved by God
 
-If God gave the Bible, how did men come to write it? Peter, one of the twelve men whom Jesus chose to be His closest followers, answered that question. He was writing about the prophets, the men through whom God spoke His messages, in the Old Testament (the first part of the Bible, written before Christ came):
+If God gave the Bible, how did men come to write it? Peter, one of the twelve men whom Jesus chose to be His closest followers, answered that question. He was writing about the prophets, the men through whom God spoke His messages, in the Old Testament (the first part of the Bible, written before Jesus was born):
 
 > For the prophecy came not in old time by the will of man: but holy men of God spake *as they were* moved by the Holy Ghost. (2 Peter 1:21, KJV)
 

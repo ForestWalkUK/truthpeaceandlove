@@ -1,6 +1,9 @@
 ---
 title: "Afraid of the Dark? Halloween and the Light of the World"
 changes:
+  - version: "1.35"
+    date: 2026-12-30
+    note: "The section you can open about confessing to a priest now begins its answer with “No”."
   - version: "1.34"
     date: 2026-12-25
     note: "The question in the section you can open about confessing to a priest is now shorter. The answer is unchanged."

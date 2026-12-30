@@ -5,6 +5,9 @@ document: catechism
 document_label: study
 before_note: catechism-meaning.html
 changes:
+  - version: "6.13"
+    date: 2026-12-30
+    note: "The section you can open about confessing to a priest now begins its answer with “No”."
   - version: "6.12"
     date: 2026-12-28
     note: "Question 14 now says that God hears anyone who turns from their sin to Him and asks for mercy, so that no one takes it to mean that asking is all."

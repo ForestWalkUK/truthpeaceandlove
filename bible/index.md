@@ -29,8 +29,8 @@ Yet the Bible claims that behind all these writers stands one Author, God Himsel
 
 The Bible has two parts:
 
-- **The Old Testament**, the first part of the Bible, written before Christ came, mostly in Hebrew, with a few chapters in Aramaic.
-- **The New Testament**, the second part of the Bible, written after Christ came, in Greek.
+- **The Old Testament**, the first part of the Bible, written before Jesus was born, mostly in Hebrew, with a few chapters in Aramaic.
+- **The New Testament**, the second part of the Bible, written after Jesus ascended to heaven, in Greek.
 
 On this site I quote the Authorised Version, also called the King James Bible, an English translation first published in 1611. Its English is older than ours, so where a quotation may be hard to follow, I explain it. For the moment, the four Gospels on this site are shown in an earlier English translation, the Geneva Bible of 1599, with only its spelling brought up to date ([about this text](/gospels/#about-this-text)).
 

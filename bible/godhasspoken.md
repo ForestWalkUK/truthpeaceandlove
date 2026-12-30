@@ -8,6 +8,9 @@ order: 1
 permalink: /bible/godhasspoken/
 hash_heads: false
 changes:
+  - version: "1.2"
+    date: 2026-12-30
+    note: "The prophets are now described as “men, and some women”."
   - version: "1.1"
     date: 2026-12-11
     note: "Made clearer that the Bible speaks of Jesus Christ from beginning to end (Luke 24:27), with His coming, life, death, resurrection and return to heaven at its centre."
@@ -92,7 +95,7 @@ But God has not stopped there. He has also spoken in words, which tell us what H
 
 “The law of the LORD” and “the testimony of the LORD” here mean God’s teaching, given in words. David was saying that it is without fault, that it turns a person back to God, and that it makes even the simplest of us wise.
 
-The Bible says that God spoke these words first through the prophets, the men through whom He gave His messages over many centuries, and then, last and fullest, through His own Son:
+The Bible says that God spoke these words first through the prophets (the men, and some women, through whom He gave His messages over many centuries), and then, last and fullest, through His own Son:
 
 > God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets, Hath in these last days spoken unto us by *his* Son, whom he hath appointed heir of all things, by whom also he made the worlds; (Hebrews 1:1-2, KJV)
 
