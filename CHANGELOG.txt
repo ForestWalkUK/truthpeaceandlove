@@ -5,6 +5,14 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.38.0 (29th December, A.D. 2026) - A style for public corrections
+--------------------------------------------------------------------------
+New: a public correction can stand at the foot of a section on /basics/, in a closed explainer box (details.correction,
+  assets/css/style.css). A group in _data/passages.yml can have a "correction" and a "correction_date"
+  (_includes/passage-list.html).
+Corrected (/basics/): "The church begins" is now "The good news goes out to all nations", with a note to say why. The old
+  title suggested that God had no church before Pentecost (Acts 7:38). The section's id is changed to match.
+
 Version 7.37.0 (28th December, A.D. 2026) - Accordion sections close with a tap
 -------------------------------------------------------------------------------
 New (site-wide, TPL Accordion Style): a click or tap anywhere in the text of an open section closes it, as the explainer

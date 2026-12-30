@@ -1,7 +1,8 @@
 # Bible passages listed on /basics/ (_includes/passage-list.html), since 7.28.0.
 # Each group becomes one closed section in the TPL Accordion Style; groups and passages show in the order given here.
 # Group:   id (the section's web address anchor, lower case with hyphens), title, intro (optional, before the list),
-#          note (optional, after the list; may hold a link), passages.
+#          note (optional, after the list; may hold a link), correction and correction_date (optional,
+#          since 7.38.0: a public correction, last in the section, in a closed explainer box), passages.
 # Passage: title, ref (shown in brackets; write a range that crosses into another chapter with "to", as in
 #          "Genesis 6:5 to 9:17", because VerseClick misreads "Genesis 6:5-9:17" as Genesis 6:5-9; always give verses, as in
 #          "Genesis 3:1-24", because VerseClick ignores a whole chapter such as "Genesis 3"), code, ch and v (book
@@ -447,8 +448,8 @@
       v: 16
       line: "The risen Lord sends His followers to teach all nations."
 
-- id: the-church-begins
-  title: "The church begins"
+- id: good-news-to-all-nations
+  title: "The good news goes out to all nations"
   passages:
     - title: "The ascension and Pentecost"
       ref: "Acts 1:1 to 2:47"
@@ -474,6 +475,8 @@
       ch: 17
       v: 16
       line: "On the second of these journeys, Paul tells the thinkers of Athens about the God who made the world, and calls them to turn from their sin to Him."
+  correction_date: "December 2026"
+  correction: "I first called this section “The church begins”. That was a mistake, and I am sorry for it. The church is the people God has called together to be His own and to worship Him, and He had such a people long before Jesus was born. The Bible speaks of “the church in the wilderness” (Acts 7:38, KJV), meaning the people of Israel in the time of Moses, after God had brought them out of slavery in Egypt. The church did not begin in the events listed here. What was new was that the good news of Christ was now to be taken to every nation."
 
 - id: the-good-news-explained-1
   title: "The good news explained (1)"

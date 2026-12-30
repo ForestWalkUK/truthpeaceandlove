@@ -221,6 +221,9 @@ blockquote p:last-child{margin-bottom:0}
 .creed p.opener>span:nth-child(-n+2){padding-left:0;text-indent:0}
 /* Bible passage lists on /basics/ (7.28.0), and the word lists in #basics explainer boxes, spaced like paragraphs. */
 ul.passages li{margin-bottom:.6em}
+/* Correction (v7.38.0): a public correction at the foot of a section, in a TPL Explainer box. While it is open, only its own closing line shows, not the section's too. */
+details.explainer.correction{margin:1.5em 0 0}
+details.part[open]:has(>details.correction[open])::after{display:none!important}
 ul.wordlist li{margin-bottom:.9em}
 /* A small table setting two things side by side (7.35.0). The wrapper takes an explainer box's indent and grey line. */
 div.compare{margin:0 0 1.2em}
