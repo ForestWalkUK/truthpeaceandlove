@@ -8,6 +8,9 @@ order: 2
 permalink: /bible/itsownwitness/
 hash_heads: false
 changes:
+  - version: "1.3"
+    date: 2026-12-30
+    note: "The prophets are now described as men, and some women, through whom God spoke His messages."
   - version: "1.2"
     date: 2026-12-30
     note: "The Old Testament is now described as written before Jesus was born, and the New Testament as written after Jesus ascended to heaven."
@@ -33,7 +36,7 @@ He also said what it is for: to teach us what is true, to show us where we are w
 
 ## Moved by God
 
-If God gave the Bible, how did men come to write it? Peter, one of the twelve men whom Jesus chose to be His closest followers, answered that question. He was writing about the prophets, the men through whom God spoke His messages, in the Old Testament (the first part of the Bible, written before Jesus was born):
+If God gave the Bible, how did men come to write it? Peter, one of the twelve men whom Jesus chose to be His closest followers, answered that question. He was writing about the prophets, the men, and some women, through whom God spoke His messages, in the Old Testament (the first part of the Bible, written before Jesus was born):
 
 > For the prophecy came not in old time by the will of man: but holy men of God spake *as they were* moved by the Holy Ghost. (2 Peter 1:21, KJV)
 
