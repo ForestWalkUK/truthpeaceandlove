@@ -24,6 +24,7 @@ Guidance for Claude Code working in this repository. This repository is public: 
 
 - British English.
 - Curly (typographic) quotation marks and apostrophes in site text. Straight ones only in code, front matter syntax, HTML attributes and Liquid.
+- Name the translation “Authorised (King James) Version”, following the Trinitarian Bible Society. Use sense with the context: a shorter “Authorised Version” will do where the full name would be repetitive or absurd, usually once it has been given. A part that may be read by itself (such as an explainer box) gives the full name at its first mention. Carl calls a tap-a-word note a “TTC” (tap-to-click).
 - Scripture is quoted from the Authorised (King James) Version, keeping the translators' italic words in italics. Never quote Scripture from memory: use the exact text Carl supplies, and ask if it is missing.
 - Verse ranges use a normal hyphen (Isaiah 46:9-10), never an en dash, so that VerseClick recognises them.
 - Type LORD and KJV normally in capitals: the layout sets them in small capitals automatically. Avoid LORD or KJV in capitals inside web addresses.

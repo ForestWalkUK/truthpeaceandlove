@@ -28,4 +28,4 @@ Elsewhere on this site I quote the Authorised Version, also called the King Jame
 
 The spelling was modernised for this site with the help of Claude, an AI assistant made by Anthropic, working from an original-spelling text that [eBible.org](https://ebible.org/) makes freely available to everyone as a public domain work. You can read more about how AI is used on this site in [How this site is written]({{ '/how-this-site-is-written/' | relative_url }}).
 
-[Why do I use the King James and Geneva Bibles?]({{ '/bible/#why-these-translations' | relative_url }})
+[Why do I use the King James and Geneva Bibles?]({{ '/quotations/#why-these-translations' | relative_url }})
