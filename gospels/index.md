@@ -25,3 +25,5 @@ These pages use the Geneva Bible, in its 1599 edition. The words are the 1599 wo
 Elsewhere on this site I quote the Authorised Version, also called the King James Bible, an English translation first published in 1611. For the Gospels I have used the Geneva Bible instead, for a practical reason. In Britain, the rights in the Authorised Version belong to the Crown (the monarchy), and Cambridge University Press looks after them on its behalf. A limited number of verses may be quoted without asking, but whole books need written permission. I have asked for permission to use the whole of the Authorised Version on this site, and I am waiting to hear whether it will be given, and on what terms.
 
 The spelling was modernised for this site with the help of Claude, an AI assistant made by Anthropic, working from an original-spelling text that [eBible.org](https://ebible.org/) makes freely available to everyone as a public domain work. You can read more about how AI is used on this site in [How this site is written]({{ '/how-this-site-is-written/' | relative_url }}).
+
+[Why do I use the King James and Geneva Bibles?]({{ '/bible/#why-these-translations' | relative_url }})

@@ -1,0 +1,11 @@
+{%- comment -%}
+Tap-a-word note: a word with a dotted underline which opens a short note at the foot of the screen.
+Use it inside a line of text (see CLAUDE.md):
+  include tap-note.html word="Reformation" id="note-reformation" note="..."
+word: the words shown in the text. id: unique on the page. note: phrasing content only (text, <em>, <a>), never <p> or a list.
+after: optional punctuation that follows the word, such as after=",". It keeps the mark on the same line as the word.
+It uses the HTML popover attribute, so it needs no script of its own. Keep the output on one line with nothing
+before or after it, or a space appears before the punctuation that follows the word.
+{%- endcomment -%}
+{%- if include.after -%}<span class="tap-keep">{%- endif -%}
+<button type="button" class="tap-word" popovertarget="{{ include.id }}">{{ include.word }}</button><span popover class="tap-note" id="{{ include.id }}"><span class="tap-text">{{ include.note }}</span><span class="tap-foot"><span class="tap-hint">Click outside this note to close</span><button type="button" class="tap-close" popovertarget="{{ include.id }}" popovertargetaction="hide">Close</button></span></span>{%- if include.after -%}{{ include.after }}</span>{%- endif -%}

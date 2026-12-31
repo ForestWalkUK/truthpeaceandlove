@@ -381,6 +381,22 @@ details.explainer[open]{margin-bottom:1em}
 details.explainer[open]::after{content:"Tap or click anywhere in this section to close it.";display:block;margin:0 0 0 3.333em;padding:.8em 0 0 1.2em;border-left:1px solid var(--muted);font-style:italic;font-size:.75em;line-height:1.4;color:var(--muted)}
 @media (max-width:40em){details.explainer[open]::after{margin-left:1.333em;padding-left:.533em}}
 @media print{details.explainer[open]::after{display:none}}
+/* Tap-a-word note (_includes/tap-note.html): a word with a dotted underline opens a note in a small panel at the foot of the screen, using the HTML popover attribute. The panel is in the browser's top layer, so the round up button cannot cover it. A browser without popover support ignores every :popover-open rule and shows the note in the line, in square brackets, with no Close button. */
+.tap-word{display:inline;margin:0;padding:0;border:0;background:transparent;color:inherit;font:inherit;font-variant:inherit;letter-spacing:inherit;text-align:inherit}
+@supports selector(:popover-open){.tap-word{cursor:pointer;text-decoration:underline dotted;text-decoration-thickness:2px;text-underline-offset:.22em}}
+.tap-keep{white-space:nowrap}
+.tap-note{white-space:normal}
+.tap-note::before{content:" ["}
+.tap-note::after{content:"]"}
+.tap-hint,.tap-close{display:none}
+.tap-note:popover-open{position:fixed;inset:auto 0 calc(10px + env(safe-area-inset-bottom,0px)) 0;margin:0 auto;box-sizing:border-box;width:min(34em,calc(100% - 20px));height:fit-content;max-height:75vh;overflow:hidden;display:flex;flex-direction:column;padding:1em 1.1em;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font-style:normal;font-weight:400;font-variant:normal;letter-spacing:normal;line-height:1.5;text-align:left;text-indent:0;white-space:normal;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+.tap-note:popover-open .tap-text{display:block;min-height:0;overflow:auto;overscroll-behavior:contain}
+.tap-note:popover-open::before,.tap-note:popover-open::after{content:none}
+.tap-note:popover-open .tap-foot{flex:0 0 auto;display:flex;align-items:center;gap:1em;margin:.8em 0 0}
+@media (hover:hover) and (pointer:fine){.tap-note:popover-open .tap-hint{display:block;font-style:italic;font-size:.75em;line-height:1.4;color:var(--muted)}}
+.tap-note:popover-open .tap-close{flex:0 0 auto;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin:0 0 0 auto;padding:0 16px;border:2px solid var(--ink);border-radius:0;background:var(--paper);color:var(--ink);font:inherit;cursor:pointer}
+@media (hover:hover){.tap-note:popover-open .tap-close:hover{background:var(--ink);color:var(--paper)}}
+@media print{.tap-note,.tap-note:popover-open{display:none!important}.tap-word{text-decoration:none!important}}
 /* TPL Explainer Reopen bar (v7.23.0): "Section closed. Reopen" after a tap-close; one shared element made by the script in default.html. Lifted above the floating up button so they never overlap. */
 .explainer-bar{position:fixed;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100% - 2rem);bottom:calc(10px + 56px + .75rem + env(safe-area-inset-bottom,0px));z-index:5;display:flex;align-items:stretch;padding:0;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font:italic 700 .85em/1.25 "Source Sans 3",sans-serif;white-space:nowrap;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
 .explainer-bar.show{opacity:1;visibility:visible}
