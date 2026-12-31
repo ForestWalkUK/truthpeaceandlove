@@ -5,6 +5,11 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.40.1 (31st December 2026) - A post's video returns to its picture
+--------------------------------------------------------------------------
+Changed: when a video in a post has finished, its preview picture shows again, not the last frame (onended="this.load()"
+  on the video).
+
 Version 7.40.0 (31st December 2026) - A video in a post
 -------------------------------------------------------
 New: a post can hold a video (div.post-video, assets/css/style.css). It loads only when the reader presses play, shows a

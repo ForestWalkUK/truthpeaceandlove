@@ -19,7 +19,7 @@ With prayerful wishes for a Happy New Year 2027, here is a short video greeting.
 
 <div class="post-video">
 <p>Video: 29 seconds, with sound. It uses about 2.8 MB of data, and only if you press play. Both its Bible verses are written out below.</p>
-<video controls playsinline preload="none" width="720" height="720" poster="{{ '/assets/images/new-year-2027.jpg' | relative_url }}" aria-label="New Year greeting video, 29 seconds, with music. It shows the two Bible verses quoted on this page, and wishes for a Happy New Year 2027.">
+<video controls playsinline preload="none" onended="this.load()" width="720" height="720" poster="{{ '/assets/images/new-year-2027.jpg' | relative_url }}" aria-label="New Year greeting video, 29 seconds, with music. It shows the two Bible verses quoted on this page, and wishes for a Happy New Year 2027.">
 <source src="/assets/video/New-Year-2027-A-v3.0-720.mp4" type="video/mp4">
 </video>
 </div>
