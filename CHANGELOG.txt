@@ -5,6 +5,17 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.39.0 (31st December, A.D. 2026) - A note that opens from a word
+-------------------------------------------------------------------------
+New: the tap-a-word note (_includes/tap-note.html). A word with a dotted underline opens a short note at the foot of the
+  screen, closed by Close, Esc or a tap outside; with a mouse or trackpad a line beside Close says so. It uses the HTML
+  popover attribute. A browser without it shows the note in the line, in square brackets. Not printed
+  (assets/css/style.css, "Tap-a-word note").
+New (/bible/): an explainer box, "Why do I use the King James and Geneva Bibles?", with notes on three terms. The
+  "About this text" section of /gospels/ links to it.
+Changed: a tap in a tap-a-word note, or the tap outside that closes one, does not close the box or section around it
+  (_layouts/default.html).
+
 Version 7.38.0 (29th December, A.D. 2026) - A style for public corrections
 --------------------------------------------------------------------------
 New: a public correction can stand at the foot of a section on /basics/, in a closed explainer box (details.correction,
