@@ -20,6 +20,8 @@ Here is what Jesus said and did, as told in the four Gospels: Matthew, Mark, Luk
 
 ## About this text {#about-this-text}
 
+The Geneva Bible was first published in 1560. It was made by English-speaking exiles in Geneva, the city of the Reformer John Calvin. It was the first Bible printed in Scotland (1579), where the General Assembly, the highest court of the Church of Scotland, ordered every parish church to obtain a copy. It was much loved by the Puritans, and the Pilgrims, English settlers, took it with them to America on the Mayflower in 1620.
+
 These pages use the Geneva Bible, in its 1599 edition. The words are the 1599 words. Only the spelling has been brought up to date, so that it is easy to read. A few old forms of speech remain as they were, such as *thou*, *hath* and *ye*. Where an old word may puzzle a modern reader, its meaning is given after it in square brackets, like this: bruit <span class="gloss">[<em>report</em>]</span>. The words in brackets are not part of the Bible text.
 
 Elsewhere on this site I quote the Authorised Version, also called the King James Bible, an English translation first published in 1611. For the Gospels I have used the Geneva Bible instead, for a practical reason. In Britain, the rights in the Authorised Version belong to the Crown (the monarchy), and Cambridge University Press looks after them on its behalf. A limited number of verses may be quoted without asking, but whole books need written permission. I have asked for permission to use the whole of the Authorised Version on this site, and I am waiting to hear whether it will be given, and on what terms.
