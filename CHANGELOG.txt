@@ -5,6 +5,11 @@ Note: from now on, every version bump carries its own entry in this file, added 
 commit that raises site_version. This file is not published (it is in the exclude list in
 _config.yml).
 
+Version 7.39.1 (31st December 2026) - Verse pop-ups show in front of a note
+---------------------------------------------------------------------------
+Fixed: with a mouse, the VerseClick pop-up for a Scripture reference inside a tap-a-word note was hidden behind the
+  note. It now shows in front (_layouts/default.html).
+
 Version 7.39.0 (31st December, A.D. 2026) - A note that opens from a word
 -------------------------------------------------------------------------
 New: the tap-a-word note (_includes/tap-note.html). A word with a dotted underline opens a short note at the foot of the
