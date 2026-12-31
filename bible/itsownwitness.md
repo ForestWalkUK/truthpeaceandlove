@@ -8,6 +8,9 @@ order: 2
 permalink: /bible/itsownwitness/
 hash_heads: false
 changes:
+  - version: "1.4"
+    date: 2026-12-31
+    note: "The section ‘What does “inspired” mean?’ has moved here from ‘Why the Bible?’, in place of the link to it."
   - version: "1.3"
     date: 2026-12-30
     note: "The prophets are now described as men, and some women, through whom God spoke His messages."
@@ -30,9 +33,11 @@ Paul was one of the first followers of Jesus Christ, and the writer of many of t
 
 > All scripture *is* given by inspiration of God, and *is* profitable for doctrine, for reproof, for correction, for instruction in righteousness: That the man of God may be perfect, throughly furnished unto all good works. (2 Timothy 3:16-17, KJV)
 
-(“Throughly” is the old form of “thoroughly”.) “Scripture” means the holy writings, the Bible. The words “given by inspiration of God” translate a single Greek word meaning “breathed out by God” (see [What does ‘inspired’ mean?](/bible/#inspired)). The Bible comes from God, as words come out of a person’s mouth.
+(“Throughly” is the old form of “thoroughly”.) “Scripture” means the holy writings, the Bible. The words “given by inspiration of God” translate a single Greek word meaning “breathed out by God”. The Bible comes from God, as words come out of a person’s mouth.
 
 He also said what it is for: to teach us what is true, to show us where we are wrong, to set us right, and to train us in right living, so that the one who belongs to God may be fully equipped for every good work.
+
+<details class="explainer" id="inspired"><summary>What does “inspired” mean?</summary><p>In everyday English, “inspired” usually means full of fresh ideas, as when we call a painting or a speech inspired, but when the Bible speaks of inspiration it means something quite different. The word comes from the Latin <em>spirare</em>, “to breathe”, which also gives us “respiratory”. Where Paul wrote of “inspiration of God”, he used a single Greek word, <em>theopneustos</em>. It joins <em>theos</em>, “God”, to a word meaning “to breathe”, so it means “God-breathed”, or breathed out by God.</p><p>In both languages the word for “spirit” is also the word for “breath”: the Latin <em>spiritus</em>, and the Greek <em>pneuma</em>, which the New Testament uses for the Holy Spirit. The Bible’s claim is that its words came from God as surely as our words come out with our breath.</p></details>
 
 ## Moved by God
 
