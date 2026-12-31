@@ -1,6 +1,9 @@
 ---
 title: "A New Year Greeting for 2027: The Day Is at Hand"
 changes:
+  - version: "1.2"
+    date: 2026-12-31
+    note: "On what becomes of those who will not have peace with God, the post now says, “In the end, those who will not receive peace with God through His Son will be shut out from God’s favour and the eternal, overflowing joy and pleasures of His presence (Psalm 16:11), and will bear His wrath, that is, His just and terrible judgement, in hell for ever (2 Thessalonians 1:9).” A note on “shut out” explains it. The first Bible verse is now introduced with “The video opens with this verse from the Bible”. Of Christ on the cross, it now says, “He bore God’s wrath against sin.” Some of the lettering in the video is stronger, and the line above it now says, “It uses about 3.3 MB of data”."
   - version: "1.1"
     date: 2026-12-31
     note: "The title is now “A New Year Greeting for 2027: The Day Is at Hand”. The paragraph for anyone hurt this past year now says, “or someone has been cruel or violent to you, or has harassed, cheated or robbed you.” It also says, “You need not keep quiet about what was done to you, or put yourself in danger again”, and links to “Must I Forgive Someone Who Isn’t Sorry?”. Matthew 22:11-12 is added beside “like a spotless robe put on them”."
@@ -18,13 +21,13 @@ If this is a dark time for you, or you are in danger, please see the note ([belo
 With prayerful wishes for a Happy New Year 2027, here is a short video greeting. If you would like to read on, there is more below it.
 
 <div class="post-video">
-<p>Video: 29 seconds, with sound. It uses about 2.8 MB of data, and only if you press play. Both its Bible verses are written out below.</p>
+<p>Video: 29 seconds, with sound. It uses about 3.3 MB of data, and only if you press play. Both its Bible verses are written out below.</p>
 <video controls playsinline preload="none" onended="this.load()" width="720" height="720" poster="{{ '/assets/images/new-year-2027.jpg' | relative_url }}" aria-label="New Year greeting video, 29 seconds, with music. It shows the two Bible verses quoted on this page, and wishes for a Happy New Year 2027.">
-<source src="/assets/video/New-Year-2027-A-v3.0-720.mp4" type="video/mp4">
+<source src="/assets/video/New-Year-2027-A-v3.2-720.mp4" type="video/mp4">
 </video>
 </div>
 
-Where will it all end? The first Bible verse in the video tells us:
+Where will it all end? The video opens with this verse from the Bible:
 
 > “The night is far spent, the day is at hand: let us therefore cast off the works of darkness, and let us put on the armour of light.” (Romans 13:12, KJV)
 
@@ -38,13 +41,13 @@ Why is the world like this? The Bible’s answer is sin. Mankind is corrupt in e
 
 Venning meant that sin is no small slip, but rebellion against God Himself. By nature, it comes from the very root of our being. By most people’s standards, many are indeed lovely, selfless, kind and nice, and do all sorts of wonderful works. But God’s standard is infinitely higher: nothing short of perfect purity and holiness, in the hidden places of our hearts as well as in what others can see (1 Samuel 16:7)—for that is how He made us to be (Ecclesiastes 7:29). All have come short of it (Romans 3:23), and no one’s wonderful works can save them (Matthew 7:22-23). Even perfect obedience at every moment would be no more than our duty (Luke 17:10), with nothing left over to make up for past wrongs.
 
-A genuine world of truth, peace and love can come in no other way than when all its inhabitants have peace with God, and with one another—made perfect: God’s standard for us all. In the end, those who will not receive peace with God through His Son will be shut out from Him for ever, in hell, the just punishment of sin (2 Thessalonians 1:9). Nor could they enter the pure new world to come, for they would ruin it, as sin has ruined this one (Revelation 21:27). We cannot make ourselves perfect, or make our own peace with God. But God will do it for everyone who trusts in His Son (Romans 5:1; Philippians 1:6), and He will bring them into that new world.
+A genuine world of truth, peace and love can come in no other way than when all its inhabitants have peace with God, and with one another—made perfect: God’s standard for us all. In the end, those who will not receive peace with God through His Son will be {% include tap-note.html word="shut out" id="note-shut-out" note="Not from God’s presence altogether, for He fills heaven and earth (Jeremiah 23:24). What they lose is God Himself as His people will enjoy Him: the sight of Him in all His love, greatness, purity and beauty (Psalm 27:4; 1 John 3:2), for “in thy presence <em>is</em> fulness of joy” (Psalm 16:11). No loss could be greater. And the punishment itself comes from Him, “in the presence of the Lamb”, the Lord Jesus (Revelation 14:10). The Westminster Larger Catechism, drawn up in the 1640s, speaks of “everlasting separation from the comfortable presence of God”." %} from God’s favour and the eternal, overflowing joy and pleasures of His presence (Psalm 16:11), and will bear His wrath, that is, His just and terrible judgement, in hell for ever (2 Thessalonians 1:9). Nor could they enter the pure new world to come, for they would ruin it, as sin has ruined this one (Revelation 21:27). We cannot make ourselves perfect, or make our own peace with God. But God will do it for everyone who trusts in His Son (Romans 5:1; Philippians 1:6), and He will bring them into that new world.
 
 Perhaps this past year has hurt you: you have lost someone you love, or been ill, or lonely, or someone has been cruel or violent to you, or has harassed, cheated or robbed you. If so, please do not think it means that you have sinned more than others. The Lord Jesus said plainly that it does not (Luke 13:1-5). God has seen it all (Hebrews 4:13). And if someone has wronged you, rest assured, He is not standing idly by (Psalm 10:14). All evil will come to judgement (Ecclesiastes 12:14), and the only question is where that judgement will fall: on the one who did it, or on the Lord Jesus, who bore it in the place of all who trust in Him. You need not keep quiet about what was done to you, or put yourself in danger again. If you are wondering what the Bible says about such things, including forgiveness, this article may help: [“Must I Forgive Someone Who Isn’t Sorry?”]({{ site.baseurl }}{% post_url 2026-12-10-must-i-forgive-someone-who-isnt-sorry %})
 
 You need not pretend to God that all is well. Many of the Psalms, the Bible’s own songs and prayers, were written in deep distress. One begins, “Out of the depths have I cried unto thee, O LORD” (Psalm 130:1, KJV).
 
-And the Lord Jesus knows what sorrow is. The Bible calls Him “a man of sorrows, and acquainted with grief” (Isaiah 53:3, KJV), and when His friend Lazarus had died, and He saw those who loved him weeping, “Jesus wept” (John 11:35, KJV). He went on to suffer more than anyone ever has or will, for on the cross He bore God’s wrath against sin, that is, His just and terrible judgement. He did it voluntarily (John 10:18), in love, to save lost souls (Luke 19:10). Trusting in Him does not take away every trouble in this life, but no trouble can separate those who trust in Him from His love (Romans 8:35-39). He says, “Come unto me, all *ye* that labour and are heavy laden, and I will give you rest” (Matthew 11:28, KJV).
+And the Lord Jesus knows what sorrow is. The Bible calls Him “a man of sorrows, and acquainted with grief” (Isaiah 53:3, KJV), and when His friend Lazarus had died, and He saw those who loved him weeping, “Jesus wept” (John 11:35, KJV). He went on to suffer more than anyone ever has or will, for on the cross He bore God’s wrath against sin. He did it voluntarily (John 10:18), in love, to save lost souls (Luke 19:10). Trusting in Him does not take away every trouble in this life, but no trouble can separate those who trust in Him from His love (Romans 8:35-39). He says, “Come unto me, all *ye* that labour and are heavy laden, and I will give you rest” (Matthew 11:28, KJV).
 
 The second verse in the video speaks of a new beginning:
 
