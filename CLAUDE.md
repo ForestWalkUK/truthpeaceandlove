@@ -54,6 +54,7 @@ Guidance for Claude Code working in this repository. This repository is public: 
         note: "First published."
   First publication is 1.0; each published revision adds an entry at the top, version +0.1, in the SAME commit as the content change. Log any change to what the reader reads (wording, Scripture references, sections added or removed, corrections), not site-wide design changes. Notes use curly quotes and may use *italics*; never use straight double quotes inside a note.
 - In a change-log note, record a wording change only by stating the new wording verbatim. If there is a very good reason not to (for example a long rewritten section or a deletion), raise it with Carl as an issue before writing the note.
+- Historical weight: word every draft to give it the strongest possible historical weight, not resting on the author's own belief alone but, where true, on what the churches of the Reformation believed, or otherwise on corporate, confessional, national, continental or international reception. Check each such claim against a source, and never claim a wider reception than can be shown.
 
 ## Design
 
