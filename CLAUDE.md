@@ -53,6 +53,7 @@ Guidance for Claude Code working in this repository. This repository is public: 
         date: YYYY-MM-DD
         note: "First published."
   First publication is 1.0; each published revision adds an entry at the top, version +0.1, in the SAME commit as the content change. Log any change to what the reader reads (wording, Scripture references, sections added or removed, corrections), not site-wide design changes. Notes use curly quotes and may use *italics*; never use straight double quotes inside a note.
+- In a change-log note, record a wording change only by stating the new wording verbatim. If there is a very good reason not to (for example a long rewritten section or a deletion), raise it with Carl as an issue before writing the note.
 
 ## Design
 
