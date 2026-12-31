@@ -426,6 +426,12 @@ details.explainer[open]::after{content:"Tap or click anywhere in this section to
 .vcPopupVerseText{background-color:var(--pop-bg)!important;color:var(--pop-text)!important;font-family:var(--serif)!important;font-size:var(--pop-size)!important;line-height:1.5!important;padding:12px 16px!important}
 .vcPopupHeaderText{background-color:var(--pop-head)!important;color:var(--pop-text)!important;font-family:var(--serif)!important;font-size:var(--pop-size)!important}
 
+/* A video in a post (v7.40.0): <div class="post-video"><p>its length, and how much data it uses</p><video ...></video></div>. Square, with rounded corners, in line with the left of the text; no taller than the screen. Not printed. */
+.post-video{margin:1.75rem 0}
+.post-video p{margin:0 0 .6em;font-size:.8em;font-style:italic;line-height:1.45;color:var(--muted)}
+.post-video video{display:block;width:100%;max-width:min(100%,85vh);height:auto;aspect-ratio:1/1;margin:0;border-radius:16px;overflow:hidden}
+@media print{.post-video{display:none}}
+
 /* Printing: black on white, no menus or buttons */
 @media print{
   :root,:root[data-theme]{--paper:#fff;--ink:#000;--muted:#333;--gloss:#888;--rubric:#000;color-scheme:light}
