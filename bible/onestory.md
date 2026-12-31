@@ -11,7 +11,7 @@ hash_heads: false
 changes:
   - version: "1.36"
     date: 2026-12-30
-    note: "The Old Testament is now described as written before Jesus was born, and the New Testament as written after Jesus ascended to heaven. On phones, the section on what Rome did now speaks of “the good news”. The section about confessing to a priest now begins its answer with “No”. The prophets are now described as “men, and some women”."
+    note: "The Old Testament is now described as written before Jesus was born, and the New Testament as written after Jesus ascended to heaven. On phones, the title of the section on the Church of Rome now reads “What Rome did to the good news”. The section about confessing to a priest now begins its answer with “No”. The prophets are now described as “men, and some women”."
   - version: "1.35"
     date: 2026-12-28
     note: "“How did Christ destroy the devil by dying?” now has only its short answer. The full one had grown too long, and is taken out for now, to be shortened. The short answer now explains how people’s guilt leaves them in the devil’s power, why God’s pardon sets them free from it, and how Christ defeated the devil at the cross."
